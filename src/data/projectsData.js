@@ -18,14 +18,15 @@ export const PROJECTS_DATA = [
     year: '2025',
     image: '/saintara-overview.svg',
     logo: '/saintara-logo.png',
-    categoryPills: ['Web App', 'Personality Test'],
+    categoryPills: [],
+    hideCaseBadge: true,
     disciplineBadge: 'Client UI/UX',
     cardDescription:
       'Web-based personality assessment portal and guided test flow crafted for Qbest Saintara.',
     overview:
-      'Designed the web-based personality assessment portal for Qbest Saintara, structuring test package selection, guided questionnaire flows, and result presentation into a calm, approachable user journey.',
+      'Designed as a website prototype for Qbest Saintara that bridges users to a personality test, with the core test flow already prepared by the client. Rather than designing the test flow itself, the work centers on shaping the surrounding web experience across both customer and admin perspectives.',
     processNote:
-      'Focused on reducing cognitive fatigue across multi-step assessment questions through warm visual hierarchy, clear progress cues, and structured flows in Figma.',
+      'Focused on keeping the design clear, structured, and trustworthy workflows in Figma, so both customers and admins can navigate their tasks effortlessly',
     client: 'Client - Qbest Saintara',
     role: 'UI/UX Designer',
     duration: '2 Months · 2025',

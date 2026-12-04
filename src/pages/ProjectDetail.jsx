@@ -60,14 +60,18 @@ function ProjectDetail({ project, onBack, onOpenProject }) {
         <div className="section-container">
           {/* Editorial Title Banner */}
           <div className="detail-hero-header">
-            <div className="detail-meta-kicker">
-              <span className="detail-index-badge">CASE {project.shortIndex}</span>
-              {project.categoryPills?.map((pill) => (
-                <span key={pill} className="detail-cat-pill">
-                  {pill}
-                </span>
-              ))}
-            </div>
+            {(!project.hideCaseBadge || project.categoryPills?.length > 0) && (
+              <div className="detail-meta-kicker">
+                {!project.hideCaseBadge && (
+                  <span className="detail-index-badge">CASE {project.shortIndex}</span>
+                )}
+                {project.categoryPills?.map((pill) => (
+                  <span key={pill} className="detail-cat-pill">
+                    {pill}
+                  </span>
+                ))}
+              </div>
+            )}
 
             <h1 className="detail-title">{project.title}</h1>
             <p className="detail-tagline">{project.tagline}</p>
