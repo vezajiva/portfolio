@@ -72,7 +72,7 @@ function About({ isPeeking = false }) {
       }`}
       aria-labelledby="about-heading"
     >
-      {/* Clickable peek edge when About nudges up below the Hero */}
+      {/* Tactile Editorial Index Tab visible when About nudges up below the Hero */}
       <div
         className="about-peek-edge"
         onClick={handlePeekClick}
@@ -85,7 +85,14 @@ function About({ isPeeking = false }) {
           }
         }}
         aria-label="Scroll down to About section"
-      />
+      >
+        <div className="about-peek-tab">
+          <span className="peek-tab-whisper">
+            Curious who’s behind this? Scroll to explore
+          </span>
+          <span className="peek-tab-arrow" aria-hidden="true">↓</span>
+        </div>
+      </div>
 
       <div className="section-container">
         <div className="about-layout">
