@@ -186,8 +186,7 @@ function FeaturedProjects({ onNavigateToProjects, onOpenProject }) {
 
           <div className="work-header-right">
             <p className="work-conversational-sub">
-              Some things I&apos;ve{' '}
-              <span className="hl-on-navy-pill">designed in Figma</span>.{' '}
+              Some things I&apos;ve designed in Figma.{' '}
               <em>Some things I&apos;ve engineered from scratch.</em>
             </p>
           </div>
@@ -351,11 +350,6 @@ function FeaturedProjects({ onNavigateToProjects, onOpenProject }) {
                             <p className="insight-drawer-text">
                               {project.processNote}
                             </p>
-                            <div className="insight-drawer-meta">
-                              <span>{project.client}</span>
-                              <span>·</span>
-                              <span>{project.duration}</span>
-                            </div>
                           </div>
                         </>
                       )}

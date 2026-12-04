@@ -116,11 +116,6 @@ function AllProjects({ onBack, onOpenProject }) {
                           <p className="insight-drawer-text">
                             {project.processNote}
                           </p>
-                          <div className="insight-drawer-meta">
-                            <span>{project.client}</span>
-                            <span>·</span>
-                            <span>{project.duration}</span>
-                          </div>
                         </div>
                       </>
                     )}
