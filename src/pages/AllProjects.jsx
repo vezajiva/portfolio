@@ -1,12 +1,8 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { PROJECTS_DATA } from '../data/projectsData'
 
 function AllProjects({ onBack, onOpenProject }) {
   const [openNoteProjectId, setOpenNoteProjectId] = useState(null)
-
-  useEffect(() => {
-    window.scrollTo(0, 0)
-  }, [])
 
   return (
     <div className="projects-archive-page">

@@ -2870,21 +2870,25 @@
 
 .projects-archive-page,
 .experiences-archive-page,
+.project-detail-page,
+.route-fade-in {
+  animation: subpageFadeIn 0.36s var(--ease-editorial);
+}
+
+.projects-archive-page,
+.experiences-archive-page,
 .project-detail-page {
   min-height: 100vh;
   background-color: var(--soft-ivory);
   color: var(--deep-slate);
-  animation: subpageFadeIn 0.45s var(--ease-editorial);
 }
 
 @keyframes subpageFadeIn {
   from {
     opacity: 0;
-    transform: translateY(10px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
   }
 }
 

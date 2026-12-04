@@ -1,11 +1,7 @@
-import { useEffect } from 'react'
 import { EXPERIENCES_DATA } from '../data/experiencesData'
 import PhotoCarousel from '../components/PhotoCarousel'
 
 function AllExperiences({ onBack }) {
-  useEffect(() => {
-    window.scrollTo(0, 0)
-  }, [])
 
   return (
     <div className="experiences-archive-page">

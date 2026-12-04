@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import Home from './pages/Home'
 import AllProjects from './pages/AllProjects'
 import AllExperiences from './pages/AllExperiences'
@@ -31,50 +31,46 @@ function App() {
   }
 
   const [route, setRoute] = useState(parseRoute)
+  const [isReturningFade, setIsReturningFade] = useState(false)
 
-  // Track the scroll position before leaving Home
-  const lastScrollYRef = useRef(0)
-  const lastSourceRef = useRef('general')
+  // Pending scroll position to apply synchronously in useLayoutEffect before paint
+  const pendingScrollYRef = useRef(null)
 
   useEffect(() => {
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual'
+    }
+
     const handleNavigation = (e) => {
       const current = parseRoute()
-      setRoute(current)
+      const savedScroll = e?.state?.scrollY
 
-      if (current.page === 'home') {
+      if (e?.type === 'popstate' && typeof savedScroll === 'number') {
+        pendingScrollYRef.current = savedScroll
+        setIsReturningFade(true)
+      } else if (current.page === 'home') {
         const hash = window.location.hash.replace('#', '')
         if (hash && ['about', 'project', 'experience', 'contact'].includes(hash)) {
-          const el = document.getElementById(hash)
-          if (el) {
-            const navbarHeight = 72
-            const targetY = el.getBoundingClientRect().top + window.scrollY - navbarHeight
-            window.scrollTo({
-              top: Math.max(0, targetY),
-              behavior: 'smooth',
-            })
-          }
+          setRoute(current)
+          setTimeout(() => {
+            const el = document.getElementById(hash)
+            if (el) {
+              const navbarHeight = 72
+              const targetY = el.getBoundingClientRect().top + window.scrollY - navbarHeight
+              window.scrollTo({
+                top: Math.max(0, targetY),
+                behavior: 'smooth',
+              })
+            }
+          }, 20)
           return
         }
-
-        // Only restore previous scroll position on popstate when navigating back from an archive/detail page
-        if (e?.type === 'popstate' && (e?.state?.fromApp || e?.state?.source)) {
-          const savedScroll = e?.state?.scrollY ?? lastScrollYRef.current
-          const source = e?.state?.source ?? lastSourceRef.current
-          setTimeout(() => {
-            if (savedScroll > 0) {
-              window.scrollTo({ top: savedScroll, behavior: 'smooth' })
-            } else {
-              const targetId = source === 'experiences' ? 'experience' : 'project'
-              const el = document.getElementById(targetId)
-              if (el) {
-                el.scrollIntoView({ behavior: 'smooth' })
-              }
-            }
-          }, 50)
-        }
       } else {
-        window.scrollTo(0, 0)
+        pendingScrollYRef.current = 0
+        setIsReturningFade(false)
       }
+
+      setRoute(current)
     }
 
     window.addEventListener('popstate', handleNavigation)
@@ -85,64 +81,68 @@ function App() {
     }
   }, [])
 
+  // Apply restored scroll position synchronously before browser paint to avoid dragging from top/Hero
+  useLayoutEffect(() => {
+    if (pendingScrollYRef.current !== null) {
+      const y = pendingScrollYRef.current
+      pendingScrollYRef.current = null
+      window.scrollTo({ top: y, left: 0, behavior: 'instant' })
+    }
+  }, [route])
+
+  const saveCurrentScrollToHistory = () => {
+    const currentState = window.history.state || {}
+    window.history.replaceState(
+      { ...currentState, scrollY: window.scrollY },
+      '',
+      window.location.href
+    )
+  }
+
   const handleNavigateToProjects = () => {
-    lastScrollYRef.current = window.scrollY
-    lastSourceRef.current = 'projects'
+    saveCurrentScrollToHistory()
+    pendingScrollYRef.current = 0
+    setIsReturningFade(false)
     window.history.pushState(
-      { fromApp: true, prevPage: route.page, scrollY: window.scrollY, source: 'projects' },
+      { fromApp: true, prevPage: route.page, scrollY: 0 },
       '',
       '/projects'
     )
     setRoute({ page: 'projects', projectId: null })
-    window.scrollTo(0, 0)
   }
 
   const handleNavigateToExperiences = () => {
-    lastScrollYRef.current = window.scrollY
-    lastSourceRef.current = 'experiences'
+    saveCurrentScrollToHistory()
+    pendingScrollYRef.current = 0
+    setIsReturningFade(false)
     window.history.pushState(
-      { fromApp: true, prevPage: route.page, scrollY: window.scrollY, source: 'experiences' },
+      { fromApp: true, prevPage: route.page, scrollY: 0 },
       '',
       '/experiences'
     )
     setRoute({ page: 'experiences', projectId: null })
-    window.scrollTo(0, 0)
   }
 
   const handleOpenProject = (projectId) => {
-    if (route.page === 'home') {
-      lastScrollYRef.current = window.scrollY
-      lastSourceRef.current = 'project-detail'
-    }
+    saveCurrentScrollToHistory()
+    pendingScrollYRef.current = 0
+    setIsReturningFade(false)
     window.history.pushState(
-      { fromApp: true, prevPage: route.page, scrollY: window.scrollY, source: 'project-detail' },
+      { fromApp: true, prevPage: route.page, scrollY: 0 },
       '',
       `/project/${projectId}`
     )
     setRoute({ page: 'detail', projectId })
-    window.scrollTo(0, 0)
   }
 
   const handleBackToPrevious = () => {
     if (window.history.state?.fromApp || window.history.length > 1) {
       window.history.back()
     } else {
+      pendingScrollYRef.current = 0
+      setIsReturningFade(true)
       window.history.pushState(null, '', '/')
       setRoute({ page: 'home', projectId: null })
-      const targetScroll = lastScrollYRef.current || 0
-      setTimeout(() => {
-        if (targetScroll > 0) {
-          window.scrollTo({ top: targetScroll, behavior: 'smooth' })
-        } else {
-          const targetId = lastSourceRef.current === 'experiences' ? 'experience' : 'project'
-          const el = document.getElementById(targetId)
-          if (el) {
-            el.scrollIntoView({ behavior: 'smooth' })
-          } else {
-            window.scrollTo(0, 0)
-          }
-        }
-      }, 50)
     }
   }
 
@@ -184,14 +184,14 @@ function App() {
   }
 
   return (
-    <>
+    <div className={isReturningFade ? 'route-fade-in' : undefined}>
       <div className="ambient-grain" aria-hidden="true" />
       <Home
         onNavigateToProjects={handleNavigateToProjects}
         onOpenProject={handleOpenProject}
         onNavigateToExperiences={handleNavigateToExperiences}
       />
-    </>
+    </div>
   )
 }
 
