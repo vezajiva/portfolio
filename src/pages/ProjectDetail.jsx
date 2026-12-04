@@ -1,7 +1,6 @@
 import { useEffect } from 'react'
-import { PROJECTS_DATA } from '../data/projectsData'
 
-function ProjectDetail({ project, onBack, onOpenProject }) {
+function ProjectDetail({ project, onBack }) {
   useEffect(() => {
     window.scrollTo(0, 0)
   }, [project])
@@ -30,12 +29,6 @@ function ProjectDetail({ project, onBack, onOpenProject }) {
       </div>
     )
   }
-
-  const currentIdx = PROJECTS_DATA.findIndex((p) => p.id === project.id)
-  const nextProject =
-    currentIdx >= 0
-      ? PROJECTS_DATA[(currentIdx + 1) % PROJECTS_DATA.length]
-      : null
 
   return (
     <div className="project-detail-page">
@@ -72,19 +65,6 @@ function ProjectDetail({ project, onBack, onOpenProject }) {
         <div className="section-container">
           {/* Editorial Title Banner */}
           <div className="detail-hero-header">
-            {(!project.hideCaseBadge || project.categoryPills?.length > 0) && (
-              <div className="detail-meta-kicker">
-                {!project.hideCaseBadge && (
-                  <span className="detail-index-badge">CASE {project.shortIndex}</span>
-                )}
-                {project.categoryPills?.map((pill) => (
-                  <span key={pill} className="detail-cat-pill">
-                    {pill}
-                  </span>
-                ))}
-              </div>
-            )}
-
             <h1 className="detail-title">{project.title}</h1>
             <p className="detail-tagline">{project.tagline}</p>
           </div>
@@ -149,7 +129,7 @@ function ProjectDetail({ project, onBack, onOpenProject }) {
                 </div>
 
                 <div className="detail-meta-item">
-                  <span className="meta-label">My Role</span>
+                  <span className="meta-label">Role</span>
                   <span className="meta-value">{project.role}</span>
                 </div>
 
@@ -159,7 +139,7 @@ function ProjectDetail({ project, onBack, onOpenProject }) {
                 </div>
 
                 <div className="detail-meta-item">
-                  <span className="meta-label">Tools &amp; Technologies</span>
+                  <span className="meta-label">Tools / Tech Stack</span>
                   <div className="detail-meta-stacks">
                     {project.stacks &&
                       project.stacks.map((stack) => {
@@ -186,22 +166,6 @@ function ProjectDetail({ project, onBack, onOpenProject }) {
               </div>
             </div>
           </div>
-
-          {/* Next Case Study Stepping Stone */}
-          {nextProject && onOpenProject && (
-            <div className="detail-next-bar">
-              <span className="detail-next-label">Next Case Study</span>
-              <button
-                type="button"
-                className="detail-next-btn"
-                onClick={() => onOpenProject(nextProject.slug || nextProject.id)}
-              >
-                <span className="detail-next-title">{nextProject.title}</span>
-                <span className="detail-next-sub">— {nextProject.tagline}</span>
-                <span className="detail-next-arrow" aria-hidden="true">→</span>
-              </button>
-            </div>
-          )}
         </div>
       </main>
     </div>

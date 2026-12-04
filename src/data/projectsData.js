@@ -19,7 +19,6 @@ export const PROJECTS_DATA = [
     image: '/saintara-overview.svg',
     logo: '/saintara-logo.png',
     categoryPills: [],
-    hideCaseBadge: true,
     disciplineBadge: 'Client UI/UX',
     cardDescription:
       'Web-based personality assessment portal and guided test flow crafted for Qbest Saintara.',
@@ -55,9 +54,9 @@ export const PROJECTS_DATA = [
     cardDescription:
       'Focus timer and webcam drowsiness tracker designed and engineered with Next.js, React, and WebRTC.',
     overview:
-      'Designed and built end-to-end as a smart study companion that helps students sustain healthy focus sessions—pairing a calm timer interface with browser-based drowsiness tracking, state-machine session logic, and live SVG telemetry.',
+      'Designed and built as a drowsiness-monitoring web application for students and learners to sustain healthy focus. The platform supports structured focus sessions and guides users into a break session whenever drowsiness is detected.',
     processNote:
-      'Shaped both the visual interface and frontend state architecture so real-time camera states and session telemetry feel supportive rather than clinical.',
+      'Shaped both the visual interface and frontend flow so real-time monitoring feels less like a strict alert system and more like a quiet, supportive companion that gently encourages rest when needed.',
     client: 'Academic Project',
     role: 'UI/UX Designer & Frontend Developer',
     duration: '3 Months · 2026',
@@ -65,12 +64,26 @@ export const PROJECTS_DATA = [
     projectUrlLabel: 'Open Website',
     isExternal: true,
     stacks: [
-      'Next.js 16',
-      'React 19',
-      'WebRTC MediaDevices',
-      'Tailwind CSS',
-      'State Machine',
-      'SVG Telemetry',
+      {
+        name: 'Figma',
+        icon: '/figma-logo.svg',
+      },
+      {
+        name: 'Next.js',
+        icon: '/nextjs-icon.svg',
+      },
+      {
+        name: 'React',
+        icon: '/react-logo.svg',
+      },
+      {
+        name: 'WebRTC MediaDevices',
+        icon: '/webrtc-logo.svg',
+      },
+      {
+        name: 'Tailwind CSS',
+        icon: '/tailwind-logo.svg',
+      },
     ],
   },
   {
