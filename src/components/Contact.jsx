@@ -224,9 +224,9 @@ function Contact() {
                         <span className="contact-link-meta">{item.label}</span>
                         <span className="contact-link-value">{item.value}</span>
                       </span>
-                      <span className="contact-link-note" aria-hidden="true">
+                      {/* <span className="contact-link-note" aria-hidden="true">
                         {item.note}
-                      </span>
+                      </span> */}
                       <span className="contact-link-arrow" aria-hidden="true">
                         ↗
                       </span>
