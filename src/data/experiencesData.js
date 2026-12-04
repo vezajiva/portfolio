@@ -106,7 +106,7 @@ export const EXPERIENCES_DATA = [
   },
   {
     id: 'ruma-treasurer',
-    title: 'Treasurer (Bendahara)',
+    title: 'Treasurer',
     organization: 'RUMA Organization',
     category: 'Leadership & Finance',
     year: '2026',
