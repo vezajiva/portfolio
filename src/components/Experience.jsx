@@ -138,10 +138,8 @@ function Experience({ onNavigateToExperiences }) {
           </div>
           <div className="experience-header-right">
             <p className="experience-conversational-sub">
-              <span className="hl-inline-navy">Communities</span>,{' '}
-              <span className="hl-inline-burgundy">national research</span>, and
-              campus leadership that shaped how I listen, communicate, and
-              collaborate.
+              Some lessons grow through leadership and community.{' '}
+              <em>Others take shape through research and shared discovery.</em>
             </p>
           </div>
         </div>

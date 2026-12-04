@@ -186,8 +186,8 @@ function FeaturedProjects({ onNavigateToProjects, onOpenProject }) {
 
           <div className="work-header-right">
             <p className="work-conversational-sub">
-              Some things I&apos;ve designed in Figma.{' '}
-              <em>Some things I&apos;ve engineered from scratch.</em>
+              Some things live as prototypes.{' '}
+              <em>Some things are coded from the ground up.</em>
             </p>
           </div>
         </div>

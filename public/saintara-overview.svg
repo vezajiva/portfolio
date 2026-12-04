@@ -38,7 +38,7 @@
   </g>
 
   <!-- MAIN OVERVIEW CANVAS -->
-  <g transform="translate(0, -16)">
+  <g transform="translate(0, 0)">
   <!-- Ambient Warm Gold & Brick Glows -->
   <circle cx="400" cy="180" r="105" fill="#C88B3A" opacity="0.20" filter="url(#ambientBlur)" />
   <circle cx="400" cy="275" r="135" fill="#6F3133" opacity="0.08" filter="url(#ambientBlur)" />

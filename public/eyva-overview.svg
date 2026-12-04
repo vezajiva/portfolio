@@ -38,7 +38,7 @@
   </g>
 
   <!-- MAIN OVERVIEW CANVAS -->
-  <g transform="translate(0, -16)">
+  <g transform="translate(0, 0)">
   <!-- Ambient Glow -->
   <circle cx="400" cy="180" r="105" fill="#20304F" opacity="0.18" filter="url(#ambientBlur)" />
   <circle cx="400" cy="275" r="135" fill="#6F3133" opacity="0.08" filter="url(#ambientBlur)" />

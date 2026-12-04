@@ -41,7 +41,6 @@ function AllExperiences({ onBack }) {
       <main className="archive-main">
         <div className="section-container">
           <div className="archive-header">
-            <span className="archive-kicker">Experience Journal — {EXPERIENCES_DATA.length} Entries</span>
             <h1 className="archive-headline">
               Communities, research &amp;{' '}
               <span className="headline-italic-accent">leadership.</span>

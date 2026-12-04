@@ -38,7 +38,7 @@
   </g>
 
   <!-- MAIN OVERVIEW CANVAS -->
-  <g transform="translate(0, -16)">
+  <g transform="translate(0, 0)">
   <!-- Ambient Emerald & Slate Glows -->
   <circle cx="365" cy="175" r="95" fill="#20304F" opacity="0.16" filter="url(#ambientBlur)" />
   <circle cx="435" cy="175" r="95" fill="#2D7A6E" opacity="0.14" filter="url(#ambientBlur)" />
