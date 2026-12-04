@@ -43,12 +43,24 @@ function ProjectDetail({ project, onBack, onOpenProject }) {
         <div className="section-container subpage-topbar-inner">
           <button
             type="button"
-            className="subpage-back-btn"
+            className="subpage-back-icon-btn"
             onClick={onBack}
             aria-label="Back to previous page"
+            title="Back"
           >
-            <span className="back-arrow" aria-hidden="true">←</span>
-            <span>Back</span>
+            <svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.1"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
           </button>
           <span className="subpage-brand" aria-hidden="true">
             V<span className="subpage-brand-dot">.</span>
