@@ -1,0 +1,159 @@
+:root {
+  /* =========================================================
+     VEZAJIVA SIGNATURE PALETTE — BRIGHT, CRISP & MODERN
+     - Crisp Porcelain: #FFFEFC (Primary luminous canvas)
+     - Luminous Ivory:  #FFFBF1 (Soft secondary studio surface)
+     - Navy Slate:      #20304F (Primary architectural ink & stage)
+     - Brick Burgundy:  #6F3133 (Expressive editorial highlight)
+     - Deep Oxblood:    #461415 (Rich high-contrast interactive depth)
+     ========================================================= */
+  --deep-oxblood: #461415;
+  --deep-oxblood-rgb: 70, 20, 21;
+
+  --brick-red: #6F3133;
+  --brick-red-hover: #461415;
+  --brick-red-rgb: 111, 49, 51;
+
+  --slate-blue: #20304F;
+  --slate-blue-rgb: 32, 48, 79;
+  --slate-stage: #20304F;
+  --deep-slate: #20304F;
+  --deep-slate-rgb: 32, 48, 79;
+  --powder-blue: rgba(32, 48, 79, 0.22);
+
+  --soft-ivory: #FFFFFF;
+  --soft-ivory-rgb: 255, 255, 255;
+  --cream-beige: #FFFCF6;
+  --cream-beige-rgb: 255, 252, 246;
+  --ivory-accent: #FFFBF1;
+
+  /* Semantic Surface & Text Tokens */
+  --bg-primary: #FFFFFF;
+  --bg-primary-rgb: 255, 255, 255;
+  --bg-secondary: #FFFCF6;
+  --bg-elevated: rgba(255, 255, 255, 0.94);
+  --bg-card: #FFFFFF;
+  --white-soft: #FFFFFF;
+
+  --text-primary: #20304F;
+  --text-secondary: rgba(32, 48, 79, 0.78);
+  --text-muted: rgba(32, 48, 79, 0.58);
+
+  --border-subtle: rgba(32, 48, 79, 0.1);
+  --border-strong: rgba(32, 48, 79, 0.2);
+
+  --accent-primary: #6F3133;
+  --accent-hover: #461415;
+  --accent-slate: #20304F;
+  --accent-glow: rgba(111, 49, 51, 0.16);
+  --accent-tint: rgba(111, 49, 51, 0.08);
+  --accent-tint-border: rgba(111, 49, 51, 0.22);
+  --slate-tint: rgba(32, 48, 79, 0.065);
+  --slate-tint-border: rgba(32, 48, 79, 0.18);
+
+  /* Typography — Sleek Modern Sans + Crisp Contemporary Editorial Serif */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Instrument Serif', Georgia, serif;
+
+  /* Layout & Spacing */
+  --page-padding-x: 48px;
+  --section-spacing-y: clamp(44px, 5.5vh, 68px);
+  --max-width: 1320px;
+
+  /* Coherent Motion System */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.25, 0.9, 0.35, 1);
+  --dur-fast: 0.24s;
+  --dur-base: 0.42s;
+  --dur-slow: 0.72s;
+  --transition-subtle: 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+}
+
+@media (max-width: 900px) {
+  :root {
+    --page-padding-x: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --page-padding-x: 20px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: clamp(76px, 8vw, 96px);
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid #6F3133;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

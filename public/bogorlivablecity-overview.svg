@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+
+    <!-- Ambient Blur -->
+    <filter id="ambientBlur" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="38" />
+    </filter>
+
+    <!-- Outer Window Drop Shadow -->
+    <filter id="cardShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#20304F" flood-opacity="0.12" />
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#20304F" flood-opacity="0.06" />
+    </filter>
+
+    <!-- Subtle Lifted Logo Shadow -->
+    <filter id="logoShadow" x="-40%" y="-35%" width="180%" height="185%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#75849A" flood-opacity="0.08" />
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#75849A" flood-opacity="0.04" />
+    </filter>
+
+    <!-- Background Gradient -->
+    <linearGradient id="bgCanvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#FFFBF1" />
+      <stop offset="100%" stop-color="#F7F1E3" />
+    </linearGradient>
+
+  </defs>
+
+  <style>
+    .font-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Outer Card Frame -->
+  <g filter="url(#cardShadow)">
+    <rect x="8" y="8" width="784" height="484" rx="14" fill="url(#bgCanvas)" stroke="rgba(41, 61, 80, 0.14)" stroke-width="1.2" />
+  </g>
+
+  <!-- MAIN OVERVIEW CANVAS -->
+  <g transform="translate(0, -16)">
+  <!-- Ambient Emerald & Slate Glows -->
+  <circle cx="365" cy="175" r="95" fill="#20304F" opacity="0.16" filter="url(#ambientBlur)" />
+  <circle cx="435" cy="175" r="95" fill="#2D7A6E" opacity="0.14" filter="url(#ambientBlur)" />
+  <circle cx="400" cy="275" r="135" fill="#6F3133" opacity="0.07" filter="url(#ambientBlur)" />
+
+  <!-- Geometric Rings -->
+  <circle cx="400" cy="178" r="95" fill="none" stroke="rgba(41, 61, 80, 0.08)" stroke-width="1.2" />
+  <circle cx="400" cy="178" r="135" fill="none" stroke="rgba(83, 111, 134, 0.2)" stroke-width="1.2" stroke-dasharray="4 4" />
+
+  <!-- Logo Floating Badge Box with Deep Shadow -->
+  <g filter="url(#logoShadow)">
+    <rect x="352" y="128" width="96" height="96" rx="24" fill="#FFFFFF" stroke="rgba(41, 61, 80, 0.12)" stroke-width="1.4" />
+    <image href="data:image/png;base64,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" x="372" y="141" width="56" height="70" preserveAspectRatio="xMidYMid meet" />
+  </g>
+
+  <!-- Product Name: BOGOR LIVABLE CITY -->
+  <text class="font-sans" x="400" y="278" text-anchor="middle" font-size="25" font-weight="800" fill="#20304F" letter-spacing="0.07em">
+    BOGOR LIVABLE CITY
+  </text>
+
+  <!-- Product Subtitle -->
+  <text class="font-sans" x="400" y="310" text-anchor="middle" font-size="14.5" font-weight="600" fill="#20304F">
+    Interactive WebGIS &amp; Urban Livability Analytics
+  </text>
+
+  <!-- Harmonious Meta Pills Row -->
+  <g transform="translate(400, 342)">
+    <!-- Pill 1: Web App -->
+    <rect x="-128" y="0" width="96" height="28" rx="14" fill="#F7F1E3" stroke="rgba(41, 61, 80, 0.16)" stroke-width="1.2" />
+    <text class="font-sans" x="-80" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#20304F" letter-spacing="0.06em">
+      WEB APP
+    </text>
+
+    <!-- Pill 2: Spatial Analytics -->
+    <rect x="-20" y="0" width="148" height="28" rx="14" fill="#F7F1E3" stroke="rgba(41, 61, 80, 0.16)" stroke-width="1.2" />
+    <text class="font-sans" x="54" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#20304F" letter-spacing="0.06em">
+      SPATIAL ANALYTICS
+    </text>
+  </g>
+
+  <!-- Bottom Accent Line -->
+  <line x1="280" y1="410" x2="520" y2="410" stroke="rgba(41, 61, 80, 0.16)" stroke-width="1.2" stroke-linecap="round" />
+  </g>
+</svg>

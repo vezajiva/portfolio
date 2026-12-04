@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+
+    <!-- Ambient Blur -->
+    <filter id="ambientBlur" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="38" />
+    </filter>
+
+    <!-- Outer Window Drop Shadow -->
+    <filter id="cardShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#20304F" flood-opacity="0.12" />
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#20304F" flood-opacity="0.06" />
+    </filter>
+
+    <!-- Subtle Lifted Logo Shadow -->
+    <filter id="logoShadow" x="-40%" y="-35%" width="180%" height="185%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#75849A" flood-opacity="0.08" />
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#75849A" flood-opacity="0.04" />
+    </filter>
+
+    <!-- Background Gradient -->
+    <linearGradient id="bgCanvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#FFFBF1" />
+      <stop offset="100%" stop-color="#F7F1E3" />
+    </linearGradient>
+
+  </defs>
+
+  <style>
+    .font-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Outer Card Frame -->
+  <g filter="url(#cardShadow)">
+    <rect x="8" y="8" width="784" height="484" rx="14" fill="url(#bgCanvas)" stroke="rgba(41, 61, 80, 0.14)" stroke-width="1.2" />
+  </g>
+
+  <!-- MAIN OVERVIEW CANVAS -->
+  <g transform="translate(0, -16)">
+  <!-- Ambient Glow -->
+  <circle cx="400" cy="180" r="105" fill="#20304F" opacity="0.18" filter="url(#ambientBlur)" />
+  <circle cx="400" cy="275" r="135" fill="#6F3133" opacity="0.08" filter="url(#ambientBlur)" />
+
+  <!-- Geometric Rings -->
+  <circle cx="400" cy="178" r="95" fill="none" stroke="rgba(41, 61, 80, 0.08)" stroke-width="1.2" />
+  <circle cx="400" cy="178" r="135" fill="none" stroke="rgba(83, 111, 134, 0.22)" stroke-width="1.2" stroke-dasharray="4 4" />
+
+  <!-- Logo Floating Badge Box with Deep Shadow -->
+  <g filter="url(#logoShadow)">
+    <rect x="348" y="128" width="104" height="96" rx="24" fill="#FFFFFF" stroke="rgba(75, 15, 31, 0.12)" stroke-width="1.4" />
+    <image href="data:image/png;base64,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" x="364" y="144" width="72" height="64" preserveAspectRatio="xMidYMid meet" />
+  </g>
+
+  <!-- Product Name: EYVA -->
+  <text class="font-sans" x="400" y="278" text-anchor="middle" font-size="28" font-weight="800" fill="#20304F" letter-spacing="0.1em">
+    EYVA
+  </text>
+
+  <!-- Product Subtitle -->
+  <text class="font-sans" x="400" y="310" text-anchor="middle" font-size="14.5" font-weight="600" fill="#20304F">
+    Focus Timer &amp; Drowsiness Tracker
+  </text>
+
+  <!-- Harmonious Meta Pills Row -->
+  <g transform="translate(400, 342)">
+    <!-- Pill 1: Web App -->
+    <rect x="-142" y="0" width="96" height="28" rx="14" fill="#F7F1E3" stroke="rgba(41, 61, 80, 0.16)" stroke-width="1.2" />
+    <text class="font-sans" x="-94" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#20304F" letter-spacing="0.06em">
+      WEB APP
+    </text>
+
+    <!-- Pill 2: Smart Study Companion -->
+    <rect x="-34" y="0" width="176" height="28" rx="14" fill="#F7F1E3" stroke="rgba(41, 61, 80, 0.16)" stroke-width="1.2" />
+    <text class="font-sans" x="54" y="18" text-anchor="middle" font-size="10" font-weight="700" fill="#20304F" letter-spacing="0.06em">
+      SMART STUDY COMPANION
+    </text>
+  </g>
+
+  <!-- Bottom Accent Line -->
+  <line x1="280" y1="410" x2="520" y2="410" stroke="rgba(41, 61, 80, 0.16)" stroke-width="1.2" stroke-linecap="round" />
+  </g>
+</svg>
