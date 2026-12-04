@@ -13,7 +13,7 @@ export const PROJECTS_DATA = [
     slug: 'saintara',
     shortIndex: '01',
     title: 'Saintara',
-    tagline: 'Personality Test Package & Assessment Portal',
+    // tagline: 'Personality Test Package & Assessment Portal',
     fullTitle: 'Saintara',
     year: '2025',
     image: '/saintara-overview.svg',
@@ -21,7 +21,7 @@ export const PROJECTS_DATA = [
     categoryPills: [],
     disciplineBadge: 'Client UI/UX',
     cardDescription:
-      'Web-based personality assessment portal and guided test flow crafted for Qbest Saintara.',
+      'Website prototype bridging users to Qbest Saintara’s personality test across customer and admin perspectives.',
     overview:
       'Designed as a website prototype for Qbest Saintara that bridges users to a personality test, with the core test flow already prepared by the client. Rather than designing the test flow itself, the work centers on shaping the surrounding web experience across both customer and admin perspectives.',
     processNote:
@@ -44,7 +44,7 @@ export const PROJECTS_DATA = [
     slug: 'eyva',
     shortIndex: '02',
     title: 'Eyva',
-    tagline: 'Smart Focus & Break Companion',
+    // tagline: 'Smart Focus & Break Companion',
     fullTitle: 'Eyva',
     year: '2026',
     image: '/eyva-overview.svg',
@@ -52,7 +52,7 @@ export const PROJECTS_DATA = [
     categoryPills: ['Web App', 'Smart Study Companion'],
     disciplineBadge: 'UI/UX + Frontend',
     cardDescription:
-      'Focus timer and webcam drowsiness tracker designed and engineered with Next.js, React, and WebRTC.',
+      'Drowsiness-monitoring web app helping students stay focused with guided focus and break sessions.',
     overview:
       'Designed and built as a drowsiness-monitoring web application for students and learners to sustain healthy focus. The platform supports structured focus sessions and guides users into a break session whenever drowsiness is detected.',
     processNote:
@@ -91,7 +91,7 @@ export const PROJECTS_DATA = [
     slug: 'synapse',
     shortIndex: '03',
     title: 'Synapse',
-    tagline: 'Interactive Study Experience',
+    // tagline: 'Interactive Study Experience',
     fullTitle: 'Synapse',
     year: '2026',
     image: '/synapse-overview.svg',
@@ -99,7 +99,7 @@ export const PROJECTS_DATA = [
     categoryPills: ['Mobile App', 'E-Learning Platform'],
     disciplineBadge: 'Mobile UI/UX',
     cardDescription:
-      'Mobile e-learning prototype exploring structured, intuitive self-paced study flows in Figma.',
+      'Mobile learning prototype for a Probability and Statistics course centered on the student experience.',
     overview:
       'Designed as a mobile learning prototype for a Probability and Statistics course, developed in collaboration with the course lecturer. Built around the student experience, the app brings course materials and interactive study tools together in a straightforward, accessible format.',
     processNote:
@@ -122,7 +122,7 @@ export const PROJECTS_DATA = [
     slug: 'bogorlivablecity',
     shortIndex: '04',
     title: 'Bogor Livable City',
-    tagline: 'Interactive WebGIS & Urban Livability Analytics',
+    // tagline: 'Interactive WebGIS & Urban Livability Analytics',
     fullTitle: 'Bogor Livable City',
     year: '2026',
     image: '/bogorlivablecity-overview.svg',
@@ -130,11 +130,11 @@ export const PROJECTS_DATA = [
     categoryPills: ['Web App', 'Spatial Analytics'],
     disciplineBadge: 'WebGIS UI/UX',
     cardDescription:
-      'Interactive WebGIS interface organizing spatial layers and urban livability indicators for Bogor.',
+      'WebGIS prototype mapping the urban livability index across 68 sub-districts in Bogor.',
     overview:
-      'An academic UI/UX concept for an interactive WebGIS and spatial analytics platform examining urban livability across Bogor, translating dense map layers and civic metrics into an intelligible interface.',
+      'Designed as a WebGIS web application prototype that maps the urban livability index across 68 sub-districts in Bogor. Built for urban researchers, planners, and the public, the platform turns regional livability data into an accessible spatial overview.',
     processNote:
-      'Balanced map-first spatial exploration with scannable analytical drawers so multi-layered urban data stays readable without crowding the map.',
+      'WebGIS platforms often feel overly technical and rigid, catering mostly to specialists. I focused on shaping the map interface and livability index across 68 sub-districts so the data remains approachable and easy to understand for both the general public and urban planners.',
     client: 'Academic Project',
     role: 'UI/UX Designer',
     duration: '2 Months · 2026',
