@@ -101,9 +101,9 @@ export const PROJECTS_DATA = [
     cardDescription:
       'Mobile e-learning prototype exploring structured, intuitive self-paced study flows in Figma.',
     overview:
-      'An academic mobile UI/UX exploration for an e-learning platform, prototyped in Figma to make self-paced study modules feel clear, tactile, and effortless to navigate on handheld screens.',
+      'Designed as a mobile learning prototype for a Probability and Statistics course, developed in collaboration with the course lecturer. Built around the student experience, the app brings course materials and interactive study tools together in a straightforward, accessible format.',
     processNote:
-      'Prioritized thumb-friendly navigation, modular lesson hierarchy, and clean typographic pacing so students stay oriented throughout a course.',
+      'Working from a brief that favored simplicity over novelty, I focused on translating broad academic needs into a clear, practical student experience. Inspired by how synapses connect and pass signals, the interface aims to make learning and exchanging information feel direct, helpful, and free of clutter.',
     client: 'Academic Project',
     role: 'UI/UX Designer',
     duration: '1 Month · 2026',
