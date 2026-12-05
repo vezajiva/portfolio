@@ -67,11 +67,6 @@ function AllExperiences({ onBack }) {
                 </div>
 
                 <div className="journal-content">
-                  <div className="journal-meta-row">
-                    <span className="journal-category">{exp.category}</span>
-                    <span className="journal-year">{exp.year}</span>
-                  </div>
-
                   <h2 className="journal-title">{exp.title.trim()}</h2>
                   <span className="journal-organization">{exp.organization}</span>
                   <p className="journal-description">{exp.description}</p>

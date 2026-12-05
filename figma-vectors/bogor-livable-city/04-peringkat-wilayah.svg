@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1680" viewBox="0 0 1440 1680">
+  <defs>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0E3B34" flood-opacity="0.07"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0E3B34" flood-opacity="0.04"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="124%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0E3B34" flood-opacity="0.09"/>
+    </filter>
+    <filter id="mapShadow" x="-12%" y="-12%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#0E3B34" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="indexScaleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C9895B"/>
+      <stop offset="25%" stop-color="#D8B56A"/>
+      <stop offset="50%" stop-color="#B8CF8B"/>
+      <stop offset="75%" stop-color="#6CA77E"/>
+      <stop offset="100%" stop-color="#2E7468"/>
+    </linearGradient>
+    <linearGradient id="heroWashGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAF3EE"/>
+      <stop offset="55%" stop-color="#F3F6EE"/>
+      <stop offset="100%" stop-color="#F7F6F0"/>
+    </linearGradient>
+    <linearGradient id="darkBannerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E5B53"/>
+      <stop offset="100%" stop-color="#144943"/>
+    </linearGradient>
+    <linearGradient id="drawerHeaderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCECE5"/>
+      <stop offset="100%" stop-color="#CBE2D8"/>
+    </linearGradient>
+    <radialGradient id="chatStageGlow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#DFEFE8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F7F6F0" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+<g id="04_Peringkat_Wilayah">
+  <rect x="0" y="0" width="1440" height="1680" fill="#F7F6F0"/>
+  <g id="Top_Navbar">
+  <rect x="0" y="0" width="1440" height="58" fill="#FFFEFA"/>
+  <line x1="0" y1="58" x2="1440" y2="58" stroke="#D5E0DA" stroke-width="1"/>
+  <g id="Navbar_Brand" transform="translate(44, 13) scale(1.0)">
+  <g id="Navbar_Brand_Mark">
+    <circle cx="16" cy="16" r="15.5" fill="#E3F0EA" stroke="#0E5B53" stroke-width="1" stroke-opacity="0.22"/>
+    <path d="M5,23 C9,21 13,22 16,23 C19,24 23,22 27,23 C25,28 20.8,31 16,31 C11.2,31 7,28 5,23 Z" fill="#7EA36B"/>
+    <path d="M15.5,23 C19,23.5 23,22 27,23 C25.2,27.6 21,30.8 16.2,31 L14.2,27 Z" fill="#287266"/>
+    <path d="M16.5,22.5 C14.5,24.8 17.5,27 14.8,30.8" fill="none" stroke="#FFFEFA" stroke-width="1.7" stroke-linecap="round"/>
+    <rect x="6.5" y="14" width="5.2" height="9" rx="1" fill="#287266"/>
+    <line x1="7.6" y1="16.2" x2="10.6" y2="16.2" stroke="#DCECE5" stroke-width="1.1"/>
+    <line x1="7.6" y1="18.4" x2="10.6" y2="18.4" stroke="#DCECE5" stroke-width="1.1"/>
+    <line x1="7.6" y1="20.6" x2="10.6" y2="20.6" stroke="#DCECE5" stroke-width="1.1"/>
+    <rect x="20.3" y="15" width="5.2" height="8" rx="1" fill="#287266"/>
+    <rect x="21.5" y="16.5" width="2.8" height="2" rx="0.4" fill="#DCECE5"/>
+    <rect x="21.5" y="19.5" width="2.8" height="2" rx="0.4" fill="#DCECE5"/>
+    <path d="M13.6,23 L14.6,10.5 L17.4,10.5 L18.4,23 Z" fill="#0E5B53"/>
+    <line x1="16" y1="12" x2="16" y2="21.5" stroke="#DCECE5" stroke-width="1.1"/>
+    <path d="M16,3.2 C18.2,4.8 18.6,7.4 16.8,9.8 L15.1,9.8 C14.4,7.5 14.6,5.1 16,3.2 Z" fill="#0E5B53"/>
+    <line x1="13.2" y1="10.3" x2="18.8" y2="10.3" stroke="#0E5B53" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="41" y="21.5" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="500" fill="#173B38" letter-spacing="-0.01em">ruang<tspan font-weight="800" fill="#0E5B53">bogor</tspan></text>
+</g>
+  <g id="Navbar_Links">
+        <text x="499.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Peta</text>
+    <text x="571.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Statistik</text>
+    <text x="658.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0E5B53" text-anchor="middle">Peringkat</text>
+    <rect x="626" y="55.5" width="64" height="2.5" rx="1.2" fill="#0E5B53"/>
+    <text x="757.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Bandingkan</text>
+    <text x="865.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Tanya Bogor</text>
+    <text x="972.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Metodologi</text>
+  </g>
+</g>
+
+  <g id="Ranking_Intro">
+    <text x="128" y="126" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="start" letter-spacing="0.1em">PERINGKAT WILAYAH</text>
+    <text x="128" y="174" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#173B38" text-anchor="start">Urutan 68 kelurahan berdasarkan</text>
+    <text x="128" y="224" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" fill="#173B38" text-anchor="start">indeks kelayakhunian.</text>
+  </g>
+
+  <!-- SUMMARY STRIP -->
+  <g id="Ranking_Summary_Strip">
+    <rect x="128" y="266" width="1184" height="132" rx="20" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1" filter="url(#cardShadow)"/>
+    <text x="160" y="302" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#48605A" text-anchor="start" letter-spacing="0.08em">SKOR TERTINGGI</text>
+    <text x="160" y="344" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#0E5B53" text-anchor="start">1,00</text>
+    <text x="160" y="372" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Pabaton · Bogor Tengah</text>
+
+    <line x1="368" y1="290" x2="368" y2="374" stroke="#D5E0DA"/>
+    <text x="396" y="302" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#48605A" text-anchor="start" letter-spacing="0.08em">MEDIAN KOTA</text>
+    <text x="396" y="344" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#173B38" text-anchor="start">0,44</text>
+    <text x="396" y="372" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Cukup layak huni</text>
+
+    <line x1="596" y1="290" x2="596" y2="374" stroke="#D5E0DA"/>
+    <text x="624" y="302" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#48605A" text-anchor="start" letter-spacing="0.08em">RENTANG SKOR</text>
+    <text x="624" y="344" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#173B38" text-anchor="start">1,00</text>
+    <text x="624" y="372" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">0,00 hingga 1,00</text>
+
+    <line x1="816" y1="290" x2="816" y2="374" stroke="#D5E0DA"/>
+    <text x="844" y="302" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#48605A" text-anchor="start" letter-spacing="0.08em">DISTRIBUSI KLASIFIKASI 68 KELURAHAN</text>
+    <g id="Proportional_Class_Stacked_Bar" transform="translate(844, 322)">
+      <rect x="0" y="0" width="12" height="18" rx="4" fill="#2E7468"/>
+      <rect x="15" y="0" width="64" height="18" rx="4" fill="#6CA77E"/>
+      <rect x="82" y="0" width="166" height="18" rx="4" fill="#B8CF8B"/>
+      <rect x="251" y="0" width="178" height="18" rx="4" fill="#D8B56A"/>
+      <rect x="432" y="0" width="20" height="18" rx="4" fill="#C9895B"/>
+    </g>
+    <text x="844" y="370" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#48605A" text-anchor="start">1 sangat layak · 10 layak · 26 cukup · 28 tidak layak · 3 sangat tidak layak</text>
+  </g>
+
+  <!-- RANKING TABLE CARD -->
+  <g id="Ranking_Table_Card">
+    <rect x="128" y="428" width="1184" height="996" rx="20" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1" filter="url(#cardShadow)"/>
+
+    <g id="Ranking_Filter_Toolbar">
+      <rect x="160" y="456" width="360" height="42" rx="10" fill="#F7F6F0" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="182" y="482" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#48605A" text-anchor="start">Cari Kelurahan / Kecamatan...</text>
+
+      <rect x="536" y="456" width="240" height="42" rx="10" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="556" y="482" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#173B38" text-anchor="start">Semua kecamatan</text>
+      <text x="758" y="482" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#48605A" text-anchor="end">▾</text>
+
+      <rect x="792" y="456" width="240" height="42" rx="10" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="812" y="482" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#173B38" text-anchor="start">Semua klasifikasi</text>
+      <text x="1014" y="482" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#48605A" text-anchor="end">▾</text>
+
+      <g>
+  <rect x="1048" y="456" width="102" height="42" rx="21.0" fill="#F7F6F0" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="1099.0" y="481.55" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#173B38" text-anchor="middle">Reset</text>
+</g>
+    </g>
+
+    <g id="Ranking_Table_Header">
+      <text x="172" y="542" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#48605A" text-anchor="start" letter-spacing="0.08em">PERINGKAT</text>
+      <text x="256" y="542" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#48605A" text-anchor="start" letter-spacing="0.08em">KELURAHAN</text>
+      <text x="500" y="542" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#48605A" text-anchor="start" letter-spacing="0.08em">KECAMATAN</text>
+      <text x="708" y="542" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#48605A" text-anchor="start" letter-spacing="0.08em">SKOR INDEKS</text>
+      <text x="888" y="542" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#48605A" text-anchor="start" letter-spacing="0.08em">KLASIFIKASI</text>
+      <text x="1268" y="542" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#48605A" text-anchor="end" letter-spacing="0.08em">PENDUDUK</text>
+    </g>
+
+    <!-- Adjust row start cleanly below header -->
+    <g id="Ranking_Rows_Page_1" transform="translate(0, -72)">
+            <g id="Rank_Row_01_Pabaton">
+        <line x1="156" y1="636" x2="1284" y2="636" stroke="#D5E0DA"/>
+        <text x="172" y="671" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#0E5B53" text-anchor="start">#01</text>
+        <text x="256" y="671" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Pabaton</text>
+        <text x="500" y="671" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Tengah</text>
+        <rect x="708" y="661" width="72" height="8" rx="4" fill="#F7F6F0"/>
+        <rect x="708" y="661" width="72" height="8" rx="4" fill="#2e7468"/>
+        <text x="796" y="671" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">1,00</text>
+        <g>
+  <rect x="888" y="651" width="162" height="28" rx="14.0" fill="#DCECE5"/>
+  <text x="969.0" y="669.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0E5B53" text-anchor="middle">Sangat layak huni</text>
+</g>
+        <text x="1268" y="671" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#48605A" text-anchor="end">3.262 jiwa</text>
+      </g>
+      <g id="Rank_Row_02_Babakan">
+        <line x1="156" y1="694" x2="1284" y2="694" stroke="#D5E0DA"/>
+        <text x="172" y="729" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#0E5B53" text-anchor="start">#02</text>
+        <text x="256" y="729" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Babakan</text>
+        <text x="500" y="729" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Tengah</text>
+        <rect x="708" y="719" width="72" height="8" rx="4" fill="#F7F6F0"/>
+        <rect x="708" y="719" width="54" height="8" rx="4" fill="#6ca77e"/>
+        <text x="796" y="729" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">0,76</text>
+        <g>
+  <rect x="888" y="709" width="162" height="28" rx="14.0" fill="#EDF5EF"/>
+  <text x="969.0" y="727.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#287266" text-anchor="middle">Layak huni</text>
+</g>
+        <text x="1268" y="729" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#48605A" text-anchor="end">14.820 jiwa</text>
+      </g>
+      <g id="Rank_Row_03_Batutulis">
+        <line x1="156" y1="752" x2="1284" y2="752" stroke="#D5E0DA"/>
+        <text x="172" y="787" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#0E5B53" text-anchor="start">#03</text>
+        <text x="256" y="787" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Batutulis</text>
+        <text x="500" y="787" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Selatan</text>
+        <rect x="708" y="777" width="72" height="8" rx="4" fill="#F7F6F0"/>
+        <rect x="708" y="777" width="54" height="8" rx="4" fill="#6ca77e"/>
+        <text x="796" y="787" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">0,76</text>
+        <g>
+  <rect x="888" y="767" width="162" height="28" rx="14.0" fill="#EDF5EF"/>
+  <text x="969.0" y="785.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#287266" text-anchor="middle">Layak huni</text>
+</g>
+        <text x="1268" y="787" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#48605A" text-anchor="end">12.410 jiwa</text>
+      </g>
+      <g id="Rank_Row_04_Gudang">
+        <line x1="156" y1="810" x2="1284" y2="810" stroke="#D5E0DA"/>
+        <text x="172" y="845" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#48605A" text-anchor="start">#04</text>
+        <text x="256" y="845" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Gudang</text>
+        <text x="500" y="845" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Tengah</text>
+        <rect x="708" y="835" width="72" height="8" rx="4" fill="#F7F6F0"/>
+        <rect x="708" y="835" width="53" height="8" rx="4" fill="#6ca77e"/>
+        <text x="796" y="845" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">0,74</text>
+        <g>
+  <rect x="888" y="825" width="162" height="28" rx="14.0" fill="#EDF5EF"/>
+  <text x="969.0" y="843.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#287266" text-anchor="middle">Layak huni</text>
+</g>
+        <text x="1268" y="845" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#48605A" text-anchor="end">8.940 jiwa</text>
+      </g>
+      <g id="Rank_Row_05_Paledang">
+        <line x1="156" y1="868" x2="1284" y2="868" stroke="#D5E0DA"/>
+        <text x="172" y="903" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#48605A" text-anchor="start">#05</text>
+        <text x="256" y="903" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Paledang</text>
+        <text x="500" y="903" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Tengah</text>
+        <rect x="708" y="893" width="72" height="8" rx="4" fill="#F7F6F0"/>
+        <rect x="708" y="893" width="52" height="8" rx="4" fill="#6ca77e"/>
+        <text x="796" y="903" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">0,73</text>
+        <g>
+  <rect x="888" y="883" width="162" height="28" rx="14.0" fill="#EDF5EF"/>
+  <text x="969.0" y="901.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#287266" text-anchor="middle">Layak huni</text>
+</g>
+        <text x="1268" y="903" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#48605A" text-anchor="end">11.630 jiwa</text>
+      </g>
+      <g id="Rank_Row_06_Kebon_Kalapa">
+        <line x1="156" y1="926" x2="1284" y2="926" stroke="#D5E0DA"/>
+        <text x="172" y="961" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#48605A" text-anchor="start">#06</text>
+        <text x="256" y="961" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Kebon Kalapa</text>
+        <text x="500" y="961" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Tengah</text>
+        <rect x="708" y="951" width="72" height="8" rx="4" fill="#F7F6F0"/>
+        <rect x="708" y="951" width="48" height="8" rx="4" fill="#6ca77e"/>
+        <text x="796" y="961" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">0,68</text>
+        <g>
+  <rect x="888" y="941" width="162" height="28" rx="14.0" fill="#EDF5EF"/>
+  <text x="969.0" y="959.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#287266" text-anchor="middle">Layak huni</text>
+</g>
+        <text x="1268" y="961" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#48605A" text-anchor="end">9.850 jiwa</text>
+      </g>
+      <g id="Rank_Row_07_Cibuluh">
+        <line x1="156" y1="984" x2="1284" y2="984" stroke="#D5E0DA"/>
+        <text x="172" y="1019" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#48605A" text-anchor="start">#07</text>
+        <text x="256" y="1019" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Cibuluh</text>
+        <text x="500" y="1019" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Utara</text>
+        <rect x="708" y="1009" width="72" height="8" rx="4" fill="#F7F6F0"/>
+        <rect x="708" y="1009" width="46" height="8" rx="4" fill="#6ca77e"/>
+        <text x="796" y="1019" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">0,65</text>
+        <g>
+  <rect x="888" y="999" width="162" height="28" rx="14.0" fill="#EDF5EF"/>
+  <text x="969.0" y="1017.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#287266" text-anchor="middle">Layak huni</text>
+</g>
+        <text x="1268" y="1019" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#48605A" text-anchor="end">24.190 jiwa</text>
+      </g>
+      <g id="Rank_Row_08_Kedung_Halang">
+        <line x1="156" y1="1042" x2="1284" y2="1042" stroke="#D5E0DA"/>
+        <text x="172" y="1077" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#48605A" text-anchor="start">#08</text>
+        <text x="256" y="1077" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Kedung Halang</text>
+        <text x="500" y="1077" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Utara</text>
+        <rect x="708" y="1067" width="72" height="8" rx="4" fill="#F7F6F0"/>
+        <rect x="708" y="1067" width="43" height="8" rx="4" fill="#6ca77e"/>
+        <text x="796" y="1077" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">0,60</text>
+        <g>
+  <rect x="888" y="1057" width="162" height="28" rx="14.0" fill="#EEF3E3"/>
+  <text x="969.0" y="1075.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4F6B35" text-anchor="middle">Cukup layak huni</text>
+</g>
+        <text x="1268" y="1077" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#48605A" text-anchor="end">11.020 jiwa</text>
+      </g>
+      <g id="Rank_Row_09_Baranangsiang">
+        <line x1="156" y1="1100" x2="1284" y2="1100" stroke="#D5E0DA"/>
+        <text x="172" y="1135" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#48605A" text-anchor="start">#09</text>
+        <text x="256" y="1135" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Baranangsiang</text>
+        <text x="500" y="1135" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Timur</text>
+        <rect x="708" y="1125" width="72" height="8" rx="4" fill="#F7F6F0"/>
+        <rect x="708" y="1125" width="42" height="8" rx="4" fill="#b8cf8b"/>
+        <text x="796" y="1135" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">0,59</text>
+        <g>
+  <rect x="888" y="1115" width="162" height="28" rx="14.0" fill="#EEF3E3"/>
+  <text x="969.0" y="1133.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4F6B35" text-anchor="middle">Cukup layak huni</text>
+</g>
+        <text x="1268" y="1135" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#48605A" text-anchor="end">28.640 jiwa</text>
+      </g>
+      <g id="Rank_Row_10_Ciwaringin">
+        <line x1="156" y1="1158" x2="1284" y2="1158" stroke="#D5E0DA"/>
+        <text x="172" y="1193" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#48605A" text-anchor="start">#10</text>
+        <text x="256" y="1193" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Ciwaringin</text>
+        <text x="500" y="1193" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Tengah</text>
+        <rect x="708" y="1183" width="72" height="8" rx="4" fill="#F7F6F0"/>
+        <rect x="708" y="1183" width="43" height="8" rx="4" fill="#6ca77e"/>
+        <text x="796" y="1193" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">0,61</text>
+        <g>
+  <rect x="888" y="1173" width="162" height="28" rx="14.0" fill="#EDF5EF"/>
+  <text x="969.0" y="1191.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#287266" text-anchor="middle">Layak huni</text>
+</g>
+        <text x="1268" y="1193" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#48605A" text-anchor="end">8.170 jiwa</text>
+      </g>
+      <g id="Rank_Row_11_Cibogor">
+        <line x1="156" y1="1216" x2="1284" y2="1216" stroke="#D5E0DA"/>
+        <text x="172" y="1251" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#48605A" text-anchor="start">#11</text>
+        <text x="256" y="1251" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Cibogor</text>
+        <text x="500" y="1251" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Tengah</text>
+        <rect x="708" y="1241" width="72" height="8" rx="4" fill="#F7F6F0"/>
+        <rect x="708" y="1241" width="43" height="8" rx="4" fill="#6ca77e"/>
+        <text x="796" y="1251" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">0,60</text>
+        <g>
+  <rect x="888" y="1231" width="162" height="28" rx="14.0" fill="#EEF3E3"/>
+  <text x="969.0" y="1249.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4F6B35" text-anchor="middle">Cukup layak huni</text>
+</g>
+        <text x="1268" y="1251" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#48605A" text-anchor="end">12.950 jiwa</text>
+      </g>
+      <g id="Rank_Row_12_Bantarjati">
+        <line x1="156" y1="1274" x2="1284" y2="1274" stroke="#D5E0DA"/>
+        <text x="172" y="1309" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#48605A" text-anchor="start">#12</text>
+        <text x="256" y="1309" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">Bantarjati</text>
+        <text x="500" y="1309" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Utara</text>
+        <rect x="708" y="1299" width="72" height="8" rx="4" fill="#F7F6F0"/>
+        <rect x="708" y="1299" width="42" height="8" rx="4" fill="#b8cf8b"/>
+        <text x="796" y="1309" font-family="'JetBrains Mono', Consolas, monospace" font-size="14.5" font-weight="700" fill="#173B38" text-anchor="start">0,59</text>
+        <g>
+  <rect x="888" y="1289" width="162" height="28" rx="14.0" fill="#EEF3E3"/>
+  <text x="969.0" y="1307.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4F6B35" text-anchor="middle">Cukup layak huni</text>
+</g>
+        <text x="1268" y="1309" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#48605A" text-anchor="end">25.310 jiwa</text>
+      </g>
+    </g>
+
+    <g id="Ranking_Pagination_Footer">
+      <line x1="156" y1="1352" x2="1284" y2="1352" stroke="#D5E0DA"/>
+      <text x="164" y="1392" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#48605A" text-anchor="start">Menampilkan 1 sampai 12 dari 68 kelurahan</text>
+      <g>
+  <rect x="968" y="1370" width="36" height="34" rx="17.0" fill="#F7F6F0" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="986.0" y="1391.55" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#48605A" text-anchor="middle">←</text>
+</g>
+      <g>
+  <rect x="1012" y="1370" width="36" height="34" rx="17.0" fill="#0E5B53"/>
+  <text x="1030.0" y="1391.55" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFEFA" text-anchor="middle">1</text>
+</g>
+      <g>
+  <rect x="1056" y="1370" width="36" height="34" rx="17.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="1074.0" y="1391.55" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#173B38" text-anchor="middle">2</text>
+</g>
+      <g>
+  <rect x="1100" y="1370" width="36" height="34" rx="17.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="1118.0" y="1391.55" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#173B38" text-anchor="middle">3</text>
+</g>
+      <g>
+  <rect x="1144" y="1370" width="36" height="34" rx="17.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="1162.0" y="1391.55" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#173B38" text-anchor="middle">4</text>
+</g>
+      <g>
+  <rect x="1188" y="1370" width="36" height="34" rx="17.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="1206.0" y="1391.55" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#173B38" text-anchor="middle">5</text>
+</g>
+      <g>
+  <rect x="1232" y="1370" width="36" height="34" rx="17.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="1250.0" y="1391.55" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#173B38" text-anchor="middle">→</text>
+</g>
+    </g>
+  </g>
+
+  <g id="Global_Footer" transform="translate(0, 1484)">
+  <rect x="0" y="0" width="1440" height="196" fill="#0E5B53"/>
+  <g id="Footer_Brand" transform="translate(120, 38) scale(1.0)">
+  <g id="Footer_Brand_Mark">
+    <circle cx="16" cy="16" r="15.5" fill="#196B62" stroke="#FFFEFA" stroke-width="1" stroke-opacity="0.22"/>
+    <path d="M5,23 C9,21 13,22 16,23 C19,24 23,22 27,23 C25,28 20.8,31 16,31 C11.2,31 7,28 5,23 Z" fill="#7EA36B"/>
+    <path d="M15.5,23 C19,23.5 23,22 27,23 C25.2,27.6 21,30.8 16.2,31 L14.2,27 Z" fill="#5BA896"/>
+    <path d="M16.5,22.5 C14.5,24.8 17.5,27 14.8,30.8" fill="none" stroke="#FFFEFA" stroke-width="1.7" stroke-linecap="round"/>
+    <rect x="6.5" y="14" width="5.2" height="9" rx="1" fill="#7CC0AD"/>
+    <line x1="7.6" y1="16.2" x2="10.6" y2="16.2" stroke="#0E5B53" stroke-width="1.1"/>
+    <line x1="7.6" y1="18.4" x2="10.6" y2="18.4" stroke="#0E5B53" stroke-width="1.1"/>
+    <line x1="7.6" y1="20.6" x2="10.6" y2="20.6" stroke="#0E5B53" stroke-width="1.1"/>
+    <rect x="20.3" y="15" width="5.2" height="8" rx="1" fill="#7CC0AD"/>
+    <rect x="21.5" y="16.5" width="2.8" height="2" rx="0.4" fill="#0E5B53"/>
+    <rect x="21.5" y="19.5" width="2.8" height="2" rx="0.4" fill="#0E5B53"/>
+    <path d="M13.6,23 L14.6,10.5 L17.4,10.5 L18.4,23 Z" fill="#FFFEFA"/>
+    <line x1="16" y1="12" x2="16" y2="21.5" stroke="#0E5B53" stroke-width="1.1"/>
+    <path d="M16,3.2 C18.2,4.8 18.6,7.4 16.8,9.8 L15.1,9.8 C14.4,7.5 14.6,5.1 16,3.2 Z" fill="#FFFEFA"/>
+    <line x1="13.2" y1="10.3" x2="18.8" y2="10.3" stroke="#FFFEFA" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="41" y="21.5" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="500" fill="#FFFEFA" letter-spacing="-0.01em">ruang<tspan font-weight="800" fill="#DCECE5">bogor</tspan></text>
+</g>
+  <text x="120" y="96" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#DCECE5" fill-opacity="0.9" text-anchor="start">Atlas WebGIS kelayakhunian 68 kelurahan</text>
+  <text x="120" y="116" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#DCECE5" fill-opacity="0.9" text-anchor="start">dan 6 kecamatan di Kota Bogor.</text>
+  <text x="120" y="156" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#DCECE5" fill-opacity="0.65" text-anchor="start">ruangbogor · Kota Bogor Urban Livability Atlas</text>
+
+  <g id="Footer_Nav_Column" transform="translate(560, 42)">
+    <text x="0" y="0" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#DCECE5" fill-opacity="0.75" text-anchor="start" letter-spacing="0.1em">HALAMAN</text>
+    <text x="0" y="28" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Landing Page</text>
+    <text x="0" y="52" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Peta Interaktif</text>
+    <text x="0" y="76" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Statistik Kota</text>
+    <text x="0" y="100" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Peringkat Wilayah</text>
+    <text x="160" y="28" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Bandingkan Wilayah</text>
+    <text x="160" y="52" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Tanya Bogor</text>
+    <text x="160" y="76" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Metodologi</text>
+  </g>
+
+  <g id="Footer_Data_Sources" transform="translate(960, 42)">
+    <text x="0" y="0" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#DCECE5" fill-opacity="0.75" text-anchor="start" letter-spacing="0.1em">SUMBER DATA SPASIAL</text>
+    <text x="0" y="28" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">RBI BIG 1:25.000 &amp; OpenStreetMap</text>
+    <text x="0" y="50" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">SIMDATA Kota Bogor &amp; Kemendikbud</text>
+    <text x="0" y="76" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#DCECE5" fill-opacity="0.8" text-anchor="start">Rentang pemutakhiran atribut: 2023 - 2026</text>
+  </g>
+</g>
+</g>
+</svg>

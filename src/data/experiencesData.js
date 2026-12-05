@@ -34,7 +34,7 @@ export const EXPERIENCES_DATA = [
   },
   {
     id: 'journal-published',
-    title: 'Publish Jurnal',
+    title: 'Journal Publication',
     organization: 'Djtechno : Jurnal Teknologi Informasi',
     category: 'Scientific Publication',
     year: '2025',
@@ -107,7 +107,7 @@ export const EXPERIENCES_DATA = [
   {
     id: 'ruma-treasurer',
     title: 'Treasurer',
-    organization: 'RUMA Organization',
+    organization: 'Social Mini Project (RUMA)',
     category: 'Leadership & Finance',
     year: '2026',
     images: ['/experience/treasurer.webp'],
@@ -121,7 +121,7 @@ export const EXPERIENCES_DATA = [
   {
     id: 'ruma-volunteer',
     title: 'Volunteer',
-    organization: 'RUMA Organization',
+    organization: 'Social Mini Project (RUMA)',
     category: 'Social Impact',
     year: '2026',
     images: ['/experience/volunteer.webp'],

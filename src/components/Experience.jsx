@@ -232,6 +232,9 @@ function Experience({ onNavigateToExperiences }) {
               <div className="storyboard-frame-card">
                 {/* Documentary Showcase Header */}
                 <div className="storyboard-doc-topline">
+                  <span className="doc-topline-cat">
+                    {activeExperience.category}
+                  </span>
                   <button
                     type="button"
                     className="doc-collapse-btn"
@@ -357,9 +360,6 @@ function Experience({ onNavigateToExperiences }) {
                   className="storyboard-detail-content"
                 >
                   <div className="storyboard-detail-header">
-                    <span className="storyboard-detail-cat">
-                      {activeExperience.category}
-                    </span>
                     <h4 className="storyboard-detail-title">
                       {activeExperience.title.trim()}
                     </h4>

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0E3B34" flood-opacity="0.07"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0E3B34" flood-opacity="0.04"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="124%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0E3B34" flood-opacity="0.09"/>
+    </filter>
+    <filter id="mapShadow" x="-12%" y="-12%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#0E3B34" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="indexScaleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C9895B"/>
+      <stop offset="25%" stop-color="#D8B56A"/>
+      <stop offset="50%" stop-color="#B8CF8B"/>
+      <stop offset="75%" stop-color="#6CA77E"/>
+      <stop offset="100%" stop-color="#2E7468"/>
+    </linearGradient>
+    <linearGradient id="heroWashGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAF3EE"/>
+      <stop offset="55%" stop-color="#F3F6EE"/>
+      <stop offset="100%" stop-color="#F7F6F0"/>
+    </linearGradient>
+    <linearGradient id="darkBannerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E5B53"/>
+      <stop offset="100%" stop-color="#144943"/>
+    </linearGradient>
+    <linearGradient id="drawerHeaderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCECE5"/>
+      <stop offset="100%" stop-color="#CBE2D8"/>
+    </linearGradient>
+    <radialGradient id="chatStageGlow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#DFEFE8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F7F6F0" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+<g id="06_Tanya_Bogor_Spatial_Assistant">
+  <rect x="0" y="0" width="1440" height="900" fill="#F7F6F0"/>
+  <g id="Top_Navbar">
+  <rect x="0" y="0" width="1440" height="58" fill="#FFFEFA"/>
+  <line x1="0" y1="58" x2="1440" y2="58" stroke="#D5E0DA" stroke-width="1"/>
+  <g id="Navbar_Brand" transform="translate(44, 13) scale(1.0)">
+  <g id="Navbar_Brand_Mark">
+    <circle cx="16" cy="16" r="15.5" fill="#E3F0EA" stroke="#0E5B53" stroke-width="1" stroke-opacity="0.22"/>
+    <path d="M5,23 C9,21 13,22 16,23 C19,24 23,22 27,23 C25,28 20.8,31 16,31 C11.2,31 7,28 5,23 Z" fill="#7EA36B"/>
+    <path d="M15.5,23 C19,23.5 23,22 27,23 C25.2,27.6 21,30.8 16.2,31 L14.2,27 Z" fill="#287266"/>
+    <path d="M16.5,22.5 C14.5,24.8 17.5,27 14.8,30.8" fill="none" stroke="#FFFEFA" stroke-width="1.7" stroke-linecap="round"/>
+    <rect x="6.5" y="14" width="5.2" height="9" rx="1" fill="#287266"/>
+    <line x1="7.6" y1="16.2" x2="10.6" y2="16.2" stroke="#DCECE5" stroke-width="1.1"/>
+    <line x1="7.6" y1="18.4" x2="10.6" y2="18.4" stroke="#DCECE5" stroke-width="1.1"/>
+    <line x1="7.6" y1="20.6" x2="10.6" y2="20.6" stroke="#DCECE5" stroke-width="1.1"/>
+    <rect x="20.3" y="15" width="5.2" height="8" rx="1" fill="#287266"/>
+    <rect x="21.5" y="16.5" width="2.8" height="2" rx="0.4" fill="#DCECE5"/>
+    <rect x="21.5" y="19.5" width="2.8" height="2" rx="0.4" fill="#DCECE5"/>
+    <path d="M13.6,23 L14.6,10.5 L17.4,10.5 L18.4,23 Z" fill="#0E5B53"/>
+    <line x1="16" y1="12" x2="16" y2="21.5" stroke="#DCECE5" stroke-width="1.1"/>
+    <path d="M16,3.2 C18.2,4.8 18.6,7.4 16.8,9.8 L15.1,9.8 C14.4,7.5 14.6,5.1 16,3.2 Z" fill="#0E5B53"/>
+    <line x1="13.2" y1="10.3" x2="18.8" y2="10.3" stroke="#0E5B53" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="41" y="21.5" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="500" fill="#173B38" letter-spacing="-0.01em">ruang<tspan font-weight="800" fill="#0E5B53">bogor</tspan></text>
+</g>
+  <g id="Navbar_Links">
+        <text x="499.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Peta</text>
+    <text x="571.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Statistik</text>
+    <text x="658.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Peringkat</text>
+    <text x="757.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Bandingkan</text>
+    <text x="865.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0E5B53" text-anchor="middle">Tanya Bogor</text>
+    <rect x="824" y="55.5" width="82" height="2.5" rx="1.2" fill="#0E5B53"/>
+    <text x="972.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Metodologi</text>
+  </g>
+</g>
+
+  <!-- LEFT DARK-GREEN SIDEBAR (335px) -->
+  <g id="Assistant_Left_Sidebar">
+    <rect x="0" y="58" width="335" height="842" fill="#0E5B53"/>
+    <text x="36" y="118" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#DCECE5" text-anchor="start" letter-spacing="0.1em">PENCARIAN DATA SPASIAL</text>
+    <text x="36" y="162" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" fill="#FFFEFA" text-anchor="start">Tanya Bogor</text>
+    <text x="36" y="198" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#DCECE5" text-anchor="start">Telusuri profil kelurahan, perbandingan</text>
+    <text x="36" y="218" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#DCECE5" text-anchor="start">dua wilayah, dan jangkauan fasilitas</text>
+    <text x="36" y="238" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#DCECE5" text-anchor="start">melalui percakapan langsung.</text>
+
+    <line x1="36" y1="272" x2="299" y2="272" stroke="#2D7870"/>
+
+    <text x="36" y="308" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#DCECE5" text-anchor="start" letter-spacing="0.08em">CAKUPAN ANALISIS LANGSUNG</text>
+    <g id="Assistant_Capabilities_List">
+      <rect x="36" y="328" width="263" height="46" rx="10" fill="#156960"/>
+      <text x="52" y="356" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FFFEFA" text-anchor="start">✓  Profil &amp; skor 68 kelurahan</text>
+
+      <rect x="36" y="384" width="263" height="46" rx="10" fill="#156960"/>
+      <text x="52" y="412" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FFFEFA" text-anchor="start">✓  Perbandingan langsung 2 wilayah</text>
+
+      <rect x="36" y="440" width="263" height="46" rx="10" fill="#156960"/>
+      <text x="52" y="468" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FFFEFA" text-anchor="start">✓  Blank spot &amp; jarak faskes terdekat</text>
+
+      <rect x="36" y="496" width="263" height="46" rx="10" fill="#156960"/>
+      <text x="52" y="524" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FFFEFA" text-anchor="start">✓  Agregasi skor 6 kecamatan</text>
+    </g>
+
+    <text x="36" y="846" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#DCECE5" fill-opacity="0.78" text-anchor="start">Menjawab langsung dari atribut 68 kelurahan</text>
+    <text x="36" y="864" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#DCECE5" fill-opacity="0.78" text-anchor="start">dan hasil analisis buffer spasial Kota Bogor.</text>
+  </g>
+
+  <!-- RIGHT CHAT STAGE (x=335..1440) -->
+  <g id="Assistant_Chat_Stage">
+    <rect x="335" y="58" width="1105" height="842" fill="url(#chatStageGlow)"/>
+
+    <g id="Chat_Session_Header">
+      <g>
+  <rect x="752" y="86" width="272" height="30" rx="15.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="888.0" y="105.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#48605A" text-anchor="middle">Sesi Pencarian Data Spasial · 68 Kelurahan</text>
+</g>
+    </g>
+
+    <!-- User Query Bubble -->
+    <g id="Chat_User_Message">
+      <rect x="788" y="148" width="452" height="52" rx="16" fill="#0E5B53" filter="url(#softShadow)"/>
+      <text x="814" y="179" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#FFFEFA" text-anchor="start">Bandingkan Pabaton dengan Bantarjati secara singkat.</text>
+    </g>
+
+    <!-- Assistant Spatial Response Card -->
+    <g id="Chat_Assistant_Response">
+      <circle cx="516" cy="246" r="18" fill="#DCECE5" stroke="#D5E0DA"/>
+      <text x="516" y="251" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="800" fill="#0E5B53" text-anchor="middle">RB</text>
+
+      <rect x="548" y="224" width="692" height="294" rx="20" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1" filter="url(#cardShadow)"/>
+      <text x="578" y="262" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#173B38" text-anchor="start">Perbandingan Spasial: Pabaton vs Bantarjati</text>
+      <text x="578" y="288" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Pabaton (#1 · Bogor Tengah) unggul +0,41 poin atas Bantarjati (#12 · Bogor Utara).</text>
+
+      <g id="Chat_Response_Mini_Cards">
+        <rect x="578" y="308" width="308" height="118" rx="14" fill="#F7F6F0" stroke="#D5E0DA" stroke-width="1"/>
+        <text x="600" y="336" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Pabaton · #1</text>
+        <text x="864" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#0E5B53" text-anchor="end">1,00</text>
+        <text x="600" y="366" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#48605A" text-anchor="start">Pendidikan 1,00 · Transportasi 1,00</text>
+        <text x="600" y="388" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#0E5B53" text-anchor="start">Cakupan faskes: 90,6% (jarak RS 577 m)</text>
+
+        <rect x="902" y="308" width="308" height="118" rx="14" fill="#F7F6F0" stroke="#D5E0DA" stroke-width="1"/>
+        <text x="924" y="336" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#173B38" text-anchor="start">Bantarjati · #12</text>
+        <text x="1188" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" fill="#B86B3D" text-anchor="end">0,59</text>
+        <text x="924" y="366" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#48605A" text-anchor="start">Kesehatan 0,96 · Sosial 0,70</text>
+        <text x="924" y="388" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#B86B3D" text-anchor="start">Unggul pada dimensi Kesehatan (+0,02)</text>
+      </g>
+
+      <g>
+  <rect x="578" y="450" width="198" height="36" rx="18.0" fill="#DCECE5"/>
+  <text x="677.0" y="472.2" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#0E5B53" text-anchor="middle">Buka halaman Bandingkan →</text>
+</g>
+      <g>
+  <rect x="788" y="450" width="172" height="36" rx="18.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="874.0" y="472.2" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#173B38" text-anchor="middle">Lihat Pabaton di Peta</text>
+</g>
+    </g>
+
+    <!-- Suggested Prompt Chips (2x2) -->
+    <g id="Suggested_Prompt_Chips">
+      <text x="548" y="566" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#48605A" text-anchor="start" letter-spacing="0.08em">PERTANYAAN CEPAT LAINNYA</text>
+      <rect x="548" y="582" width="338" height="46" rx="12" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="568" y="610" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#173B38" text-anchor="start">Rumah sakit terdekat dari lokasi saya</text>
+
+      <rect x="902" y="582" width="338" height="46" rx="12" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="922" y="610" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#173B38" text-anchor="start">Berapa jarak Bantarjati ke RS Hermina?</text>
+
+      <rect x="548" y="638" width="338" height="46" rx="12" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="568" y="666" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#173B38" text-anchor="start">Kelurahan mana yang perlu perhatian?</text>
+
+      <rect x="902" y="638" width="338" height="46" rx="12" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="922" y="666" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#173B38" text-anchor="start">Ringkasan skor 6 kecamatan di Bogor</text>
+    </g>
+
+    <!-- Floating Input Bar -->
+    <g id="Floating_Chat_Input_Bar">
+      <rect x="508" y="782" width="760" height="68" rx="18" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1" filter="url(#cardShadow)"/>
+      <text x="536" y="822" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#48605A" text-anchor="start">Sebutkan nama kelurahan atau bandingkan 2 wilayah...</text>
+      <rect x="1208" y="794" width="46" height="44" rx="12" fill="#0E5B53"/>
+      <text x="1231" y="822" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFEFA" text-anchor="middle">→</text>
+      <text x="888" y="874" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#48605A" text-anchor="middle">Tekan Enter untuk mengirim · Terhubung ke 68 kelurahan Kota Bogor.</text>
+    </g>
+  </g>
+</g>
+</svg>

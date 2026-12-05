@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3960" viewBox="0 0 1440 3960">
+  <defs>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0E3B34" flood-opacity="0.07"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0E3B34" flood-opacity="0.04"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="124%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0E3B34" flood-opacity="0.09"/>
+    </filter>
+    <filter id="mapShadow" x="-12%" y="-12%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#0E3B34" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="indexScaleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C9895B"/>
+      <stop offset="25%" stop-color="#D8B56A"/>
+      <stop offset="50%" stop-color="#B8CF8B"/>
+      <stop offset="75%" stop-color="#6CA77E"/>
+      <stop offset="100%" stop-color="#2E7468"/>
+    </linearGradient>
+    <linearGradient id="heroWashGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAF3EE"/>
+      <stop offset="55%" stop-color="#F3F6EE"/>
+      <stop offset="100%" stop-color="#F7F6F0"/>
+    </linearGradient>
+    <linearGradient id="darkBannerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E5B53"/>
+      <stop offset="100%" stop-color="#144943"/>
+    </linearGradient>
+    <linearGradient id="drawerHeaderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCECE5"/>
+      <stop offset="100%" stop-color="#CBE2D8"/>
+    </linearGradient>
+    <radialGradient id="chatStageGlow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#DFEFE8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F7F6F0" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+<g id="01_Landing_Page_RuangBogor">
+  <rect x="0" y="0" width="1440" height="3960" fill="#F7F6F0"/>
+  <g id="Top_Navbar">
+  <rect x="0" y="0" width="1440" height="58" fill="#FFFEFA"/>
+  <line x1="0" y1="58" x2="1440" y2="58" stroke="#D5E0DA" stroke-width="1"/>
+  <g id="Navbar_Brand" transform="translate(44, 13) scale(1.0)">
+  <g id="Navbar_Brand_Mark">
+    <circle cx="16" cy="16" r="15.5" fill="#E3F0EA" stroke="#0E5B53" stroke-width="1" stroke-opacity="0.22"/>
+    <path d="M5,23 C9,21 13,22 16,23 C19,24 23,22 27,23 C25,28 20.8,31 16,31 C11.2,31 7,28 5,23 Z" fill="#7EA36B"/>
+    <path d="M15.5,23 C19,23.5 23,22 27,23 C25.2,27.6 21,30.8 16.2,31 L14.2,27 Z" fill="#287266"/>
+    <path d="M16.5,22.5 C14.5,24.8 17.5,27 14.8,30.8" fill="none" stroke="#FFFEFA" stroke-width="1.7" stroke-linecap="round"/>
+    <rect x="6.5" y="14" width="5.2" height="9" rx="1" fill="#287266"/>
+    <line x1="7.6" y1="16.2" x2="10.6" y2="16.2" stroke="#DCECE5" stroke-width="1.1"/>
+    <line x1="7.6" y1="18.4" x2="10.6" y2="18.4" stroke="#DCECE5" stroke-width="1.1"/>
+    <line x1="7.6" y1="20.6" x2="10.6" y2="20.6" stroke="#DCECE5" stroke-width="1.1"/>
+    <rect x="20.3" y="15" width="5.2" height="8" rx="1" fill="#287266"/>
+    <rect x="21.5" y="16.5" width="2.8" height="2" rx="0.4" fill="#DCECE5"/>
+    <rect x="21.5" y="19.5" width="2.8" height="2" rx="0.4" fill="#DCECE5"/>
+    <path d="M13.6,23 L14.6,10.5 L17.4,10.5 L18.4,23 Z" fill="#0E5B53"/>
+    <line x1="16" y1="12" x2="16" y2="21.5" stroke="#DCECE5" stroke-width="1.1"/>
+    <path d="M16,3.2 C18.2,4.8 18.6,7.4 16.8,9.8 L15.1,9.8 C14.4,7.5 14.6,5.1 16,3.2 Z" fill="#0E5B53"/>
+    <line x1="13.2" y1="10.3" x2="18.8" y2="10.3" stroke="#0E5B53" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="41" y="21.5" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="500" fill="#173B38" letter-spacing="-0.01em">ruang<tspan font-weight="800" fill="#0E5B53">bogor</tspan></text>
+</g>
+  <g id="Navbar_Links">
+        <text x="499.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Peta</text>
+    <text x="571.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Statistik</text>
+    <text x="658.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Peringkat</text>
+    <text x="757.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Bandingkan</text>
+    <text x="865.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Tanya Bogor</text>
+    <text x="972.0" y="34" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#48605A" text-anchor="middle">Metodologi</text>
+  </g>
+</g>
+
+  <!-- HERO SECTION WITH VECTOR PANORAMA -->
+  <g id="Hero_Section">
+    <rect x="0" y="58" width="1440" height="690" fill="url(#heroWashGrad)"/>
+    <g id="Hero_Watercolor_Panorama_Vector" opacity="0.55">
+      <path d="M0,560 Q260,430 520,510 T1040,470 T1440,535 L1440,748 L0,748 Z" fill="#CFE3DA"/>
+      <path d="M180,560 L390,395 L610,560 Z" fill="#B9D5C9" opacity="0.65"/>
+      <path d="M780,560 L1030,375 L1290,560 Z" fill="#C3DCD1" opacity="0.55"/>
+      <path d="M0,610 Q360,545 720,590 T1440,575 L1440,748 L0,748 Z" fill="#DCECE5"/>
+      <!-- Subtle Tugu Kujang & Conservatory silhouettes -->
+      <path d="M212,565 L216,492 L222,492 L226,565 Z" fill="#9BBDB0"/>
+      <path d="M219,472 C224,477 224,484 220,490 L217,490 C215,484 215,477 219,472 Z" fill="#9BBDB0"/>
+      <path d="M1160,565 C1160,532 1220,532 1220,565 Z" fill="#A6C6B9"/>
+    </g>
+
+    <g>
+  <rect x="588" y="132" width="264" height="30" rx="15.0" fill="#DCECE5"/>
+  <text x="720.0" y="150.675" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0E5B53" text-anchor="middle">ATLAS WEBGIS KOTA BOGOR · 68 KELURAHAN</text>
+</g>
+    <text x="720" y="224" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#173B38" text-anchor="middle">Kelurahan mana di Kota Bogor</text>
+    <text x="720" y="288" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#0E5B53" text-anchor="middle">yang paling layak huni?</text>
+    <line x1="480" y1="300" x2="960" y2="300" stroke="#0E5B53" stroke-width="2" stroke-opacity="0.28"/>
+
+    <text x="720" y="344" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" fill="#48605A" text-anchor="middle">Bandingkan indeks kelayakhunian 68 kelurahan dan 6 kecamatan berdasarkan data fasilitas</text>
+    <text x="720" y="368" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" fill="#48605A" text-anchor="middle">kesehatan, sekolah, ruang terbuka hijau, jaringan jalan, ekonomi, dan kependudukan.</text>
+
+    <g id="Hero_CTAs">
+      <g id="CTA_Open_Map">
+  <rect x="496" y="408" width="236" height="48" rx="24.0" fill="#0E5B53"/>
+  <text x="614.0" y="436.9" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFEFA" text-anchor="middle">Buka peta 68 kelurahan →</text>
+</g>
+      <g id="CTA_Open_Ranking">
+  <rect x="746" y="408" width="198" height="48" rx="24.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="845.0" y="436.9" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#173B38" text-anchor="middle">Lihat tabel peringkat</text>
+</g>
+    </g>
+  </g>
+
+  <!-- INTERACTIVE PREVIEW WIDGET -->
+  <g id="Interactive_Map_Preview_Widget">
+    <rect x="128" y="650" width="1184" height="680" rx="24" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1" filter="url(#cardShadow)"/>
+    <g id="Preview_Dimension_Tabs">
+      <text x="164" y="695" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#0E5B53" text-anchor="start">ruangbogor</text>
+            <g>
+  <rect x="360" y="674" width="134" height="32" rx="16.0" fill="#0E5B53"/>
+  <text x="427.0" y="694.2" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFEFA" text-anchor="middle">Indeks Kelayakan</text>
+</g>
+      <g>
+  <rect x="502" y="674" width="92" height="32" rx="16.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="548.0" y="694.2" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#48605A" text-anchor="middle">Kesehatan</text>
+</g>
+      <g>
+  <rect x="602" y="674" width="96" height="32" rx="16.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="650.0" y="694.2" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#48605A" text-anchor="middle">Pendidikan</text>
+</g>
+      <g>
+  <rect x="706" y="674" width="72" height="32" rx="16.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="742.0" y="694.2" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#48605A" text-anchor="middle">Sosial</text>
+</g>
+      <g>
+  <rect x="786" y="674" width="96" height="32" rx="16.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="834.0" y="694.2" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#48605A" text-anchor="middle">Lingkungan</text>
+</g>
+      <g>
+  <rect x="890" y="674" width="102" height="32" rx="16.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="941.0" y="694.2" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#48605A" text-anchor="middle">Transportasi</text>
+</g>
+      <g>
+  <rect x="1000" y="674" width="82" height="32" rx="16.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="1041.0" y="694.2" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#48605A" text-anchor="middle">Ekonomi</text>
+</g>
+    </g>
+    <line x1="128" y1="724" x2="1312" y2="724" stroke="#D5E0DA"/>
+
+    <!-- Left Map Pane -->
+    <g id="Preview_Left_Map_Pane">
+      <rect x="156" y="748" width="648" height="552" rx="18" fill="#F7F6F0" stroke="#D5E0DA" stroke-width="1"/>
+      <g id="Landing_Preview_Bogor_Map" transform="translate(234, 764) scale(1.88)">
+  <g id="Radar_Guide_Rings">
+    <circle cx="132" cy="128" r="62" fill="none" stroke="#0E5B53" stroke-opacity="0.11" stroke-width="0.48" stroke-dasharray="3 3"/>
+    <circle cx="132" cy="128" r="96" fill="none" stroke="#0E5B53" stroke-opacity="0.11" stroke-width="0.48" stroke-dasharray="3 3"/>
+    <circle cx="132" cy="128" r="126" fill="none" stroke="#0E5B53" stroke-opacity="0.11" stroke-width="0.48" stroke-dasharray="3 3"/>
+  </g>
+  <g id="Bogor_68_Kelurahan_Polygons" filter="url(#mapShadow)">
+    <path id="Kel_01_Pabaton" d="M137.9,123.1L137.3,106.2L133.6,106.8L134,114.4L130.9,115.5L130.3,117.5L131.4,117.6L131.4,120.2L129.8,127.8L133,128.5L134.4,125L136.4,124.2Z" fill="#2e7468" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_02_Babakan" d="M158,107.6L154.7,107.3L154.2,106L151.6,105.6L149.8,106.7L146.7,106.8L144.4,109.2L142.3,109.4L141.6,112.7L142.6,115.8L144.6,117.8L144.5,122.6L148.1,127L148.7,130.7L150.4,130.5L152.1,129.7L151.3,125.3L151.8,123.1L154.8,121.2L155.2,118.5L157.8,116.7L158.6,115.1L158.6,111.3L157.4,108.9L158,108.2Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_03_Batutulis" d="M162.7,161.9L156.8,156.7L154.8,160L151.5,160.1L148.3,162L146.6,160.4L147.6,162L147,162.2L147.6,165.9L152,167.1L151.1,171.1L155.1,171L155.9,172.6L156.8,171.9L155.4,170.5L156.5,170L154.7,169.2L154.8,168.2L155.5,169L156.5,167.3L159.9,166.7L159.7,163.2L162.2,162.3Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_04_Gudang" d="M140.2,137.7L138.3,138.3L135.2,142L137,143.3L138.8,143.2L141.2,145.8L143.1,145.8L143.1,146.8L145.1,147.1L145.8,149L147.3,150.1L148.6,148.3L149.3,149.3L149.8,148.6L144.9,144.2L140.7,138.6Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_05_Paledang" d="M144.5,122.6L142.9,122L139.4,123.7L137.9,123L134.4,125L133,128.5L125.7,126.9L125.9,129.3L128.3,133L127.6,133.7L125.4,132.7L124.4,133.5L130,136.6L128.6,139.5L131.1,139.3L131,143.6L131.7,144.9L133.8,141.4L135.2,142L139.5,137.6L149.6,135.5L148.1,127L145.5,123.3Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_06_Kebon_Kalapa" d="M124.4,117.9L121.9,119.2L120,115.5L117.7,113.8L116.1,117.1L114.8,116.4L112.8,119L113.6,121.7L115.1,123L118.2,121.7L119.9,121.9L119.9,123L117.7,125.3L119.4,126.3L125.3,126.8L124.4,123.6Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_07_Cibuluh" d="M175.7,60.1L176.4,58.5L178,58L176.2,57.3L170.6,66.8L164.6,70.5L161.4,75.6L158.4,78.1L156.1,77.9L156.7,76.5L156,76L152.8,80.2L153.6,86.4L152.7,87.8L154.2,88.1L155.5,86.4L157.6,86.4L163.6,87.2L167.4,89.3L167.5,88.2L169.6,87.4L169.8,84.1L170.7,83.6L170.3,82.5L172.5,80.1L172.4,76.2L173.7,72.1L173.2,69.4L175.3,64.2L174.8,61.2L175.5,60.4Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_08_Kedung_Halang" d="M156.4,56.2L155.4,56.2L154.8,54.7L154.6,55.5L153.4,54.9L152.8,56L150.3,54.5L150.4,48.4L148.6,48.4L146.2,44.3L142.5,47.9L142.5,50.4L145.3,51.3L145.5,52.1L143.6,56.5L144.7,61.5L149.7,63.8L150.6,68.6L153.6,70.1L156.1,74.7L156.7,76.5L156.1,77.9L158.4,78.1L162,75L164.6,70.5L169.2,67.7L169.1,64.3L159.2,63.2L156.3,56.6Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_09_Baranangsiang" d="M169.1,140.3L167.2,130.2L164.8,130.5L151.8,139.5L149.6,135.5L145.2,136.4L150.8,143.8L156.8,148.8L156.2,153L156.8,155L162.4,157.3L166.8,158L168.8,160.4L170.6,164.8L171.7,163.6L170.9,162.4L171.9,162.8L175.2,160.9L176,159.2L177.2,159.3L175.3,157.5L173.9,158.3L173.5,157L172.4,157.5L172.4,153.8L170.9,154.2L170.5,152.8L169.7,152.8L169,150.2L170.5,149.7L169.7,144.6L167.7,143.5L169.5,143.2Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_10_Ciwaringin" d="M130.8,97.5L125.9,97.3L125.6,94.2L124.6,93.8L124.4,123.6L125.3,126.8L128.9,115.6L128.1,112.6L131.2,106.9L129.5,102.7L130.7,98.4Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_11_Cibogor" d="M129.8,127.8L131.4,120.4L131.4,117.6L130.3,117.5L130.9,115.5L134,114.4L133.6,106.8L130.3,108.9L128.1,112.7L128.9,115.6L128,116.7L125.7,126.9L127.2,127.3Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_12_Bantarjati" d="M163.4,87.3L155.5,86.4L154.2,88.1L152.7,87.8L152.7,91.1L147.9,97.4L145.1,98.4L143.2,103.3L138.9,106.4L141.4,109.1L143.3,109.4L146.3,107.8L146.7,106.8L149.8,106.7L151.6,105.6L154.2,106L154.7,107.3L158,107.6L157.8,100L161.4,95.1L161.2,91.7L162.3,88.8L163.3,88.3Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_13_Empang" d="M135.2,142L133.8,141.4L132,145L134.1,148.6L134.7,153L136.9,153.3L139.9,155.5L139.8,160.5L142.9,159.5L143.9,161.4L146.2,161.2L147,162.2L147.6,162L146.6,160.4L148.3,162L151.7,160.1L148.2,156.4L145.4,151.1L137.8,145.7L137.5,143.2L136.8,143.2Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_14_Bondongan" d="M149.8,148.6L149.3,149.3L148.6,148.3L147.3,150.1L145.8,149L145.1,147.1L143.1,146.8L143.1,145.8L141.2,145.8L138.8,143.2L137.5,143.2L137.8,145.7L145.4,151.1L149.9,158.5L151.8,160.1L154.5,160.1L156.8,156.7L150.3,149.1Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_15_Tanah_Sareal" d="M152.8,87.4L150.9,87.3L145.1,83.2L142,88.3L135,93.2L136.9,94.8L137.1,102.7L141.1,104.2L143.1,103.4L145.1,98.4L147.9,97.4L152.8,91L152.2,88.6Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_16_Kedung_Badak" d="M156,76.2L156.1,74.7L154.1,70.7L150.5,68.4L149.4,70.3L140.7,71L140.3,71.8L134.3,71L126.7,71.6L126.1,76.3L126.7,76.5L125.4,81.3L125.6,82L127.3,81.5L127.2,82.7L125.8,82.8L125.5,85.4L125.9,86.4L127.9,86.8L127.7,87.8L129.2,89.4L128.2,91.2L129.3,91.6L131.7,89.7L134.7,83.2L136,82.1L144.8,83.1L150.9,87.3L152.8,87.3L153.6,86L152.7,80.8L154.5,78.7Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_17_Sukasari" d="M170.6,164.8L169,160.6L166.8,158.1L162.4,157.3L156.8,154.9L156.2,153L156.7,148.7L152.2,145.1L151.5,146.4L149.5,146.5L148.9,146.9L150,148.8L155.4,155.5L167.9,165.9L169.4,164.9L169.7,165.4Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_18_Margajaya" d="M66.8,82.2L65.5,82.6L62.7,79.9L62.8,80.7L60.9,80.2L60.9,81.1L57.4,81.1L57.5,82.3L53.2,82.4L53.3,83.2L55.1,83.9L55.2,86L56.3,85.6L55.9,87.3L58.6,87.7L57.5,90.2L53.5,91.6L54.2,93.4L57.2,95.1L57.5,97.9L60.2,97.9L62.4,99L62.2,97.9L64.5,96.5L65,94L69.1,93.3L72.1,95.1L73.1,94.5L72.5,93L70.4,92.3L69.3,88.2L66.7,86.8L68.5,83.4L67.4,82.7Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_19_Kebon_Pedes" d="M145.1,83.2L135.5,82.2L131.7,89.7L129,92.1L130.8,97.5L129.5,102.7L131.2,106.5L130.3,108.9L131.1,108.8L132.6,107.1L134.3,106.7L135.3,103.3L137.1,103.2L136.9,94.8L135,93.2L140.8,89.3L143.7,86.1Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_20_Menteng" d="M124.7,94.8L117.9,94.7L118,96.1L119.9,97.4L118.9,99.8L117.2,98.8L109.1,98.9L108.9,97.7L107.3,97.6L103.6,98.9L102.2,100.9L98.5,101.8L98.9,105.5L100,106.9L102.1,106.4L107.4,107.8L107.8,109.5L106.5,113L107.1,113.7L111.3,115L112.3,116.2L114.5,116L115.3,117.1L116.1,117.1L117.7,113.8L120,115.5L121.9,119.2L124.4,117.9L124.6,97.4Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_21_Sempur" d="M141.1,104.2L138.4,102.7L135.3,103.3L134.3,106.7L137.3,106.2L137.9,123.1L139.9,123.7L142.9,122L144.5,122.6L144.6,117.8L142.6,115.8L141.6,112.7L142.7,109.1L141.4,109.1L139.5,107.5L138.9,106.3L139.5,105.5Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_22_Curug_Mekar" d="M104.2,66.7L102.4,69.6L97.7,70L97.9,66.9L93.3,65.6L89.1,65.9L90,66.6L91.4,78.2L92.7,79.5L92.9,83.5L93.7,82.6L97,82.8L97.7,81.6L98.9,82.2L101.2,79.8L104.1,81.4L108.1,81L106.6,78.7L107.1,77L106.2,73L106.8,71.5L104.8,67.4Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_23_Cibadak" d="M117.1,53L113,46.3L113.5,44.6L111.4,43.2L109.2,39L103.2,41.7L101.4,41.4L98.2,43.2L92.5,44.7L91.3,45.8L91.7,46.7L94.8,47.3L95.8,48.4L98,55.7L99.8,56.9L102.2,62.5L103.8,62.9L104.1,66.5L106.5,71.3L107.9,72.2L108.7,71.7L109.2,72.7L113.4,73.2L114.5,72.7L114,70.7L117.3,72.5L117.6,70.8L118.7,70.6L119,67.7L120.6,66L118.3,62.8L118.1,56Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_24_Tegal_Gundil" d="M167.4,89.3L163.4,87.3L161.8,89.7L161.4,95.1L157.8,100.1L158,108.2L157.4,108.7L158.6,111.3L158.6,115.1L157.8,116.7L155.2,118.5L154.8,121.2L162.9,121.4L168.6,119L168.5,117.9L166.8,117.4L167,113.4L168.4,111.9L168.8,106.7L170.7,102.3L168.3,95.9L168.9,91.9L167.7,89.7Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_25_Pakuan" d="M167.4,165.5L166.6,166.5L167.9,167.6L167.8,168.7L165.9,172.4L169.4,177.5L169.7,180.6L171.6,182.4L172.9,182.2L172,183.1L173.8,186.5L175.8,187.7L179,187.6L183.9,194L184.6,192.1L186.4,191.4L186.9,187.6L180.1,182.7L175.4,173.6L169,166.7Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_26_Sindangsari" d="M209.9,195.5L206.9,193.9L204.7,191.2L204,192.6L204.6,193.4L203.8,193.8L202.5,191.6L201.2,191.6L201.6,196.7L198.1,195.8L195.7,197.5L198.8,201.1L201.6,201.9L203,205L209.9,212.6L211.7,203.6L210.5,196.8Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_27_Ciparigi" d="M176.3,57.2L175.2,54.4L177,53.9L176.5,50.5L175.4,52L174.9,50.8L168.2,50.3L169,44.2L167.1,45.1L158.3,45.1L156.3,56.6L159.2,63.2L169.1,64.3L169.2,67.7L170.6,66.8L175.1,58.6Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_28_Tegallega" d="M164.4,130.8L165.4,124.8L164.3,123.2L164.4,120.8L154.3,121.2L151.6,123.7L152.1,129.7L148.7,130.7L149.2,134.5L151.8,139.5Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_29_Babakan_Pasar" d="M152.2,145.1L145.2,136.4L140.2,137.6L144.9,144.2L150,148.8L148.9,146.9L151.5,146.4L151.7,145.7Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_30_Cilendek_Barat" d="M93.1,83.8L90.1,84.5L88.9,78.2L83.7,80.2L81.8,82.5L85.2,85.7L86.6,89.9L91.3,94.2L91.8,95.8L90.8,98.2L94.5,100.5L97.8,99.7L98.5,101.8L102.8,100.6L102.3,100.1L103.6,98.9L105.5,98.2L104.4,93.5L102.2,91.2L101.8,86.8L99.4,85.8L98.9,82.2L97.7,81.6L97,82.8L93.7,82.6L93.3,83.2Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_31_Tanah_Baru" d="M177,77.4L175.7,75.8L177.6,73.3L179.5,73.1L179.6,70.7L178.8,70.5L180.2,64.7L177.9,60.3L176.1,59.9L175.1,60.6L175.3,64.2L173.2,69.4L173.7,72.1L172.4,76.2L172.5,80.2L170.3,82.5L170.7,83.6L169.8,84.1L169.6,87.4L167.3,88.6L167.8,91L168.9,91.9L168.3,95.9L170.7,102.3L168.8,106.7L168.4,111.9L167,113.4L166.8,117.4L168.5,117.9L168.6,119L164.4,120.8L164.3,123.2L165.4,124.8L164.4,130.7L167.2,130.2L168.7,139.5L170.5,140.4L171.1,135.4L172.4,134.6L172.7,131.9L175.1,130.4L174.3,127.6L178.1,127.4L175.8,120.4L174.4,120.4L174.2,117.2L175.7,117.3L174.7,111.3L175.4,110.9L176.1,106.7L178.3,104.8L177.5,104.2L178,102.8L176.6,102.3L178.2,101.7L176.8,100.5L176.7,99.3L177.7,98.4L177.2,96.2L178.9,95.9L179.2,94.2L178.1,93.5L179,90.6L178.1,90.5L177.9,88.8L176,86.2L175.2,86.5L176.1,85.1L175.6,78.4L176.9,77.7Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_32_Ciluar" d="M189.3,83.5L188,80.1L185.2,76.8L185.9,72.6L184.7,70.4L185.3,67.9L184,61.8L179.3,58L178.5,54.2L176.3,57.2L178,58.1L176.4,58.5L175.5,59.9L178.1,60.4L179.6,62.5L179.2,63.6L180.2,64.9L178.8,70.5L179.6,70.7L179.5,73.1L177.6,73.3L175.7,75.8L178.1,78.5L177.8,80.9L179.4,82.7L180.7,87.1L182.3,87.3L181.6,88.7L183.9,93.4L183.5,97.1L184.2,97.1L186.9,101.7L188.1,105.5L192.3,100.7L195.2,100.7L193.5,97.3L192,86.7L189.9,83.8Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_33_Lawanggintung" d="M167.4,165.6L162.7,161.8L159.7,163.2L159.8,166.8L156.5,167.3L155.5,169L154.8,168.2L154.7,169.1L156.5,170.1L155.4,170.5L156.9,172.4L160.7,174.7L162.8,174.6L163.6,177.9L164.9,178.1L165.6,175.9L167,177.4L167.6,176.8L165.1,174.5L167.8,168.7L167.9,167.6L166.6,166.5Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_34_Sindang_Barang" d="M98.5,102L97.9,99.7L94.5,100.5L90.9,98.3L90.7,97.1L91.8,95.8L91.3,94.2L86.6,89.9L85.1,85.6L72.1,95.1L74.6,98.7L78.9,100.5L79.4,102.4L81.6,103.1L82.6,105.4L87.5,108.7L93.3,108L96.5,105.9L98.9,105.5L98.6,103.5Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_35_Kedung_Jaya" d="M126.6,72.7L125.2,72.7L124.7,71.7L124.2,72.4L123.4,71.8L119.9,72.2L118.7,70.6L117.6,70.8L117.3,72.5L114,70.7L118.2,79L120.2,80.1L122.9,85.9L124.1,86.5L124.6,93.8L125.6,94.2L125.9,97.3L130.8,97.2L129.3,91.6L128.2,91.2L129.1,88.8L127.7,87.8L127.9,86.8L125.9,86.4L125.5,85.4L125.8,82.8L127.2,82.7L127.3,81.5L125.6,82L125.4,81.3L126.7,76.5L126.3,74.9Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_36_Katulampa" d="M188.4,127.8L178.1,127.8L178.4,133L181,134.2L180.9,136.8L181.8,138.1L180.8,140.1L178.3,140.8L177.1,140.3L176.4,141.1L169.1,140.3L169.5,143.2L167.7,143.5L169.7,144.6L170.5,149.7L169,150.2L169.7,152.8L170.5,152.8L170.9,154.2L172.4,153.8L172.4,157.5L173.5,157L173.9,158.3L175.3,157.5L177.2,159.3L176,159.2L175.2,160.9L171.9,162.8L170.9,162.4L171.7,163.6L170.6,164.8L179.1,171.1L181.7,176.7L185.2,179.3L190.7,181.5L195,181.2L200.8,182.9L196.6,175.7L187.8,152.7L186.8,136L187.8,129.6Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_37_Harjasari" d="M209.9,212.6L203,205L201.6,201.9L198.8,201.1L196.9,199.1L192.4,203L194.5,205L193.6,206.3L194.7,208.1L200.9,213.9L202.3,216.8L201.1,219.4L205.6,227.5L205.3,230.6L204.6,230.8L205.7,233.3L205.8,236.5L207,238.2L207,240.5L206,241L207.1,245L207.7,243.8L211.1,242.7L206.4,221.4L209.7,213.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_38_Semplak" d="M82.5,58.7L78.4,57.8L76.3,58.9L77.6,59.7L78.4,63.5L81.7,63.4L84.9,68.7L85,69.7L80.8,71.9L79.9,73.8L80.7,76.1L84.1,78.9L83.7,80.2L88.9,78.2L90.1,84.5L93.2,83.6L92.7,79.5L91.4,78.2L90,66.6L88.6,64.9L89,61.9L88.2,60.6L85.4,61.2L83.3,59.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_39_Bubulak" d="M83.7,80.2L84.1,78.9L80.7,76.1L79.9,74.3L80.8,71.9L85,69.7L84.9,68.7L81.7,63.4L78.4,63.5L77.6,59.7L76.3,58.9L75.5,61.7L73.7,63.6L75.8,63.7L76.3,64.7L78.1,65.1L77.6,66.8L75.8,66.7L74.6,71.3L72.3,71.1L70.5,75.5L70.9,77.8L73,77.9L73.7,79.6L68.6,79.8L69.6,81.2L66.5,80.4L66.8,82.2L68.5,83.4L66.6,86.8L69.3,88.2L70.4,92.3L72.5,93L73.1,94.5L78.4,91.1L81.4,88L81.7,88.5L84.3,86.8L85.1,85.6L81.8,82.5L82.8,81.4Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_40_Tajur" d="M182.9,177.7L180,174.3L179.9,172.1L178.8,170.8L171.3,166L170.6,164.8L167.9,165.9L175.4,173.6L178.9,181.2L181.6,184.1L187.1,187L185.9,185.1L183,183.5L182.1,179.7L182.9,178.1Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_41_Kayu_Manis" d="M102,11.1L91.8,11.7L92.6,12.7L91.6,13.7L93.6,15.5L93.6,17.3L91.2,19.6L90.6,22.5L91.8,23.7L90.7,25.6L93.2,28.7L91.1,31.1L91.7,32.9L90.5,35.7L90.5,37.1L92.1,38.8L91.5,40.4L92.4,41L90.5,44.4L91.3,45.8L92.5,44.7L98.2,43.2L101.4,41.4L103.2,41.7L107.4,39.7L106.5,37.1L105.8,37.1L105.8,34.6L108.4,34.8L108.6,34.2L106.9,27.8L105.4,26.7L105.5,24.4L104.4,23.8L104.8,22.1L102.9,18.3L103.5,17.2L103,15L105.1,12.3L104.5,11.3L102.6,11.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_42_Pasir_Kuda" d="M127.9,151.2L131,148.8L130.1,143.4L124.5,142.8L122.6,141.2L122.7,138.7L120,135.9L117.6,134.7L110.7,134.9L108.7,136.1L105.3,136L105.4,137.6L106.6,138.7L106.7,142.1L110.5,142.8L111.3,144.5L112.8,145.2L112.4,148.7L115.9,149L115.9,150.6L124,145.6L127,146.7L126.3,149.3L128.2,149.4L127.8,150.7Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_43_Ranggamekar" d="M147,162.2L146.2,161.2L143.9,161.4L142.9,159.5L139.9,160.5L139.9,155.4L136.9,153.3L135,153.3L135.6,154.8L134.8,155.2L136.8,157.3L134.8,159.7L136.4,166.2L137.4,166L138.8,168.3L138.6,169.7L139.9,169.8L139.6,171.5L140.4,171.3L140.9,173.7L139.9,174.3L143.1,175.4L143.9,182.2L146,182.1L148.4,183.3L149.7,180L152.8,179.6L152.7,178L154.3,177.5L155.9,178.5L155.3,171.1L151.1,171.1L152,167L147.7,166.1L147,162.8Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_44_Cimahpar" d="M195.2,100.7L192.3,100.7L191.2,102.4L189.9,102.8L190.4,103.7L189,105.1L187.5,105.2L186.9,101.7L184.2,97.1L183.5,97.1L183.9,93.4L181.6,88.7L182.3,87.3L180.7,87.1L179.4,82.7L177.8,80.9L178.1,78.5L177,77.4L175.6,78.4L176.1,85.1L175.2,86.5L176,86.2L177.9,88.8L178.1,90.5L179,90.6L178.1,93.5L179.2,94.2L178.9,95.9L177.2,96.2L177.7,98.4L176.7,99.3L176.8,100.5L178.2,101.7L176.6,102.3L178,102.8L177.5,104.2L178.3,104.8L176.1,106.7L175.4,110.9L174.7,111.3L175.7,117.3L174.2,117.2L174.4,120.4L175.8,120.4L178.1,127.4L174.3,127.6L175.1,130.4L172.7,131.9L172.4,134.6L171.1,135.4L170.6,140.8L179.8,140.6L181.7,138.8L181,134.2L178.3,132.7L178.1,127.8L188.4,127.8L196.5,104.2L195.8,102.6Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_45_Sukaresmi" d="M150.5,68.4L149.7,63.8L144.6,61.3L143.6,56.5L145.3,51.3L141.6,50.5L141.5,57.2L140.2,57L140.5,63.8L139.6,61.7L138.8,62.5L136.6,62.5L137.8,57.9L135.5,57.2L135.5,56L132,55.6L132.7,52.9L131.1,52.3L130.3,53.2L127.6,52.9L128.6,57.4L130.6,57.6L131.6,60.1L134.8,61.1L133,65.9L132.9,71.3L140.3,71.8L140.7,71L149.4,70.3L150,69Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_46_Pasir_Jaya" d="M117.7,125.3L116.9,125.1L114.2,127.8L112.2,127.7L112.5,134.8L117.6,134.7L119.7,135.7L122.6,138.6L122.8,141.4L125.3,143.1L129.7,143.1L131,146.8L130.8,149.1L127.9,150.9L129.3,154.6L127.3,155.5L125.9,157.4L126.4,163.1L129,163.4L129.4,162.4L130.8,162.9L132.4,160.7L135,160.5L135,158.7L136.8,157.3L134.8,155.2L135.6,154.6L134.4,152.4L134.1,148.6L131,143.9L131.1,139.3L128.6,139.3L129.9,136.3L125.4,134.7L124.4,133.2L125.6,132.3L123.9,130.7L121.6,130.5L119.3,132.3L117.7,131.9L116.8,130.8L117.8,127.5L117.1,125.8Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_47_Curug" d="M90.5,35.7L89.1,36.5L88.6,38.2L86.6,38.5L88.9,41.3L90.5,50.1L91.8,52.1L90.8,54.8L88.5,56.9L89.1,65.9L93.3,65.6L97.9,66.9L97.7,70L102.4,69.6L104.2,66.7L103.8,62.9L102.2,62.5L99.8,56.9L98,55.7L95.8,48.4L94.8,47.3L91.7,46.7L90.5,44.9L92.4,41.1L91.5,40.4L92.1,38.8L90.5,37.1L90.9,36.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_48_Sindangrasa" d="M200.8,182.9L195,181.2L190.2,181.3L182.9,177.7L182.1,179.7L183,183.5L185.9,185.1L189.5,188.9L193.9,191L198.2,195.3L197.9,196L201.6,196.7L201.2,191.6L202.5,191.6L203.8,193.8L204.6,193.4L204.2,191.2L209.9,195.5L204.6,188.1Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_49_Sukadamai" d="M127.6,50.8L124.9,50.9L124.7,48.8L122,49.1L121.9,50.9L125.2,55L124.8,55.4L121.2,52.5L120.5,50.3L117.1,53L118.4,56.8L118.3,62.8L120.6,66L119,67.7L118.7,71.2L119.8,71.2L119.9,72.2L123.4,71.8L124.2,72.4L124.7,71.7L125.2,72.7L126.6,72.7L126.7,71.6L132.8,71.2L133,65.9L134.8,61.1L131.6,60.1L130.6,57.6L128.6,57.4L127.6,52.9Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_50_Situ_Gede" d="M74,62.8L70.9,61.2L69.6,57.2L68.2,58.2L67,57.9L67.5,55.7L65.9,54.3L65.6,52.2L62.3,52.5L57,50.8L56.4,49.9L55.5,50.3L54.5,53L55.8,53.2L55.5,55.5L54.2,55.1L54.5,57.9L51.8,60.8L52.1,63.8L50.6,65.3L52.9,66.5L53.5,65.6L55,65.6L58.9,70.3L60.8,69.2L62.2,69.6L62.6,70.7L61.8,71.4L63.1,74.5L61.5,76.6L61.6,77.8L66.9,77.2L66.6,79.1L65.4,79.6L69.6,81.2L68.6,79.8L73.7,79.6L73,77.9L70.9,77.8L70.5,76.7L71.4,72.2L72.1,72.3L72.3,71.1L74.6,71.3L75.8,66.7L77.6,66.8L78.1,65.1L76.3,64.7L75.8,63.7L73.7,63.6Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_51_Loji" d="M106.1,113.2L107.8,109.5L106.5,107.1L102.1,106.4L100.4,107.1L98.9,105.5L97.2,105.6L93.3,108L88.4,108.6L88.5,111.1L90.9,114.2L90.8,115L89.8,114.5L89.9,115.2L91.2,116.3L91.8,119.3L93.5,121.5L93.8,125.7L96.6,127.4L97.6,126.4L100.4,126.5L98,119L103.7,117.2L104.8,114.2L106,113.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_52_Kedung_Waringin" d="M114.5,72.7L111.9,73.3L106.7,71.2L106.6,78.7L108.9,82.1L111.5,83.1L113,89.2L119.2,99.7L119.9,97.4L118,96.1L117.9,94.7L124.7,94.8L124.3,87.6L120.2,80.1L118.2,79L115.2,73.1Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_53_Kertamaya" d="M201.2,218.2L199.6,215.9L197.3,216.1L190.1,203.9L186.7,202.3L184.9,203.1L184.6,202.3L182.7,202.8L183.6,200.7L181.3,198.8L178.4,197.9L176.8,199.7L177.6,201.5L175.5,202.1L176.3,204.6L174.6,205.2L175,207.1L172,208.7L168.3,208.4L167.9,209.4L165.3,210.5L165.4,209.7L164.4,209.7L161,211.8L158.1,210.3L157.6,212.1L154.4,212L154.7,214.2L160.5,218L161.1,219.6L164.5,221.3L165.7,224L165.2,226.4L165.8,227.9L168.6,228.5L171.3,227.9L171.6,228.8L174.3,229.3L177.1,227.7L179,228.4L182.2,227.1L182.5,226.2L183,226.8L183.2,225.9L186,226.2L186.9,228.2L190.6,228.2L191.2,225.5L189.6,220.8L190.3,219.5L196,219.8L200.6,218.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_54_Mulyaharja" d="M143,176.1L142.6,174.9L139.9,174.3L140.9,173.7L140.4,171.3L139.6,171.5L139.9,169.8L138.6,169.7L138.8,168.3L137.4,166L136.4,166.2L135.2,161.8L134.2,162.2L132.3,168.6L126.5,174.9L125.3,178.7L123.2,180L122.1,182L122,184.1L120.9,185.2L120.9,189.3L117.2,197.9L114.9,199L110,204.4L105.6,206.4L101.1,210.3L108.7,214.8L114.2,215.1L120,219.9L125,217L126.4,215.3L128,212.4L128.4,209.5L130.8,210.4L132.9,207.7L134,203.2L135.1,202.1L135.5,196.3L134.3,195.8L135,194.6L134.3,191.4L135.2,190.4L134.8,188.9L136.2,185.4L135.4,183.7L136.3,183L137.2,184.6L139.3,180.7L140.7,181.3L142.4,180.3L142.2,176.1Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_55_Pamoyanan" d="M155.9,177.8L155.2,178.7L154.3,177.5L152.7,178L152.8,179.6L149.7,180L148.7,182.9L147.6,183.3L146,182.1L143.9,182.2L143.3,180L143.9,178.3L142.9,176.1L142.2,176.1L142.3,180.5L140.7,181.3L139.3,180.7L137.2,184.6L136.3,183L135.3,183.9L136.2,185.4L134.8,188.9L135.2,190.4L134.3,191.4L135,193.8L134.3,195.9L141.2,197.4L142.6,198.3L141.1,200.3L142.4,199.6L144.4,202.2L145.6,201.9L145.8,202.6L146.8,201.7L147.8,202.8L149.7,203.1L148.3,206.8L150.9,208L155.7,199.6L156.9,199.8L159,197.4L156,192.6L156.9,187.6L155,185.5L159.2,184.8L159.6,183.7L155.7,181.7L156.2,178.5Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_56_Mekarwangi" d="M118.1,10.8L114.5,10L111,11.2L104.8,11.5L105,12.7L103,15L103,19.1L104.8,22L104.4,23.8L105.5,24.4L105.4,26.7L106.9,27.8L108.6,34.2L108.4,34.8L106,34.3L105.8,37.1L106.5,37.1L107.4,39.7L109.2,39L111.4,43.2L113.1,43.9L113,46.3L116.3,52.5L117.1,53L120.5,50.3L122.9,54.3L125.2,55L121.9,50.9L122,48.2L119.6,44.7L118.9,38.6L117,38.8L115.9,28.2L115,27.8L115.9,26L113.6,26.2L115.9,23.2L115.5,21.2L117.2,17.4L116.6,14.3L118.2,11.1Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_57_Pasir_Mulya" d="M112.2,127.7L111.6,126.6L97.6,126.4L97,127.4L95.7,127.1L96.4,131.2L98.7,131.8L98.9,133.6L100.6,136L103,135.4L108.7,136.1L112.5,134.8L112,128.5Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_58_Bojongkerta" d="M207.1,245L206,241L207,240.5L207,238.2L205.8,236.5L205.7,233.3L204.6,230.8L205.3,230.6L205.6,227.5L203.1,221.9L201.8,221L201.2,218.2L196,219.8L190,219.8L189.6,220.8L191.2,225.8L190.5,228.9L189.3,228.9L189.4,232L190.9,235.6L188.9,236.8L190.3,240.5L188.5,242.4L189.7,244.9L192.1,244.5L194,245.9L199.4,246.3L199.8,247.2L206.8,245.4Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_59_Cilendek_Timur" d="M108.1,81L104.1,81.4L100.5,80.1L98.9,81.8L99.3,85.8L101.8,86.8L102.2,91.2L104.4,93.5L105.5,98.2L108.9,97.7L109.1,98.9L117.2,98.8L119.2,99.7L113,89.2L111.5,83.1L108.4,81.6Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_60_Kencana" d="M127.6,50.8L127.3,47L125.7,46.5L125.8,43.7L129.3,43.8L129.5,41.6L131.9,41.9L132.9,35.7L131.6,34.3L131.6,32.6L130.4,32.1L130.1,30.1L127.2,28.8L128,21.2L126.5,13.4L124.5,10.3L118.1,10.8L118.1,12.3L116.6,14.3L117.2,17.4L115.5,21.2L115.9,23.2L113.6,26.2L115.9,26L115,27.8L115.9,28.2L117,38.8L118.9,38.6L120.4,46.6L122,49.1L124.7,48.8L124.9,50.9Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_61_Panaragan" d="M125.5,126.8L119.9,126.5L117.7,125.3L116.9,126.2L117.8,127.5L116.8,130.1L117.7,131.9L119.2,132.3L121.5,130.5L123.7,130.7L126.1,133.5L127.6,133.7L128.3,133L126.2,130L125.7,126.9Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_62_Cipaku" d="M157,172.4L155.4,172.4L155.3,176.4L156.3,179L155.6,181.4L159.2,183L159.6,184.1L159.2,184.8L155,185.5L156.9,187.6L156,192.6L159,196.9L161,196.8L160.4,198.4L165.6,199.4L164.1,196.9L165.9,196.2L165.9,193.5L163.6,190.9L163.1,188.2L165,187.7L166,190.6L167.4,189.1L167.6,185.7L168.3,186.1L169.4,183.8L170.9,184.7L172.9,182.2L171.6,182.4L169.8,180.7L169.4,177.5L166.7,173L165.1,174.5L167.6,176.8L167,177.4L165.6,175.9L164.8,178.1L163.6,177.9L162.7,174.5L159.9,174.4L157.4,172.4Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_63_Muarasari" d="M186.7,187.4L187.1,189.6L186.4,191.4L184.6,192.1L183.9,194L179,187.6L175.8,187.7L173.8,186.5L172.2,183.5L171.2,183.7L170.5,184.8L171.6,187.3L172.7,187.8L173,189.8L175.1,191.9L173.9,192.6L174.7,195.9L176.3,197.7L181,198.7L183.1,200.2L183.5,201.5L182.6,201.9L182.7,202.8L184.6,202.3L184.9,203.1L186.7,202.3L190,203.8L190.2,205L192.2,206.4L193.2,209.9L195.3,211.8L197.3,216.1L199.8,216L201.2,218.2L202.3,217.2L200.9,213.9L194.7,208.1L193.6,206.3L194.5,205L192.4,203L196.5,200L196.9,199.1L195.7,197.5L197.6,196.6L198.2,195.3L192.6,190L192.1,190.6L187.1,186.8Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_64_Gunung_Batu" d="M114.9,116.4L112.2,116.1L106.5,113.1L105.2,113.5L103.7,117.2L98,119L100.4,126.5L111.6,126.6L114,127.9L120,122.8L119.3,121.6L115.1,123L113.9,122L112.8,119L114.4,117Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_65_Genteng" d="M170.6,184.9L169.4,183.8L168.3,186.1L167.6,185.7L167.4,189.1L166,190.6L165,187.7L163.1,188.2L163.6,190.9L165.9,193.5L165.9,196.2L164.1,196.9L165.6,199.4L160.4,198.4L161,196.8L159,196.9L156.9,199.8L157,204.2L154,208.2L154.4,212L157.6,212.1L158.1,210.3L161,211.8L164.4,209.7L165.4,209.7L165.3,210.5L167.9,209.4L168.3,208.4L172,208.7L175.1,207L174.6,205.2L176.3,204.6L175.5,202.1L177.6,201.5L176.8,199.8L177.4,198.2L174.7,195.9L173.9,192.6L175.1,191.9L173,189.8L172.7,187.8L171.9,187.8L170.7,185.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_66_Cikaret" d="M127.8,150.7L128.2,149.4L126.3,149.3L127,146.7L123.9,145.6L115.9,150.6L115.8,152.3L117.9,155.5L119.4,156.3L118.4,159.7L119.8,160.1L119.6,163.5L122.4,164.1L121.4,164.8L122.7,166.9L122.2,168.7L123.4,169L124,168.3L124.2,169.2L126.1,169.5L128.3,172.8L132.3,168.6L133.2,164.3L135.2,161.4L135,160.5L133.5,160.3L131.6,161.6L131.6,162.6L126.4,163.1L125.9,157.3L129.3,154.6L128,151.4Z" fill="#c9895b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_67_Rancamaya" d="M190.6,228.2L186.9,228.2L186,226.2L183.2,225.9L183,226.8L182.5,226.2L182.2,227.1L179,228.4L177.1,227.7L174.4,229.3L171.6,228.8L171.3,227.9L168.6,228.5L169.3,236.6L173.5,238.5L174,240.7L176.5,240.8L179.6,242.7L179.9,244.1L184.2,246.1L186.2,248L186.3,249.5L188.8,250L189.9,248.9L189.1,248.6L190.2,246L193,246.4L193.6,245.7L192.1,244.5L189.7,244.9L188.5,242.3L189.7,241.9L190.3,240.5L188.9,236.9L190.9,235.8L189.4,232L189.3,228.9L190.5,228.9Z" fill="#c9895b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Kel_68_Balumbang_Jaya" d="M66.5,80.4L65.4,79.3L66.6,79.1L66.9,77.2L61.3,77.5L63.1,74.5L61.8,71.4L62.6,70.7L62.2,69.6L60.8,69.2L58.8,70.3L54.5,65.4L52.9,66.5L52,65.7L51.2,66.2L52.4,68.4L50.1,67.2L49.2,68L49.3,74.8L48.3,75.5L49,82.8L51.6,86L53.2,82.4L57.5,82.3L57.4,81.1L60.9,81.1L60.9,80.2L62.8,80.7L62.7,79.9L63.4,79.9L65.5,82.6L66.7,82L66.4,80.9Z" fill="#c9895b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+  </g>
+  <path id="Selected_Highlight_Pabaton" d="M137.9,123.1L137.3,106.2L133.6,106.8L134,114.4L130.9,115.5L130.3,117.5L131.4,117.6L131.4,120.2L129.8,127.8L133,128.5L134.4,125L136.4,124.2Z" fill="none" stroke="#0B3F39" stroke-width="2.2" stroke-linejoin="round"/>
+  <g id="Kecamatan_Labels">
+    <text x="136.8" y="124.5" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="6.2" font-weight="700" fill="#173B38" text-anchor="middle">Bogor Tengah</text>
+    <text x="162.7" y="188.4" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="6.2" font-weight="700" fill="#173B38" text-anchor="middle">Bogor Selatan</text>
+    <text x="167.7" y="84.9" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="6.2" font-weight="700" fill="#173B38" text-anchor="middle">Bogor Utara</text>
+    <text x="180.7" y="170.3" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="6.2" font-weight="700" fill="#173B38" text-anchor="middle">Bogor Timur</text>
+    <text x="123.8" y="64.5" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="6.2" font-weight="700" fill="#173B38" text-anchor="middle">Tanah Sareal</text>
+    <text x="93.6" y="96.3" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="6.2" font-weight="700" fill="#173B38" text-anchor="middle">Bogor Barat</text>
+  </g>
+</g>
+      <g>
+  <rect x="180" y="770" width="218" height="30" rx="15.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="289.0" y="789.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#173B38" text-anchor="middle">Pabaton · Bogor Tengah · 1,00</text>
+</g>
+      <text x="480" y="1278" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#48605A" text-anchor="middle">Klik poligon kelurahan pada peta untuk memilih wilayah</text>
+    </g>
+
+    <!-- Right Selected Kelurahan Summary -->
+    <g id="Preview_Right_Summary_Pane">
+      <g>
+  <rect x="836" y="756" width="152" height="28" rx="14.0" fill="#DCECE5"/>
+  <text x="912.0" y="774.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="middle">Peringkat #1 dari 68</text>
+</g>
+      <text x="836" y="822" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" fill="#173B38" text-anchor="start">Pabaton</text>
+      <text x="836" y="848" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#48605A" text-anchor="start">Kecamatan Bogor Tengah · 3.262 jiwa · 0,63 km²</text>
+
+      <rect x="836" y="874" width="444" height="108" rx="16" fill="#F7F6F0" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="864" y="938" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#0E5B53" text-anchor="start">1,00</text>
+      <text x="976" y="918" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#173B38" text-anchor="start">Indeks Kelayakhunian</text>
+      <g>
+  <rect x="976" y="930" width="142" height="28" rx="14.0" fill="#DCECE5"/>
+  <text x="1047.0" y="948.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="middle">Sangat layak huni</text>
+</g>
+
+      <g id="Preview_Mini_Dimension_Scores">
+        <rect x="836" y="1002" width="214" height="74" rx="12" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+        <text x="854" y="1028" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#48605A" text-anchor="start">Kesehatan</text>
+        <text x="854" y="1056" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="start">0,94</text>
+
+        <rect x="1066" y="1002" width="214" height="74" rx="12" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+        <text x="1084" y="1028" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#48605A" text-anchor="start">Pendidikan</text>
+        <text x="1084" y="1056" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="start">1,00</text>
+
+        <rect x="836" y="1090" width="214" height="74" rx="12" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+        <text x="854" y="1116" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#48605A" text-anchor="start">Transportasi</text>
+        <text x="854" y="1144" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="start">1,00</text>
+
+        <rect x="1066" y="1090" width="214" height="74" rx="12" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+        <text x="1084" y="1116" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#48605A" text-anchor="start">Sosial kependudukan</text>
+        <text x="1084" y="1144" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="start">0,93</text>
+      </g>
+
+      <g>
+  <rect x="836" y="1196" width="214" height="44" rx="22.0" fill="#0E5B53"/>
+  <text x="943.0" y="1222.55" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFEFA" text-anchor="middle">Profil Pabaton →</text>
+</g>
+      <g>
+  <rect x="1066" y="1196" width="214" height="44" rx="22.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="1173.0" y="1222.55" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#173B38" text-anchor="middle">Buka peta penuh</text>
+</g>
+    </g>
+  </g>
+
+  <!-- 6 DIMENSIONS GRID -->
+  <g id="Six_Dimensions_Section">
+    <text x="128" y="1412" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="start" letter-spacing="0.1em">ENAM DIMENSI KELAYAKHUNIAN</text>
+    <text x="128" y="1450" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#173B38" text-anchor="start">Apa saja pembentuk indeks kelayakhunian?</text>
+        <g id="Dim_Card_01_Kesehatan">
+      <rect x="128" y="1480" width="380" height="204" rx="18" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1" filter="url(#cardShadow)"/>
+      <g>
+  <rect x="152" y="1502" width="42" height="26" rx="13.0" fill="#DCECE5"/>
+  <text x="173.0" y="1519.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="middle">01</text>
+</g>
+      <circle cx="472" cy="1515" r="7" fill="#2E7468"/>
+      <text x="152" y="1558" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="start">Kesehatan</text>
+      <text x="152" y="1596" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#0E5B53" text-anchor="start">67,7%</text>
+      <text x="152" y="1622" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Rata-rata cakupan layanan faskes</text>
+      <line x1="152" y1="1640" x2="484" y2="1640" stroke="#D5E0DA"/>
+      <text x="152" y="1664" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#173B38" text-anchor="start">Tertinggi: Gudang (1,00)</text>
+    </g>
+    <g id="Dim_Card_02_Pendidikan">
+      <rect x="526" y="1480" width="380" height="204" rx="18" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1" filter="url(#cardShadow)"/>
+      <g>
+  <rect x="550" y="1502" width="42" height="26" rx="13.0" fill="#DCECE5"/>
+  <text x="571.0" y="1519.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="middle">02</text>
+</g>
+      <circle cx="870" cy="1515" r="7" fill="#6CA77E"/>
+      <text x="550" y="1558" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="start">Pendidikan</text>
+      <text x="550" y="1596" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#0E5B53" text-anchor="start">553 unit</text>
+      <text x="550" y="1622" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Sekolah SD, SMP, dan SMA/SMK terdata</text>
+      <line x1="550" y1="1640" x2="882" y2="1640" stroke="#D5E0DA"/>
+      <text x="550" y="1664" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#173B38" text-anchor="start">Tertinggi: Pabaton (1,00)</text>
+    </g>
+    <g id="Dim_Card_03_Sosial_kependudukan">
+      <rect x="924" y="1480" width="380" height="204" rx="18" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1" filter="url(#cardShadow)"/>
+      <g>
+  <rect x="948" y="1502" width="42" height="26" rx="13.0" fill="#DCECE5"/>
+  <text x="969.0" y="1519.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="middle">03</text>
+</g>
+      <circle cx="1268" cy="1515" r="7" fill="#6CA77E"/>
+      <text x="948" y="1558" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="start">Sosial kependudukan</text>
+      <text x="948" y="1596" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#0E5B53" text-anchor="start">12.563</text>
+      <text x="948" y="1622" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Jiwa/km² rata-rata kepadatan penduduk</text>
+      <line x1="948" y1="1640" x2="1280" y2="1640" stroke="#D5E0DA"/>
+      <text x="948" y="1664" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#173B38" text-anchor="start">Tertinggi: Kertamaya (1,00)</text>
+    </g>
+    <g id="Dim_Card_04_Lingkungan">
+      <rect x="128" y="1704" width="380" height="204" rx="18" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1" filter="url(#cardShadow)"/>
+      <g>
+  <rect x="152" y="1726" width="42" height="26" rx="13.0" fill="#DCECE5"/>
+  <text x="173.0" y="1743.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="middle">04</text>
+</g>
+      <circle cx="472" cy="1739" r="7" fill="#D8B56A"/>
+      <text x="152" y="1782" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="start">Lingkungan</text>
+      <text x="152" y="1820" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#0E5B53" text-anchor="start">0,25</text>
+      <text x="152" y="1846" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Skor rata-rata ruang terbuka hijau kota</text>
+      <line x1="152" y1="1864" x2="484" y2="1864" stroke="#D5E0DA"/>
+      <text x="152" y="1888" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#173B38" text-anchor="start">Tertinggi: Rancamaya (77,8% RTH)</text>
+    </g>
+    <g id="Dim_Card_05_Transportasi">
+      <rect x="526" y="1704" width="380" height="204" rx="18" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1" filter="url(#cardShadow)"/>
+      <g>
+  <rect x="550" y="1726" width="42" height="26" rx="13.0" fill="#DCECE5"/>
+  <text x="571.0" y="1743.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="middle">05</text>
+</g>
+      <circle cx="870" cy="1739" r="7" fill="#B8CF8B"/>
+      <text x="550" y="1782" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="start">Transportasi</text>
+      <text x="550" y="1820" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#0E5B53" text-anchor="start">0,54</text>
+      <text x="550" y="1846" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Skor aksesibilitas &amp; kerapatan jalan</text>
+      <line x1="550" y1="1864" x2="882" y2="1864" stroke="#D5E0DA"/>
+      <text x="550" y="1888" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#173B38" text-anchor="start">Tertinggi: Paledang (33,2 km/km²)</text>
+    </g>
+    <g id="Dim_Card_06_Ekonomi">
+      <rect x="924" y="1704" width="380" height="204" rx="18" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1" filter="url(#cardShadow)"/>
+      <g>
+  <rect x="948" y="1726" width="42" height="26" rx="13.0" fill="#DCECE5"/>
+  <text x="969.0" y="1743.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="middle">06</text>
+</g>
+      <circle cx="1268" cy="1739" r="7" fill="#D8B56A"/>
+      <text x="948" y="1782" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="start">Ekonomi</text>
+      <text x="948" y="1820" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#0E5B53" text-anchor="start">0,29</text>
+      <text x="948" y="1846" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Skor rata-rata aktivitas sarana niaga</text>
+      <line x1="948" y1="1864" x2="1280" y2="1864" stroke="#D5E0DA"/>
+      <text x="948" y="1888" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#173B38" text-anchor="start">Tertinggi: Kebon Pedes (1,00)</text>
+    </g>
+  </g>
+
+  <!-- DARK-GREEN THEMATIC MAP FEATURE BANNER -->
+  <g id="Thematic_Map_Feature_Banner">
+    <rect x="128" y="1968" width="1184" height="344" rx="24" fill="url(#darkBannerGrad)" filter="url(#cardShadow)"/>
+    <rect x="164" y="2000" width="390" height="280" rx="18" fill="#154D46" stroke="#2D756B" stroke-width="1"/>
+    <g id="Banner_Mini_Bogor_Map" transform="translate(222, 2006) scale(1.02)">
+  <g id="Banner_Bogor_68_Kelurahan_Polygons" filter="url(#mapShadow)">
+    <path id="Banner_Kel_01_Pabaton" d="M137.9,123.1L137.3,106.2L133.6,106.8L134,114.4L130.9,115.5L130.3,117.5L131.4,117.6L131.4,120.2L129.8,127.8L133,128.5L134.4,125L136.4,124.2Z" fill="#2e7468" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_02_Babakan" d="M158,107.6L154.7,107.3L154.2,106L151.6,105.6L149.8,106.7L146.7,106.8L144.4,109.2L142.3,109.4L141.6,112.7L142.6,115.8L144.6,117.8L144.5,122.6L148.1,127L148.7,130.7L150.4,130.5L152.1,129.7L151.3,125.3L151.8,123.1L154.8,121.2L155.2,118.5L157.8,116.7L158.6,115.1L158.6,111.3L157.4,108.9L158,108.2Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_03_Batutulis" d="M162.7,161.9L156.8,156.7L154.8,160L151.5,160.1L148.3,162L146.6,160.4L147.6,162L147,162.2L147.6,165.9L152,167.1L151.1,171.1L155.1,171L155.9,172.6L156.8,171.9L155.4,170.5L156.5,170L154.7,169.2L154.8,168.2L155.5,169L156.5,167.3L159.9,166.7L159.7,163.2L162.2,162.3Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_04_Gudang" d="M140.2,137.7L138.3,138.3L135.2,142L137,143.3L138.8,143.2L141.2,145.8L143.1,145.8L143.1,146.8L145.1,147.1L145.8,149L147.3,150.1L148.6,148.3L149.3,149.3L149.8,148.6L144.9,144.2L140.7,138.6Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_05_Paledang" d="M144.5,122.6L142.9,122L139.4,123.7L137.9,123L134.4,125L133,128.5L125.7,126.9L125.9,129.3L128.3,133L127.6,133.7L125.4,132.7L124.4,133.5L130,136.6L128.6,139.5L131.1,139.3L131,143.6L131.7,144.9L133.8,141.4L135.2,142L139.5,137.6L149.6,135.5L148.1,127L145.5,123.3Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_06_Kebon_Kalapa" d="M124.4,117.9L121.9,119.2L120,115.5L117.7,113.8L116.1,117.1L114.8,116.4L112.8,119L113.6,121.7L115.1,123L118.2,121.7L119.9,121.9L119.9,123L117.7,125.3L119.4,126.3L125.3,126.8L124.4,123.6Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_07_Cibuluh" d="M175.7,60.1L176.4,58.5L178,58L176.2,57.3L170.6,66.8L164.6,70.5L161.4,75.6L158.4,78.1L156.1,77.9L156.7,76.5L156,76L152.8,80.2L153.6,86.4L152.7,87.8L154.2,88.1L155.5,86.4L157.6,86.4L163.6,87.2L167.4,89.3L167.5,88.2L169.6,87.4L169.8,84.1L170.7,83.6L170.3,82.5L172.5,80.1L172.4,76.2L173.7,72.1L173.2,69.4L175.3,64.2L174.8,61.2L175.5,60.4Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_08_Kedung_Halang" d="M156.4,56.2L155.4,56.2L154.8,54.7L154.6,55.5L153.4,54.9L152.8,56L150.3,54.5L150.4,48.4L148.6,48.4L146.2,44.3L142.5,47.9L142.5,50.4L145.3,51.3L145.5,52.1L143.6,56.5L144.7,61.5L149.7,63.8L150.6,68.6L153.6,70.1L156.1,74.7L156.7,76.5L156.1,77.9L158.4,78.1L162,75L164.6,70.5L169.2,67.7L169.1,64.3L159.2,63.2L156.3,56.6Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_09_Baranangsiang" d="M169.1,140.3L167.2,130.2L164.8,130.5L151.8,139.5L149.6,135.5L145.2,136.4L150.8,143.8L156.8,148.8L156.2,153L156.8,155L162.4,157.3L166.8,158L168.8,160.4L170.6,164.8L171.7,163.6L170.9,162.4L171.9,162.8L175.2,160.9L176,159.2L177.2,159.3L175.3,157.5L173.9,158.3L173.5,157L172.4,157.5L172.4,153.8L170.9,154.2L170.5,152.8L169.7,152.8L169,150.2L170.5,149.7L169.7,144.6L167.7,143.5L169.5,143.2Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_10_Ciwaringin" d="M130.8,97.5L125.9,97.3L125.6,94.2L124.6,93.8L124.4,123.6L125.3,126.8L128.9,115.6L128.1,112.6L131.2,106.9L129.5,102.7L130.7,98.4Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_11_Cibogor" d="M129.8,127.8L131.4,120.4L131.4,117.6L130.3,117.5L130.9,115.5L134,114.4L133.6,106.8L130.3,108.9L128.1,112.7L128.9,115.6L128,116.7L125.7,126.9L127.2,127.3Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_12_Bantarjati" d="M163.4,87.3L155.5,86.4L154.2,88.1L152.7,87.8L152.7,91.1L147.9,97.4L145.1,98.4L143.2,103.3L138.9,106.4L141.4,109.1L143.3,109.4L146.3,107.8L146.7,106.8L149.8,106.7L151.6,105.6L154.2,106L154.7,107.3L158,107.6L157.8,100L161.4,95.1L161.2,91.7L162.3,88.8L163.3,88.3Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_13_Empang" d="M135.2,142L133.8,141.4L132,145L134.1,148.6L134.7,153L136.9,153.3L139.9,155.5L139.8,160.5L142.9,159.5L143.9,161.4L146.2,161.2L147,162.2L147.6,162L146.6,160.4L148.3,162L151.7,160.1L148.2,156.4L145.4,151.1L137.8,145.7L137.5,143.2L136.8,143.2Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_14_Bondongan" d="M149.8,148.6L149.3,149.3L148.6,148.3L147.3,150.1L145.8,149L145.1,147.1L143.1,146.8L143.1,145.8L141.2,145.8L138.8,143.2L137.5,143.2L137.8,145.7L145.4,151.1L149.9,158.5L151.8,160.1L154.5,160.1L156.8,156.7L150.3,149.1Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_15_Tanah_Sareal" d="M152.8,87.4L150.9,87.3L145.1,83.2L142,88.3L135,93.2L136.9,94.8L137.1,102.7L141.1,104.2L143.1,103.4L145.1,98.4L147.9,97.4L152.8,91L152.2,88.6Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_16_Kedung_Badak" d="M156,76.2L156.1,74.7L154.1,70.7L150.5,68.4L149.4,70.3L140.7,71L140.3,71.8L134.3,71L126.7,71.6L126.1,76.3L126.7,76.5L125.4,81.3L125.6,82L127.3,81.5L127.2,82.7L125.8,82.8L125.5,85.4L125.9,86.4L127.9,86.8L127.7,87.8L129.2,89.4L128.2,91.2L129.3,91.6L131.7,89.7L134.7,83.2L136,82.1L144.8,83.1L150.9,87.3L152.8,87.3L153.6,86L152.7,80.8L154.5,78.7Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_17_Sukasari" d="M170.6,164.8L169,160.6L166.8,158.1L162.4,157.3L156.8,154.9L156.2,153L156.7,148.7L152.2,145.1L151.5,146.4L149.5,146.5L148.9,146.9L150,148.8L155.4,155.5L167.9,165.9L169.4,164.9L169.7,165.4Z" fill="#6ca77e" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_18_Margajaya" d="M66.8,82.2L65.5,82.6L62.7,79.9L62.8,80.7L60.9,80.2L60.9,81.1L57.4,81.1L57.5,82.3L53.2,82.4L53.3,83.2L55.1,83.9L55.2,86L56.3,85.6L55.9,87.3L58.6,87.7L57.5,90.2L53.5,91.6L54.2,93.4L57.2,95.1L57.5,97.9L60.2,97.9L62.4,99L62.2,97.9L64.5,96.5L65,94L69.1,93.3L72.1,95.1L73.1,94.5L72.5,93L70.4,92.3L69.3,88.2L66.7,86.8L68.5,83.4L67.4,82.7Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_19_Kebon_Pedes" d="M145.1,83.2L135.5,82.2L131.7,89.7L129,92.1L130.8,97.5L129.5,102.7L131.2,106.5L130.3,108.9L131.1,108.8L132.6,107.1L134.3,106.7L135.3,103.3L137.1,103.2L136.9,94.8L135,93.2L140.8,89.3L143.7,86.1Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_20_Menteng" d="M124.7,94.8L117.9,94.7L118,96.1L119.9,97.4L118.9,99.8L117.2,98.8L109.1,98.9L108.9,97.7L107.3,97.6L103.6,98.9L102.2,100.9L98.5,101.8L98.9,105.5L100,106.9L102.1,106.4L107.4,107.8L107.8,109.5L106.5,113L107.1,113.7L111.3,115L112.3,116.2L114.5,116L115.3,117.1L116.1,117.1L117.7,113.8L120,115.5L121.9,119.2L124.4,117.9L124.6,97.4Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_21_Sempur" d="M141.1,104.2L138.4,102.7L135.3,103.3L134.3,106.7L137.3,106.2L137.9,123.1L139.9,123.7L142.9,122L144.5,122.6L144.6,117.8L142.6,115.8L141.6,112.7L142.7,109.1L141.4,109.1L139.5,107.5L138.9,106.3L139.5,105.5Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_22_Curug_Mekar" d="M104.2,66.7L102.4,69.6L97.7,70L97.9,66.9L93.3,65.6L89.1,65.9L90,66.6L91.4,78.2L92.7,79.5L92.9,83.5L93.7,82.6L97,82.8L97.7,81.6L98.9,82.2L101.2,79.8L104.1,81.4L108.1,81L106.6,78.7L107.1,77L106.2,73L106.8,71.5L104.8,67.4Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_23_Cibadak" d="M117.1,53L113,46.3L113.5,44.6L111.4,43.2L109.2,39L103.2,41.7L101.4,41.4L98.2,43.2L92.5,44.7L91.3,45.8L91.7,46.7L94.8,47.3L95.8,48.4L98,55.7L99.8,56.9L102.2,62.5L103.8,62.9L104.1,66.5L106.5,71.3L107.9,72.2L108.7,71.7L109.2,72.7L113.4,73.2L114.5,72.7L114,70.7L117.3,72.5L117.6,70.8L118.7,70.6L119,67.7L120.6,66L118.3,62.8L118.1,56Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_24_Tegal_Gundil" d="M167.4,89.3L163.4,87.3L161.8,89.7L161.4,95.1L157.8,100.1L158,108.2L157.4,108.7L158.6,111.3L158.6,115.1L157.8,116.7L155.2,118.5L154.8,121.2L162.9,121.4L168.6,119L168.5,117.9L166.8,117.4L167,113.4L168.4,111.9L168.8,106.7L170.7,102.3L168.3,95.9L168.9,91.9L167.7,89.7Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_25_Pakuan" d="M167.4,165.5L166.6,166.5L167.9,167.6L167.8,168.7L165.9,172.4L169.4,177.5L169.7,180.6L171.6,182.4L172.9,182.2L172,183.1L173.8,186.5L175.8,187.7L179,187.6L183.9,194L184.6,192.1L186.4,191.4L186.9,187.6L180.1,182.7L175.4,173.6L169,166.7Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_26_Sindangsari" d="M209.9,195.5L206.9,193.9L204.7,191.2L204,192.6L204.6,193.4L203.8,193.8L202.5,191.6L201.2,191.6L201.6,196.7L198.1,195.8L195.7,197.5L198.8,201.1L201.6,201.9L203,205L209.9,212.6L211.7,203.6L210.5,196.8Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_27_Ciparigi" d="M176.3,57.2L175.2,54.4L177,53.9L176.5,50.5L175.4,52L174.9,50.8L168.2,50.3L169,44.2L167.1,45.1L158.3,45.1L156.3,56.6L159.2,63.2L169.1,64.3L169.2,67.7L170.6,66.8L175.1,58.6Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_28_Tegallega" d="M164.4,130.8L165.4,124.8L164.3,123.2L164.4,120.8L154.3,121.2L151.6,123.7L152.1,129.7L148.7,130.7L149.2,134.5L151.8,139.5Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_29_Babakan_Pasar" d="M152.2,145.1L145.2,136.4L140.2,137.6L144.9,144.2L150,148.8L148.9,146.9L151.5,146.4L151.7,145.7Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_30_Cilendek_Barat" d="M93.1,83.8L90.1,84.5L88.9,78.2L83.7,80.2L81.8,82.5L85.2,85.7L86.6,89.9L91.3,94.2L91.8,95.8L90.8,98.2L94.5,100.5L97.8,99.7L98.5,101.8L102.8,100.6L102.3,100.1L103.6,98.9L105.5,98.2L104.4,93.5L102.2,91.2L101.8,86.8L99.4,85.8L98.9,82.2L97.7,81.6L97,82.8L93.7,82.6L93.3,83.2Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_31_Tanah_Baru" d="M177,77.4L175.7,75.8L177.6,73.3L179.5,73.1L179.6,70.7L178.8,70.5L180.2,64.7L177.9,60.3L176.1,59.9L175.1,60.6L175.3,64.2L173.2,69.4L173.7,72.1L172.4,76.2L172.5,80.2L170.3,82.5L170.7,83.6L169.8,84.1L169.6,87.4L167.3,88.6L167.8,91L168.9,91.9L168.3,95.9L170.7,102.3L168.8,106.7L168.4,111.9L167,113.4L166.8,117.4L168.5,117.9L168.6,119L164.4,120.8L164.3,123.2L165.4,124.8L164.4,130.7L167.2,130.2L168.7,139.5L170.5,140.4L171.1,135.4L172.4,134.6L172.7,131.9L175.1,130.4L174.3,127.6L178.1,127.4L175.8,120.4L174.4,120.4L174.2,117.2L175.7,117.3L174.7,111.3L175.4,110.9L176.1,106.7L178.3,104.8L177.5,104.2L178,102.8L176.6,102.3L178.2,101.7L176.8,100.5L176.7,99.3L177.7,98.4L177.2,96.2L178.9,95.9L179.2,94.2L178.1,93.5L179,90.6L178.1,90.5L177.9,88.8L176,86.2L175.2,86.5L176.1,85.1L175.6,78.4L176.9,77.7Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_32_Ciluar" d="M189.3,83.5L188,80.1L185.2,76.8L185.9,72.6L184.7,70.4L185.3,67.9L184,61.8L179.3,58L178.5,54.2L176.3,57.2L178,58.1L176.4,58.5L175.5,59.9L178.1,60.4L179.6,62.5L179.2,63.6L180.2,64.9L178.8,70.5L179.6,70.7L179.5,73.1L177.6,73.3L175.7,75.8L178.1,78.5L177.8,80.9L179.4,82.7L180.7,87.1L182.3,87.3L181.6,88.7L183.9,93.4L183.5,97.1L184.2,97.1L186.9,101.7L188.1,105.5L192.3,100.7L195.2,100.7L193.5,97.3L192,86.7L189.9,83.8Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_33_Lawanggintung" d="M167.4,165.6L162.7,161.8L159.7,163.2L159.8,166.8L156.5,167.3L155.5,169L154.8,168.2L154.7,169.1L156.5,170.1L155.4,170.5L156.9,172.4L160.7,174.7L162.8,174.6L163.6,177.9L164.9,178.1L165.6,175.9L167,177.4L167.6,176.8L165.1,174.5L167.8,168.7L167.9,167.6L166.6,166.5Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_34_Sindang_Barang" d="M98.5,102L97.9,99.7L94.5,100.5L90.9,98.3L90.7,97.1L91.8,95.8L91.3,94.2L86.6,89.9L85.1,85.6L72.1,95.1L74.6,98.7L78.9,100.5L79.4,102.4L81.6,103.1L82.6,105.4L87.5,108.7L93.3,108L96.5,105.9L98.9,105.5L98.6,103.5Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_35_Kedung_Jaya" d="M126.6,72.7L125.2,72.7L124.7,71.7L124.2,72.4L123.4,71.8L119.9,72.2L118.7,70.6L117.6,70.8L117.3,72.5L114,70.7L118.2,79L120.2,80.1L122.9,85.9L124.1,86.5L124.6,93.8L125.6,94.2L125.9,97.3L130.8,97.2L129.3,91.6L128.2,91.2L129.1,88.8L127.7,87.8L127.9,86.8L125.9,86.4L125.5,85.4L125.8,82.8L127.2,82.7L127.3,81.5L125.6,82L125.4,81.3L126.7,76.5L126.3,74.9Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_36_Katulampa" d="M188.4,127.8L178.1,127.8L178.4,133L181,134.2L180.9,136.8L181.8,138.1L180.8,140.1L178.3,140.8L177.1,140.3L176.4,141.1L169.1,140.3L169.5,143.2L167.7,143.5L169.7,144.6L170.5,149.7L169,150.2L169.7,152.8L170.5,152.8L170.9,154.2L172.4,153.8L172.4,157.5L173.5,157L173.9,158.3L175.3,157.5L177.2,159.3L176,159.2L175.2,160.9L171.9,162.8L170.9,162.4L171.7,163.6L170.6,164.8L179.1,171.1L181.7,176.7L185.2,179.3L190.7,181.5L195,181.2L200.8,182.9L196.6,175.7L187.8,152.7L186.8,136L187.8,129.6Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_37_Harjasari" d="M209.9,212.6L203,205L201.6,201.9L198.8,201.1L196.9,199.1L192.4,203L194.5,205L193.6,206.3L194.7,208.1L200.9,213.9L202.3,216.8L201.1,219.4L205.6,227.5L205.3,230.6L204.6,230.8L205.7,233.3L205.8,236.5L207,238.2L207,240.5L206,241L207.1,245L207.7,243.8L211.1,242.7L206.4,221.4L209.7,213.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_38_Semplak" d="M82.5,58.7L78.4,57.8L76.3,58.9L77.6,59.7L78.4,63.5L81.7,63.4L84.9,68.7L85,69.7L80.8,71.9L79.9,73.8L80.7,76.1L84.1,78.9L83.7,80.2L88.9,78.2L90.1,84.5L93.2,83.6L92.7,79.5L91.4,78.2L90,66.6L88.6,64.9L89,61.9L88.2,60.6L85.4,61.2L83.3,59.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_39_Bubulak" d="M83.7,80.2L84.1,78.9L80.7,76.1L79.9,74.3L80.8,71.9L85,69.7L84.9,68.7L81.7,63.4L78.4,63.5L77.6,59.7L76.3,58.9L75.5,61.7L73.7,63.6L75.8,63.7L76.3,64.7L78.1,65.1L77.6,66.8L75.8,66.7L74.6,71.3L72.3,71.1L70.5,75.5L70.9,77.8L73,77.9L73.7,79.6L68.6,79.8L69.6,81.2L66.5,80.4L66.8,82.2L68.5,83.4L66.6,86.8L69.3,88.2L70.4,92.3L72.5,93L73.1,94.5L78.4,91.1L81.4,88L81.7,88.5L84.3,86.8L85.1,85.6L81.8,82.5L82.8,81.4Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_40_Tajur" d="M182.9,177.7L180,174.3L179.9,172.1L178.8,170.8L171.3,166L170.6,164.8L167.9,165.9L175.4,173.6L178.9,181.2L181.6,184.1L187.1,187L185.9,185.1L183,183.5L182.1,179.7L182.9,178.1Z" fill="#b8cf8b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_41_Kayu_Manis" d="M102,11.1L91.8,11.7L92.6,12.7L91.6,13.7L93.6,15.5L93.6,17.3L91.2,19.6L90.6,22.5L91.8,23.7L90.7,25.6L93.2,28.7L91.1,31.1L91.7,32.9L90.5,35.7L90.5,37.1L92.1,38.8L91.5,40.4L92.4,41L90.5,44.4L91.3,45.8L92.5,44.7L98.2,43.2L101.4,41.4L103.2,41.7L107.4,39.7L106.5,37.1L105.8,37.1L105.8,34.6L108.4,34.8L108.6,34.2L106.9,27.8L105.4,26.7L105.5,24.4L104.4,23.8L104.8,22.1L102.9,18.3L103.5,17.2L103,15L105.1,12.3L104.5,11.3L102.6,11.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_42_Pasir_Kuda" d="M127.9,151.2L131,148.8L130.1,143.4L124.5,142.8L122.6,141.2L122.7,138.7L120,135.9L117.6,134.7L110.7,134.9L108.7,136.1L105.3,136L105.4,137.6L106.6,138.7L106.7,142.1L110.5,142.8L111.3,144.5L112.8,145.2L112.4,148.7L115.9,149L115.9,150.6L124,145.6L127,146.7L126.3,149.3L128.2,149.4L127.8,150.7Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_43_Ranggamekar" d="M147,162.2L146.2,161.2L143.9,161.4L142.9,159.5L139.9,160.5L139.9,155.4L136.9,153.3L135,153.3L135.6,154.8L134.8,155.2L136.8,157.3L134.8,159.7L136.4,166.2L137.4,166L138.8,168.3L138.6,169.7L139.9,169.8L139.6,171.5L140.4,171.3L140.9,173.7L139.9,174.3L143.1,175.4L143.9,182.2L146,182.1L148.4,183.3L149.7,180L152.8,179.6L152.7,178L154.3,177.5L155.9,178.5L155.3,171.1L151.1,171.1L152,167L147.7,166.1L147,162.8Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_44_Cimahpar" d="M195.2,100.7L192.3,100.7L191.2,102.4L189.9,102.8L190.4,103.7L189,105.1L187.5,105.2L186.9,101.7L184.2,97.1L183.5,97.1L183.9,93.4L181.6,88.7L182.3,87.3L180.7,87.1L179.4,82.7L177.8,80.9L178.1,78.5L177,77.4L175.6,78.4L176.1,85.1L175.2,86.5L176,86.2L177.9,88.8L178.1,90.5L179,90.6L178.1,93.5L179.2,94.2L178.9,95.9L177.2,96.2L177.7,98.4L176.7,99.3L176.8,100.5L178.2,101.7L176.6,102.3L178,102.8L177.5,104.2L178.3,104.8L176.1,106.7L175.4,110.9L174.7,111.3L175.7,117.3L174.2,117.2L174.4,120.4L175.8,120.4L178.1,127.4L174.3,127.6L175.1,130.4L172.7,131.9L172.4,134.6L171.1,135.4L170.6,140.8L179.8,140.6L181.7,138.8L181,134.2L178.3,132.7L178.1,127.8L188.4,127.8L196.5,104.2L195.8,102.6Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_45_Sukaresmi" d="M150.5,68.4L149.7,63.8L144.6,61.3L143.6,56.5L145.3,51.3L141.6,50.5L141.5,57.2L140.2,57L140.5,63.8L139.6,61.7L138.8,62.5L136.6,62.5L137.8,57.9L135.5,57.2L135.5,56L132,55.6L132.7,52.9L131.1,52.3L130.3,53.2L127.6,52.9L128.6,57.4L130.6,57.6L131.6,60.1L134.8,61.1L133,65.9L132.9,71.3L140.3,71.8L140.7,71L149.4,70.3L150,69Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_46_Pasir_Jaya" d="M117.7,125.3L116.9,125.1L114.2,127.8L112.2,127.7L112.5,134.8L117.6,134.7L119.7,135.7L122.6,138.6L122.8,141.4L125.3,143.1L129.7,143.1L131,146.8L130.8,149.1L127.9,150.9L129.3,154.6L127.3,155.5L125.9,157.4L126.4,163.1L129,163.4L129.4,162.4L130.8,162.9L132.4,160.7L135,160.5L135,158.7L136.8,157.3L134.8,155.2L135.6,154.6L134.4,152.4L134.1,148.6L131,143.9L131.1,139.3L128.6,139.3L129.9,136.3L125.4,134.7L124.4,133.2L125.6,132.3L123.9,130.7L121.6,130.5L119.3,132.3L117.7,131.9L116.8,130.8L117.8,127.5L117.1,125.8Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_47_Curug" d="M90.5,35.7L89.1,36.5L88.6,38.2L86.6,38.5L88.9,41.3L90.5,50.1L91.8,52.1L90.8,54.8L88.5,56.9L89.1,65.9L93.3,65.6L97.9,66.9L97.7,70L102.4,69.6L104.2,66.7L103.8,62.9L102.2,62.5L99.8,56.9L98,55.7L95.8,48.4L94.8,47.3L91.7,46.7L90.5,44.9L92.4,41.1L91.5,40.4L92.1,38.8L90.5,37.1L90.9,36.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_48_Sindangrasa" d="M200.8,182.9L195,181.2L190.2,181.3L182.9,177.7L182.1,179.7L183,183.5L185.9,185.1L189.5,188.9L193.9,191L198.2,195.3L197.9,196L201.6,196.7L201.2,191.6L202.5,191.6L203.8,193.8L204.6,193.4L204.2,191.2L209.9,195.5L204.6,188.1Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_49_Sukadamai" d="M127.6,50.8L124.9,50.9L124.7,48.8L122,49.1L121.9,50.9L125.2,55L124.8,55.4L121.2,52.5L120.5,50.3L117.1,53L118.4,56.8L118.3,62.8L120.6,66L119,67.7L118.7,71.2L119.8,71.2L119.9,72.2L123.4,71.8L124.2,72.4L124.7,71.7L125.2,72.7L126.6,72.7L126.7,71.6L132.8,71.2L133,65.9L134.8,61.1L131.6,60.1L130.6,57.6L128.6,57.4L127.6,52.9Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_50_Situ_Gede" d="M74,62.8L70.9,61.2L69.6,57.2L68.2,58.2L67,57.9L67.5,55.7L65.9,54.3L65.6,52.2L62.3,52.5L57,50.8L56.4,49.9L55.5,50.3L54.5,53L55.8,53.2L55.5,55.5L54.2,55.1L54.5,57.9L51.8,60.8L52.1,63.8L50.6,65.3L52.9,66.5L53.5,65.6L55,65.6L58.9,70.3L60.8,69.2L62.2,69.6L62.6,70.7L61.8,71.4L63.1,74.5L61.5,76.6L61.6,77.8L66.9,77.2L66.6,79.1L65.4,79.6L69.6,81.2L68.6,79.8L73.7,79.6L73,77.9L70.9,77.8L70.5,76.7L71.4,72.2L72.1,72.3L72.3,71.1L74.6,71.3L75.8,66.7L77.6,66.8L78.1,65.1L76.3,64.7L75.8,63.7L73.7,63.6Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_51_Loji" d="M106.1,113.2L107.8,109.5L106.5,107.1L102.1,106.4L100.4,107.1L98.9,105.5L97.2,105.6L93.3,108L88.4,108.6L88.5,111.1L90.9,114.2L90.8,115L89.8,114.5L89.9,115.2L91.2,116.3L91.8,119.3L93.5,121.5L93.8,125.7L96.6,127.4L97.6,126.4L100.4,126.5L98,119L103.7,117.2L104.8,114.2L106,113.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_52_Kedung_Waringin" d="M114.5,72.7L111.9,73.3L106.7,71.2L106.6,78.7L108.9,82.1L111.5,83.1L113,89.2L119.2,99.7L119.9,97.4L118,96.1L117.9,94.7L124.7,94.8L124.3,87.6L120.2,80.1L118.2,79L115.2,73.1Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_53_Kertamaya" d="M201.2,218.2L199.6,215.9L197.3,216.1L190.1,203.9L186.7,202.3L184.9,203.1L184.6,202.3L182.7,202.8L183.6,200.7L181.3,198.8L178.4,197.9L176.8,199.7L177.6,201.5L175.5,202.1L176.3,204.6L174.6,205.2L175,207.1L172,208.7L168.3,208.4L167.9,209.4L165.3,210.5L165.4,209.7L164.4,209.7L161,211.8L158.1,210.3L157.6,212.1L154.4,212L154.7,214.2L160.5,218L161.1,219.6L164.5,221.3L165.7,224L165.2,226.4L165.8,227.9L168.6,228.5L171.3,227.9L171.6,228.8L174.3,229.3L177.1,227.7L179,228.4L182.2,227.1L182.5,226.2L183,226.8L183.2,225.9L186,226.2L186.9,228.2L190.6,228.2L191.2,225.5L189.6,220.8L190.3,219.5L196,219.8L200.6,218.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_54_Mulyaharja" d="M143,176.1L142.6,174.9L139.9,174.3L140.9,173.7L140.4,171.3L139.6,171.5L139.9,169.8L138.6,169.7L138.8,168.3L137.4,166L136.4,166.2L135.2,161.8L134.2,162.2L132.3,168.6L126.5,174.9L125.3,178.7L123.2,180L122.1,182L122,184.1L120.9,185.2L120.9,189.3L117.2,197.9L114.9,199L110,204.4L105.6,206.4L101.1,210.3L108.7,214.8L114.2,215.1L120,219.9L125,217L126.4,215.3L128,212.4L128.4,209.5L130.8,210.4L132.9,207.7L134,203.2L135.1,202.1L135.5,196.3L134.3,195.8L135,194.6L134.3,191.4L135.2,190.4L134.8,188.9L136.2,185.4L135.4,183.7L136.3,183L137.2,184.6L139.3,180.7L140.7,181.3L142.4,180.3L142.2,176.1Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_55_Pamoyanan" d="M155.9,177.8L155.2,178.7L154.3,177.5L152.7,178L152.8,179.6L149.7,180L148.7,182.9L147.6,183.3L146,182.1L143.9,182.2L143.3,180L143.9,178.3L142.9,176.1L142.2,176.1L142.3,180.5L140.7,181.3L139.3,180.7L137.2,184.6L136.3,183L135.3,183.9L136.2,185.4L134.8,188.9L135.2,190.4L134.3,191.4L135,193.8L134.3,195.9L141.2,197.4L142.6,198.3L141.1,200.3L142.4,199.6L144.4,202.2L145.6,201.9L145.8,202.6L146.8,201.7L147.8,202.8L149.7,203.1L148.3,206.8L150.9,208L155.7,199.6L156.9,199.8L159,197.4L156,192.6L156.9,187.6L155,185.5L159.2,184.8L159.6,183.7L155.7,181.7L156.2,178.5Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_56_Mekarwangi" d="M118.1,10.8L114.5,10L111,11.2L104.8,11.5L105,12.7L103,15L103,19.1L104.8,22L104.4,23.8L105.5,24.4L105.4,26.7L106.9,27.8L108.6,34.2L108.4,34.8L106,34.3L105.8,37.1L106.5,37.1L107.4,39.7L109.2,39L111.4,43.2L113.1,43.9L113,46.3L116.3,52.5L117.1,53L120.5,50.3L122.9,54.3L125.2,55L121.9,50.9L122,48.2L119.6,44.7L118.9,38.6L117,38.8L115.9,28.2L115,27.8L115.9,26L113.6,26.2L115.9,23.2L115.5,21.2L117.2,17.4L116.6,14.3L118.2,11.1Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_57_Pasir_Mulya" d="M112.2,127.7L111.6,126.6L97.6,126.4L97,127.4L95.7,127.1L96.4,131.2L98.7,131.8L98.9,133.6L100.6,136L103,135.4L108.7,136.1L112.5,134.8L112,128.5Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_58_Bojongkerta" d="M207.1,245L206,241L207,240.5L207,238.2L205.8,236.5L205.7,233.3L204.6,230.8L205.3,230.6L205.6,227.5L203.1,221.9L201.8,221L201.2,218.2L196,219.8L190,219.8L189.6,220.8L191.2,225.8L190.5,228.9L189.3,228.9L189.4,232L190.9,235.6L188.9,236.8L190.3,240.5L188.5,242.4L189.7,244.9L192.1,244.5L194,245.9L199.4,246.3L199.8,247.2L206.8,245.4Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_59_Cilendek_Timur" d="M108.1,81L104.1,81.4L100.5,80.1L98.9,81.8L99.3,85.8L101.8,86.8L102.2,91.2L104.4,93.5L105.5,98.2L108.9,97.7L109.1,98.9L117.2,98.8L119.2,99.7L113,89.2L111.5,83.1L108.4,81.6Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_60_Kencana" d="M127.6,50.8L127.3,47L125.7,46.5L125.8,43.7L129.3,43.8L129.5,41.6L131.9,41.9L132.9,35.7L131.6,34.3L131.6,32.6L130.4,32.1L130.1,30.1L127.2,28.8L128,21.2L126.5,13.4L124.5,10.3L118.1,10.8L118.1,12.3L116.6,14.3L117.2,17.4L115.5,21.2L115.9,23.2L113.6,26.2L115.9,26L115,27.8L115.9,28.2L117,38.8L118.9,38.6L120.4,46.6L122,49.1L124.7,48.8L124.9,50.9Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_61_Panaragan" d="M125.5,126.8L119.9,126.5L117.7,125.3L116.9,126.2L117.8,127.5L116.8,130.1L117.7,131.9L119.2,132.3L121.5,130.5L123.7,130.7L126.1,133.5L127.6,133.7L128.3,133L126.2,130L125.7,126.9Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_62_Cipaku" d="M157,172.4L155.4,172.4L155.3,176.4L156.3,179L155.6,181.4L159.2,183L159.6,184.1L159.2,184.8L155,185.5L156.9,187.6L156,192.6L159,196.9L161,196.8L160.4,198.4L165.6,199.4L164.1,196.9L165.9,196.2L165.9,193.5L163.6,190.9L163.1,188.2L165,187.7L166,190.6L167.4,189.1L167.6,185.7L168.3,186.1L169.4,183.8L170.9,184.7L172.9,182.2L171.6,182.4L169.8,180.7L169.4,177.5L166.7,173L165.1,174.5L167.6,176.8L167,177.4L165.6,175.9L164.8,178.1L163.6,177.9L162.7,174.5L159.9,174.4L157.4,172.4Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_63_Muarasari" d="M186.7,187.4L187.1,189.6L186.4,191.4L184.6,192.1L183.9,194L179,187.6L175.8,187.7L173.8,186.5L172.2,183.5L171.2,183.7L170.5,184.8L171.6,187.3L172.7,187.8L173,189.8L175.1,191.9L173.9,192.6L174.7,195.9L176.3,197.7L181,198.7L183.1,200.2L183.5,201.5L182.6,201.9L182.7,202.8L184.6,202.3L184.9,203.1L186.7,202.3L190,203.8L190.2,205L192.2,206.4L193.2,209.9L195.3,211.8L197.3,216.1L199.8,216L201.2,218.2L202.3,217.2L200.9,213.9L194.7,208.1L193.6,206.3L194.5,205L192.4,203L196.5,200L196.9,199.1L195.7,197.5L197.6,196.6L198.2,195.3L192.6,190L192.1,190.6L187.1,186.8Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_64_Gunung_Batu" d="M114.9,116.4L112.2,116.1L106.5,113.1L105.2,113.5L103.7,117.2L98,119L100.4,126.5L111.6,126.6L114,127.9L120,122.8L119.3,121.6L115.1,123L113.9,122L112.8,119L114.4,117Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_65_Genteng" d="M170.6,184.9L169.4,183.8L168.3,186.1L167.6,185.7L167.4,189.1L166,190.6L165,187.7L163.1,188.2L163.6,190.9L165.9,193.5L165.9,196.2L164.1,196.9L165.6,199.4L160.4,198.4L161,196.8L159,196.9L156.9,199.8L157,204.2L154,208.2L154.4,212L157.6,212.1L158.1,210.3L161,211.8L164.4,209.7L165.4,209.7L165.3,210.5L167.9,209.4L168.3,208.4L172,208.7L175.1,207L174.6,205.2L176.3,204.6L175.5,202.1L177.6,201.5L176.8,199.8L177.4,198.2L174.7,195.9L173.9,192.6L175.1,191.9L173,189.8L172.7,187.8L171.9,187.8L170.7,185.3Z" fill="#d8b56a" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_66_Cikaret" d="M127.8,150.7L128.2,149.4L126.3,149.3L127,146.7L123.9,145.6L115.9,150.6L115.8,152.3L117.9,155.5L119.4,156.3L118.4,159.7L119.8,160.1L119.6,163.5L122.4,164.1L121.4,164.8L122.7,166.9L122.2,168.7L123.4,169L124,168.3L124.2,169.2L126.1,169.5L128.3,172.8L132.3,168.6L133.2,164.3L135.2,161.4L135,160.5L133.5,160.3L131.6,161.6L131.6,162.6L126.4,163.1L125.9,157.3L129.3,154.6L128,151.4Z" fill="#c9895b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_67_Rancamaya" d="M190.6,228.2L186.9,228.2L186,226.2L183.2,225.9L183,226.8L182.5,226.2L182.2,227.1L179,228.4L177.1,227.7L174.4,229.3L171.6,228.8L171.3,227.9L168.6,228.5L169.3,236.6L173.5,238.5L174,240.7L176.5,240.8L179.6,242.7L179.9,244.1L184.2,246.1L186.2,248L186.3,249.5L188.8,250L189.9,248.9L189.1,248.6L190.2,246L193,246.4L193.6,245.7L192.1,244.5L189.7,244.9L188.5,242.3L189.7,241.9L190.3,240.5L188.9,236.9L190.9,235.8L189.4,232L189.3,228.9L190.5,228.9Z" fill="#c9895b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+    <path id="Banner_Kel_68_Balumbang_Jaya" d="M66.5,80.4L65.4,79.3L66.6,79.1L66.9,77.2L61.3,77.5L63.1,74.5L61.8,71.4L62.6,70.7L62.2,69.6L60.8,69.2L58.8,70.3L54.5,65.4L52.9,66.5L52,65.7L51.2,66.2L52.4,68.4L50.1,67.2L49.2,68L49.3,74.8L48.3,75.5L49,82.8L51.6,86L53.2,82.4L57.5,82.3L57.4,81.1L60.9,81.1L60.9,80.2L62.8,80.7L62.7,79.9L63.4,79.9L65.5,82.6L66.7,82L66.4,80.9Z" fill="#c9895b" stroke="#F6F5ED" stroke-width="0.85" stroke-linejoin="round"/>
+  </g>
+  <path id="Banner_Selected_Highlight_Pabaton" d="M137.9,123.1L137.3,106.2L133.6,106.8L134,114.4L130.9,115.5L130.3,117.5L131.4,117.6L131.4,120.2L129.8,127.8L133,128.5L134.4,125L136.4,124.2Z" fill="none" stroke="#0B3F39" stroke-width="2.2" stroke-linejoin="round"/>
+</g>
+    <g>
+  <rect x="184" y="2018" width="152" height="28" rx="14.0" fill="#FFFEFA"/>
+  <text x="260.0" y="2035.85" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#0E5B53" text-anchor="middle">Bogor Tengah · 1,00</text>
+</g>
+
+    <text x="596" y="2032" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#DCECE5" text-anchor="start" letter-spacing="0.1em">EKSPLORASI PETA TEMATIK</text>
+    <text x="596" y="2072" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="700" fill="#FFFEFA" text-anchor="start">Periksa poligon, layer fasilitas,</text>
+    <text x="596" y="2110" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="700" fill="#FFFEFA" text-anchor="start">dan jangkauan layanan.</text>
+    <text x="596" y="2150" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#DCECE5" text-anchor="start">✓  7 layer tematik indeks &amp; dimensi spasial 68 kelurahan</text>
+    <text x="596" y="2176" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#DCECE5" text-anchor="start">✓  Sebaran titik RS, Puskesmas, Klinik, SD, SMP, dan SMA/SMK</text>
+    <text x="596" y="2202" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#DCECE5" text-anchor="start">✓  Mode 2D Peta Dasar &amp; 3D Ekstrusi ketinggian skor</text>
+
+    <g>
+  <rect x="596" y="2234" width="206" height="44" rx="22.0" fill="#F7F6F0"/>
+  <text x="699.0" y="2260.725" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0E5B53" text-anchor="middle">Buka peta lengkap →</text>
+</g>
+    <g>
+  <rect x="816" y="2234" width="206" height="44" rx="22.0" fill="#17524B" stroke="#49857B" stroke-width="1"/>
+  <text x="919.0" y="2260.725" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#FFFEFA" text-anchor="middle">Bandingkan 2 kelurahan</text>
+</g>
+  </g>
+
+  <!-- TOP 4 KELURAHAN RANKING SPLIT -->
+  <g id="Top_4_Ranking_Section">
+    <text x="128" y="2430" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="start" letter-spacing="0.1em">PERINGKAT TERTINGGI</text>
+    <text x="128" y="2472" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#173B38" text-anchor="start">Empat kelurahan teratas</text>
+    <text x="128" y="2514" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#173B38" text-anchor="start">di Kota Bogor.</text>
+    <text x="128" y="2556" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#48605A" text-anchor="start">Peringkat dihitung dari rata-rata enam dimensi</text>
+    <text x="128" y="2578" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#48605A" text-anchor="start">spasial dan atribut terstandarisasi Min-Max.</text>
+    <g>
+  <rect x="128" y="2612" width="236" height="42" rx="21.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="246.0" y="2637.55" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0E5B53" text-anchor="middle">Lihat seluruh 68 kelurahan →</text>
+</g>
+        <g id="Top4_Row_01_Pabaton">
+      <rect x="640" y="2404" width="672" height="70" rx="14" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="668" y="2445" font-family="'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="700" fill="#0E5B53" text-anchor="start">#01</text>
+      <text x="724" y="2436" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#173B38" text-anchor="start">Pabaton</text>
+      <text x="724" y="2456" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Tengah</text>
+      <g>
+  <rect x="940" y="2424" width="148" height="30" rx="15.0" fill="#DCECE5"/>
+  <text x="1014.0" y="2443.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0E5B53" text-anchor="middle">Sangat layak huni</text>
+</g>
+      <rect x="1116" y="2435" width="84" height="8" rx="4" fill="#F7F6F0"/>
+      <rect x="1116" y="2435" width="84.0" height="8" rx="4" fill="#2E7468"/>
+      <text x="1284" y="2446" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="end">1,00</text>
+    </g>
+    <g id="Top4_Row_02_Babakan">
+      <rect x="640" y="2486" width="672" height="70" rx="14" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="668" y="2527" font-family="'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="700" fill="#0E5B53" text-anchor="start">#02</text>
+      <text x="724" y="2518" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#173B38" text-anchor="start">Babakan</text>
+      <text x="724" y="2538" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Tengah</text>
+      <g>
+  <rect x="940" y="2506" width="148" height="30" rx="15.0" fill="#EDF5EF"/>
+  <text x="1014.0" y="2525.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#287266" text-anchor="middle">Layak huni</text>
+</g>
+      <rect x="1116" y="2517" width="84" height="8" rx="4" fill="#F7F6F0"/>
+      <rect x="1116" y="2517" width="63.8" height="8" rx="4" fill="#6CA77E"/>
+      <text x="1284" y="2528" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="end">0,76</text>
+    </g>
+    <g id="Top4_Row_03_Batutulis">
+      <rect x="640" y="2568" width="672" height="70" rx="14" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="668" y="2609" font-family="'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="700" fill="#0E5B53" text-anchor="start">#03</text>
+      <text x="724" y="2600" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#173B38" text-anchor="start">Batutulis</text>
+      <text x="724" y="2620" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Selatan</text>
+      <g>
+  <rect x="940" y="2588" width="148" height="30" rx="15.0" fill="#EDF5EF"/>
+  <text x="1014.0" y="2607.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#287266" text-anchor="middle">Layak huni</text>
+</g>
+      <rect x="1116" y="2599" width="84" height="8" rx="4" fill="#F7F6F0"/>
+      <rect x="1116" y="2599" width="63.8" height="8" rx="4" fill="#6CA77E"/>
+      <text x="1284" y="2610" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="end">0,76</text>
+    </g>
+    <g id="Top4_Row_04_Gudang">
+      <rect x="640" y="2650" width="672" height="70" rx="14" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="668" y="2691" font-family="'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="700" fill="#0E5B53" text-anchor="start">#04</text>
+      <text x="724" y="2682" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#173B38" text-anchor="start">Gudang</text>
+      <text x="724" y="2702" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Bogor Tengah</text>
+      <g>
+  <rect x="940" y="2670" width="148" height="30" rx="15.0" fill="#EDF5EF"/>
+  <text x="1014.0" y="2689.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#287266" text-anchor="middle">Layak huni</text>
+</g>
+      <rect x="1116" y="2681" width="84" height="8" rx="4" fill="#F7F6F0"/>
+      <rect x="1116" y="2681" width="62.2" height="8" rx="4" fill="#6CA77E"/>
+      <text x="1284" y="2692" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#173B38" text-anchor="end">0,74</text>
+    </g>
+  </g>
+
+  <!-- 6 KECAMATAN AGGREGATE BAR CHART -->
+  <g id="Kecamatan_Aggregate_Section">
+    <rect x="128" y="2796" width="1184" height="424" rx="24" fill="#DCECE5"/>
+    <text x="168" y="2852" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="start" letter-spacing="0.1em">AGREGAT 6 KECAMATAN</text>
+    <text x="168" y="2890" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#173B38" text-anchor="start">Bandingkan skor 6 kecamatan.</text>
+
+    <g id="Selected_Kecamatan_Card">
+      <rect x="168" y="2922" width="430" height="256" rx="18" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="196" y="2954" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#48605A" text-anchor="start" letter-spacing="0.08em">KECAMATAN TERPILIH</text>
+      <text x="196" y="2992" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="#173B38" text-anchor="start">Bogor Tengah</text>
+      <text x="570" y="2992" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#0E5B53" text-anchor="end">0,59</text>
+      <line x1="196" y1="3012" x2="570" y2="3012" stroke="#D5E0DA"/>
+      <text x="196" y="3042" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#48605A" text-anchor="start">Jumlah wilayah: 11 kelurahan</text>
+      <text x="196" y="3066" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#48605A" text-anchor="start">Populasi: 108.148 jiwa</text>
+      <text x="196" y="3090" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#173B38" text-anchor="start">Kelurahan tertinggi: Pabaton (1,00)</text>
+      <g>
+  <rect x="196" y="3118" width="116" height="28" rx="14.0" fill="#DCECE5"/>
+  <text x="254.0" y="3135.85" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#0E5B53" text-anchor="middle">Kesehatan 0,91</text>
+</g>
+      <g>
+  <rect x="320" y="3118" width="128" height="28" rx="14.0" fill="#DCECE5"/>
+  <text x="384.0" y="3135.85" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#0E5B53" text-anchor="middle">Transportasi 0,72</text>
+</g>
+      <g>
+  <rect x="456" y="3118" width="114" height="28" rx="14.0" fill="#F7F6F0"/>
+  <text x="513.0" y="3135.85" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#48605A" text-anchor="middle">Lingkungan 0,10</text>
+</g>
+    </g>
+
+    <g id="Kecamatan_Capsule_Bars">
+            <g id="Kec_Bar_Bogor_Tengah">
+        <rect x="666" y="2910" width="48" height="220" rx="24" fill="#FFFEFA" fill-opacity="0.65"/>
+        <rect x="666" y="2945" width="48" height="185" rx="24" fill="#0E5B53"/>
+        <text x="690" y="2935" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#173B38" text-anchor="middle">0,59</text>
+        <text x="690" y="3154" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#173B38" text-anchor="middle">B. Tengah</text>
+        <text x="690" y="3172" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#48605A" text-anchor="middle">11 kel</text>
+      </g>
+      <g id="Kec_Bar_Bogor_Utara">
+        <rect x="770" y="2910" width="48" height="220" rx="24" fill="#FFFEFA" fill-opacity="0.65"/>
+        <rect x="770" y="2967" width="48" height="163" rx="24" fill="#6CA77E"/>
+        <text x="794" y="2957" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#173B38" text-anchor="middle">0,52</text>
+        <text x="794" y="3154" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#173B38" text-anchor="middle">B. Utara</text>
+        <text x="794" y="3172" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#48605A" text-anchor="middle">8 kel</text>
+      </g>
+      <g id="Kec_Bar_Bogor_Timur">
+        <rect x="874" y="2910" width="48" height="220" rx="24" fill="#FFFEFA" fill-opacity="0.65"/>
+        <rect x="874" y="2980" width="48" height="150" rx="24" fill="#6CA77E"/>
+        <text x="898" y="2970" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#173B38" text-anchor="middle">0,48</text>
+        <text x="898" y="3154" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#173B38" text-anchor="middle">B. Timur</text>
+        <text x="898" y="3172" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#48605A" text-anchor="middle">6 kel</text>
+      </g>
+      <g id="Kec_Bar_Tanah_Sareal">
+        <rect x="978" y="2910" width="48" height="220" rx="24" fill="#FFFEFA" fill-opacity="0.65"/>
+        <rect x="978" y="2998" width="48" height="132" rx="24" fill="#6CA77E"/>
+        <text x="1002" y="2988" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#173B38" text-anchor="middle">0,42</text>
+        <text x="1002" y="3154" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#173B38" text-anchor="middle">Tanah Sareal</text>
+        <text x="1002" y="3172" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#48605A" text-anchor="middle">11 kel</text>
+      </g>
+      <g id="Kec_Bar_Bogor_Barat">
+        <rect x="1082" y="2910" width="48" height="220" rx="24" fill="#FFFEFA" fill-opacity="0.65"/>
+        <rect x="1082" y="3017" width="48" height="113" rx="24" fill="#D8B56A"/>
+        <text x="1106" y="3007" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#173B38" text-anchor="middle">0,36</text>
+        <text x="1106" y="3154" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#173B38" text-anchor="middle">B. Barat</text>
+        <text x="1106" y="3172" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#48605A" text-anchor="middle">16 kel</text>
+      </g>
+      <g id="Kec_Bar_Bogor_Selatan">
+        <rect x="1186" y="2910" width="48" height="220" rx="24" fill="#FFFEFA" fill-opacity="0.65"/>
+        <rect x="1186" y="3020" width="48" height="110" rx="24" fill="#D8B56A"/>
+        <text x="1210" y="3010" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#173B38" text-anchor="middle">0,35</text>
+        <text x="1210" y="3154" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#173B38" text-anchor="middle">B. Selatan</text>
+        <text x="1210" y="3172" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#48605A" text-anchor="middle">16 kel</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- TANYA BOGOR PREVIEW BANNER -->
+  <g id="Tanya_Bogor_Banner">
+    <rect x="128" y="3284" width="1184" height="384" rx="24" fill="url(#darkBannerGrad)" filter="url(#cardShadow)"/>
+    <text x="176" y="3356" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#DCECE5" text-anchor="start" letter-spacing="0.1em">PENCARIAN BERBASIS PERTANYAAN</text>
+    <text x="176" y="3398" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#FFFEFA" text-anchor="start">Cari jawaban cepat dari</text>
+    <text x="176" y="3440" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#FFFEFA" text-anchor="start">data 68 kelurahan.</text>
+    <text x="176" y="3482" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#DCECE5" text-anchor="start">Tanyakan peringkat, profil wilayah, fasilitas terdekat,</text>
+    <text x="176" y="3504" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#DCECE5" text-anchor="start">atau perbandingan dua kelurahan secara instan.</text>
+    <g>
+  <rect x="176" y="3548" width="244" height="46" rx="23.0" fill="#F7F6F0"/>
+  <text x="298.0" y="3575.725" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0E5B53" text-anchor="middle">Buka halaman Tanya Bogor →</text>
+</g>
+
+    <g id="Tanya_Bogor_Chat_Preview_Card">
+      <rect x="656" y="3324" width="616" height="304" rx="18" fill="#F7F6F0"/>
+      <rect x="776" y="3348" width="472" height="42" rx="14" fill="#0E5B53"/>
+      <text x="1012" y="3374" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FFFEFA" text-anchor="middle">Kelurahan mana peringkat #1 dan bagaimana faskesnya?</text>
+
+      <rect x="680" y="3408" width="568" height="146" rx="14" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+      <text x="704" y="3438" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#173B38" text-anchor="start">Pabaton (Bogor Tengah) menempati peringkat #1 di Kota Bogor.</text>
+      <g>
+  <rect x="704" y="3456" width="118" height="28" rx="14.0" fill="#DCECE5"/>
+  <text x="763.0" y="3474.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="middle">Indeks: 1,00</text>
+</g>
+      <g>
+  <rect x="832" y="3456" width="154" height="28" rx="14.0" fill="#DCECE5"/>
+  <text x="909.0" y="3474.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0E5B53" text-anchor="middle">Cakupan faskes: 90,6%</text>
+</g>
+      <g>
+  <rect x="996" y="3456" width="152" height="28" rx="14.0" fill="#F7F6F0" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="1072.0" y="3474.025" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#173B38" text-anchor="middle">Jarak RS rata-rata: 577 m</text>
+</g>
+      <text x="704" y="3516" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#48605A" text-anchor="start">Memiliki 1 RS, 1 Puskesmas, 4 SD, 2 SMP, dan 1 SMA/SMK.</text>
+
+      <g>
+  <rect x="680" y="3572" width="180" height="32" rx="16.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="770.0" y="3591.85" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#48605A" text-anchor="middle">Bandingkan 2 kelurahan</text>
+</g>
+      <g>
+  <rect x="870" y="3572" width="180" height="32" rx="16.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="960.0" y="3591.85" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#48605A" text-anchor="middle">Cek RS terdekat</text>
+</g>
+      <g>
+  <rect x="1060" y="3572" width="188" height="32" rx="16.0" fill="#FFFEFA" stroke="#D5E0DA" stroke-width="1"/>
+  <text x="1154.0" y="3591.85" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#48605A" text-anchor="middle">Agregat 6 kecamatan</text>
+</g>
+    </g>
+  </g>
+
+  <g id="Global_Footer" transform="translate(0, 3764)">
+  <rect x="0" y="0" width="1440" height="196" fill="#0E5B53"/>
+  <g id="Footer_Brand" transform="translate(120, 38) scale(1.0)">
+  <g id="Footer_Brand_Mark">
+    <circle cx="16" cy="16" r="15.5" fill="#196B62" stroke="#FFFEFA" stroke-width="1" stroke-opacity="0.22"/>
+    <path d="M5,23 C9,21 13,22 16,23 C19,24 23,22 27,23 C25,28 20.8,31 16,31 C11.2,31 7,28 5,23 Z" fill="#7EA36B"/>
+    <path d="M15.5,23 C19,23.5 23,22 27,23 C25.2,27.6 21,30.8 16.2,31 L14.2,27 Z" fill="#5BA896"/>
+    <path d="M16.5,22.5 C14.5,24.8 17.5,27 14.8,30.8" fill="none" stroke="#FFFEFA" stroke-width="1.7" stroke-linecap="round"/>
+    <rect x="6.5" y="14" width="5.2" height="9" rx="1" fill="#7CC0AD"/>
+    <line x1="7.6" y1="16.2" x2="10.6" y2="16.2" stroke="#0E5B53" stroke-width="1.1"/>
+    <line x1="7.6" y1="18.4" x2="10.6" y2="18.4" stroke="#0E5B53" stroke-width="1.1"/>
+    <line x1="7.6" y1="20.6" x2="10.6" y2="20.6" stroke="#0E5B53" stroke-width="1.1"/>
+    <rect x="20.3" y="15" width="5.2" height="8" rx="1" fill="#7CC0AD"/>
+    <rect x="21.5" y="16.5" width="2.8" height="2" rx="0.4" fill="#0E5B53"/>
+    <rect x="21.5" y="19.5" width="2.8" height="2" rx="0.4" fill="#0E5B53"/>
+    <path d="M13.6,23 L14.6,10.5 L17.4,10.5 L18.4,23 Z" fill="#FFFEFA"/>
+    <line x1="16" y1="12" x2="16" y2="21.5" stroke="#0E5B53" stroke-width="1.1"/>
+    <path d="M16,3.2 C18.2,4.8 18.6,7.4 16.8,9.8 L15.1,9.8 C14.4,7.5 14.6,5.1 16,3.2 Z" fill="#FFFEFA"/>
+    <line x1="13.2" y1="10.3" x2="18.8" y2="10.3" stroke="#FFFEFA" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="41" y="21.5" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="500" fill="#FFFEFA" letter-spacing="-0.01em">ruang<tspan font-weight="800" fill="#DCECE5">bogor</tspan></text>
+</g>
+  <text x="120" y="96" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#DCECE5" fill-opacity="0.9" text-anchor="start">Atlas WebGIS kelayakhunian 68 kelurahan</text>
+  <text x="120" y="116" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#DCECE5" fill-opacity="0.9" text-anchor="start">dan 6 kecamatan di Kota Bogor.</text>
+  <text x="120" y="156" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="400" fill="#DCECE5" fill-opacity="0.65" text-anchor="start">ruangbogor · Kota Bogor Urban Livability Atlas</text>
+
+  <g id="Footer_Nav_Column" transform="translate(560, 42)">
+    <text x="0" y="0" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#DCECE5" fill-opacity="0.75" text-anchor="start" letter-spacing="0.1em">HALAMAN</text>
+    <text x="0" y="28" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Landing Page</text>
+    <text x="0" y="52" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Peta Interaktif</text>
+    <text x="0" y="76" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Statistik Kota</text>
+    <text x="0" y="100" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Peringkat Wilayah</text>
+    <text x="160" y="28" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Bandingkan Wilayah</text>
+    <text x="160" y="52" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Tanya Bogor</text>
+    <text x="160" y="76" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">Metodologi</text>
+  </g>
+
+  <g id="Footer_Data_Sources" transform="translate(960, 42)">
+    <text x="0" y="0" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#DCECE5" fill-opacity="0.75" text-anchor="start" letter-spacing="0.1em">SUMBER DATA SPASIAL</text>
+    <text x="0" y="28" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">RBI BIG 1:25.000 &amp; OpenStreetMap</text>
+    <text x="0" y="50" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#FFFEFA" text-anchor="start">SIMDATA Kota Bogor &amp; Kemendikbud</text>
+    <text x="0" y="76" font-family="Inter, 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="400" fill="#DCECE5" fill-opacity="0.8" text-anchor="start">Rentang pemutakhiran atribut: 2023 - 2026</text>
+  </g>
+</g>
+</g>
+</svg>
