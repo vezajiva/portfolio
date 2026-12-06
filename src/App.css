@@ -2223,8 +2223,7 @@
 }
 
 .storyboard-carousel-frame {
-  aspect-ratio: 16 / 9;
-  max-height: 260px;
+  aspect-ratio: 4 / 3;
 }
 
 .storyboard-detail-content {
@@ -3163,7 +3162,7 @@
 }
 
 .journal-carousel-frame {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 4 / 3;
 }
 
 .journal-content {

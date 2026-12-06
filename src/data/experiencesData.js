@@ -59,12 +59,12 @@ export const EXPERIENCES_DATA = [
     hasCertificate: false,
     certificateImage: null,
     description:
-      'Successfully advanced through rigorous IPB internal screening and officially uploaded scientific futuristic concept paper to Simbelmawa.',
+      "Passed IPB University's internal selection and officially submitted a scientific futuristic concept paper (PKM-GFT) to Simbelmawa.",
     isFeatured: false,
   },
   {
     id: 'it-fest-lo',
-    title: ' IT Fest Liaison Officer',
+    title: 'IT Fest Liaison Officer',
     organization: 'IT Festival IPB',
     category: 'Event Coordination',
     year: '2025',
@@ -73,7 +73,7 @@ export const EXPERIENCES_DATA = [
     hasCertificate: false,
     certificateImage: null,
     description:
-      'Handled direct VIP communications, speaker assistance, and real-time timeline management for high-profile technical guests.',
+      'Acted as the main point of contact for two competition teams, coordinating participant communications, event logistics, and administrative documentation for certificates and prizes.',
     isFeatured: true,
   },
   {
@@ -87,7 +87,7 @@ export const EXPERIENCES_DATA = [
     hasCertificate: false,
     certificateImage: null,
     description:
-      'Orchestrated external outreach, media partnership distribution, and public engagement campaigns across campus networks.',
+      'Executed social media campaign strategies and promotional Instagram Reels for IT Festival 2025, boosting event visibility and organic audience engagement.',
     isFeatured: false,
   },
   {
@@ -101,7 +101,7 @@ export const EXPERIENCES_DATA = [
     hasCertificate: false,
     certificateImage: null,
     description:
-      'Hosted and energized official onboarding proceedings for SITE 62 cohort, maintaining dynamic stage presence and audience rapport.',
+      'Led event flow and audience engagement as Master of Ceremonies for Road to SITE 62, an onboarding session for incoming Software Engineering Technology students at IPB University.',
     isFeatured: false,
   },
   {
@@ -115,7 +115,7 @@ export const EXPERIENCES_DATA = [
     hasCertificate: false,
     certificateImage: null,
     description:
-      'Supervised financial budgeting, fund disbursements, and transparent accountability reporting for all organizational work programs.',
+      'Managed event budgeting, vendor coordination, and fundraising via Instagram and direct outreach, raising over IDR 1,000,000 for the RUMA charity program.',
     isFeatured: false,
   },
   {
