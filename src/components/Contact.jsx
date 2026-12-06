@@ -166,7 +166,7 @@ function Contact() {
               <span className="hl-underline-navy">
                 typography and micro-interactions
               </span>
-              —my inbox is always open.
+              , my inbox is always open.
             </p>
 
             <div className="contact-actions-row">

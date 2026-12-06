@@ -410,7 +410,9 @@
   position: relative;
   width: 100%;
   height: 100vh;
-  min-height: 620px;
+  height: 100svh;
+  height: 100dvh;
+  min-height: 520px;
   overflow: hidden;
 }
 
@@ -704,6 +706,7 @@
    ========================================================= */
 
 .about-section {
+  --peek-offset: 82px;
   position: relative;
   z-index: 10;
   min-height: calc(100vh - 72px);
@@ -732,12 +735,12 @@
 
 @keyframes aboutPeekEnter {
   from { transform: translateY(0); }
-  to { transform: translateY(-68px); }
+  to { transform: translateY(calc(-1 * var(--peek-offset))); }
 }
 
 @keyframes aboutPeekBob {
-  0%, 100% { transform: translateY(-68px); }
-  50% { transform: translateY(-78px); }
+  0%, 100% { transform: translateY(calc(-1 * var(--peek-offset))); }
+  50% { transform: translateY(calc(-1 * var(--peek-offset) - 12px)); }
 }
 
 /* Tactile Folder-Tab Peek Edge */
@@ -746,7 +749,8 @@
   top: 0;
   left: 0;
   width: 100%;
-  height: 68px;
+  height: var(--peek-offset);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1567,17 +1571,40 @@
   position: absolute;
   inset: auto 0 0 0;
   z-index: 3;
-  padding: 20px 22px;
+  height: calc(100% - 26px);
+  max-height: calc(100% - 26px);
+  display: flex;
+  flex-direction: column;
+  padding: 20px 20px 16px;
   background-color: rgba(32, 48, 79, 0.96);
   backdrop-filter: blur(12px);
   color: var(--soft-ivory);
   border-top: 2px solid var(--brick-red);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 251, 241, 0.35) transparent;
   transform: translateY(104%);
   opacity: 0;
   pointer-events: none;
   transition:
     transform 0.42s var(--ease-out-expo),
     opacity 0.32s var(--ease-editorial);
+}
+
+.slide-insight-drawer::-webkit-scrollbar {
+  width: 4px;
+}
+
+.slide-insight-drawer::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.slide-insight-drawer::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 251, 241, 0.35);
+  border-radius: 999px;
 }
 
 .slide-insight-drawer.is-open {
@@ -1588,6 +1615,7 @@
 
 .insight-drawer-kicker {
   display: block;
+  flex-shrink: 0;
   font-family: var(--font-display);
   font-style: italic;
   font-size: 14px;
@@ -1598,18 +1626,20 @@
 
 .insight-drawer-text {
   font-size: 13.5px;
-  line-height: 1.58;
+  line-height: 1.56;
   color: var(--soft-ivory);
   margin-bottom: 10px;
 }
 
 .insight-drawer-meta {
+  margin-top: auto;
   display: flex;
   align-items: center;
   gap: 8px;
   font-size: 11.5px;
   font-weight: 600;
   color: rgba(255, 251, 241, 0.74);
+  flex-shrink: 0;
 }
 
 /* Card Body */
@@ -3597,7 +3627,8 @@
   }
 
   .work-section {
-    --card-width: min(470px, 80vw);
+    --card-width: min(420px, 68vw);
+    --card-gap: clamp(14px, 2.2vw, 22px);
   }
 
   .storyboard-container,
@@ -3639,13 +3670,68 @@
 }
 
 @media (max-width: 640px) {
+  .about-section {
+    --peek-offset: calc(96px + env(safe-area-inset-bottom, 0px));
+  }
+
   .exploring-grid {
     grid-template-columns: 1fr;
   }
 
   .work-section {
-    --card-width: calc(100vw - 56px);
-    --card-gap: 14px;
+    --card-width: min(306px, 73vw);
+    --card-gap: 10px;
+  }
+
+  .work-section .slide-content {
+    padding: 13px 15px 15px;
+    gap: 5px;
+  }
+
+  .work-section .slide-title {
+    font-size: 18px;
+  }
+
+  .work-section .slide-description {
+    font-size: 12.5px;
+    line-height: 1.48;
+  }
+
+  .work-section .slide-year-tag {
+    font-size: 11px;
+  }
+
+  .work-section .slide-view-btn {
+    padding: 6px 12px;
+    font-size: 11.5px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .work-section .slide-insight-toggle {
+    top: 10px;
+    right: 12px;
+    padding: 5px 10px;
+    font-size: 10.5px;
+  }
+
+  .work-section .slide-insight-drawer,
+  .archive-media-slot .slide-insight-drawer {
+    height: calc(100% - 22px);
+    max-height: calc(100% - 22px);
+    padding: 20px 15px 12px;
+  }
+
+  .work-section .insight-drawer-kicker,
+  .archive-media-slot .insight-drawer-kicker {
+    font-size: 13px;
+    margin-bottom: 4px;
+  }
+
+  .work-section .insight-drawer-text,
+  .archive-media-slot .insight-drawer-text {
+    font-size: 12.5px;
+    line-height: 1.5;
   }
 
   .pillar-thumb-stack,
