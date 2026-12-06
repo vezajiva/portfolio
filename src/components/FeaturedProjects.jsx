@@ -222,6 +222,11 @@ function FeaturedProjects({ onNavigateToProjects, onOpenProject }) {
                       className={`project-slide-card is-sheer-preview-card card-initial-flank ${
                         isAtSynapse ? 'is-sheer-visible' : ''
                       }`}
+                      onClick={() => {
+                        if (isAtSynapse) {
+                          onNavigateToProjects()
+                        }
+                      }}
                     >
                       <div className="sheer-card-masked-body" aria-hidden="true">
                         <div className="slide-media-slot">

@@ -3734,6 +3734,33 @@
     line-height: 1.5;
   }
 
+  .sheer-card-overlay {
+    left: -17px;
+    width: 46px;
+    gap: 5px;
+  }
+
+  .sheer-arrow-circle-btn {
+    width: 38px;
+    height: 38px;
+    box-shadow: 0 10px 22px rgba(70, 20, 21, 0.36);
+  }
+
+  .sheer-chevron-svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .sheer-gateway-caption {
+    font-size: 8px;
+    line-height: 1.18;
+    letter-spacing: 0.05em;
+    padding: 4px 5px;
+    border-radius: 8px;
+    text-align: center;
+    white-space: normal;
+  }
+
   .pillar-thumb-stack,
   .contact-link-note,
   .detail-next-sub {
