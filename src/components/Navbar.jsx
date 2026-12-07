@@ -110,7 +110,7 @@ function Navbar({ isDocked = false }) {
   }
 
   const activeWhisper =
-    SECTION_WHISPERS[activeSection] || 'Designing & coding interfaces'
+    SECTION_WHISPERS[activeSection]
 
   return (
     <header
