@@ -22,39 +22,64 @@ function Navbar({ isDocked = false }) {
     opacity: 0,
   })
   const navLinksRef = useRef(null)
+  const activeSectionRef = useRef('')
 
   useEffect(() => {
-    const handleScroll = () => {
-      const scrollPosition = window.scrollY + 160
+    let sectionEls = []
+    let rafId = null
+
+    const cacheElements = () => {
+      sectionEls = NAV_ITEMS.map((item) => ({
+        id: item.id,
+        el: document.getElementById(item.id),
+      }))
+    }
+
+    const updateActive = () => {
+      rafId = null
+      const scrollY = window.scrollY
+      const scrollPosition = scrollY + 160
+
+      let nextSection = ''
 
       const isAtBottom =
-        window.innerHeight + window.scrollY >=
+        window.innerHeight + scrollY >=
         document.documentElement.scrollHeight - 60
 
       if (isAtBottom) {
-        setActiveSection('contact')
-        return
-      }
-
-      for (let i = NAV_ITEMS.length - 1; i >= 0; i--) {
-        const item = NAV_ITEMS[i]
-        const element = document.getElementById(item.id)
-        if (element) {
-          const top = element.offsetTop
-          if (scrollPosition >= top) {
-            setActiveSection(item.id)
-            return
+        nextSection = 'contact'
+      } else {
+        for (let i = sectionEls.length - 1; i >= 0; i--) {
+          const item = sectionEls[i]
+          if (item.el && scrollPosition >= item.el.offsetTop) {
+            nextSection = item.id
+            break
           }
         }
       }
 
-      setActiveSection('')
+      if (activeSectionRef.current !== nextSection) {
+        activeSectionRef.current = nextSection
+        setActiveSection(nextSection)
+      }
     }
 
-    window.addEventListener('scroll', handleScroll, { passive: true })
-    handleScroll()
+    const handleScroll = () => {
+      if (rafId === null) {
+        rafId = requestAnimationFrame(updateActive)
+      }
+    }
 
-    return () => window.removeEventListener('scroll', handleScroll)
+    cacheElements()
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    window.addEventListener('resize', cacheElements, { passive: true })
+    updateActive()
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll)
+      window.removeEventListener('resize', cacheElements)
+      if (rafId !== null) cancelAnimationFrame(rafId)
+    }
   }, [])
 
   useEffect(() => {

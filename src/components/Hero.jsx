@@ -38,6 +38,10 @@ function Hero({
     typeof window !== 'undefined' && window.scrollY > 20
   )
   const [isClickable, setIsClickable] = useState(false)
+  const isClickableRef = useRef(false)
+  const hasFinishedTypingRef = useRef(
+    typeof window !== 'undefined' && window.scrollY > 20
+  )
 
   const metricsRef = useRef({
     naturalLeft: 200,
@@ -158,7 +162,10 @@ function Hero({
     }
 
     const clickable = anim.currentProgress > 0.65
-    setIsClickable((prev) => (prev !== clickable ? clickable : prev))
+    if (isClickableRef.current !== clickable) {
+      isClickableRef.current = clickable
+      setIsClickable(clickable)
+    }
   }, [applyProgress])
 
   useEffect(() => {
@@ -177,17 +184,27 @@ function Hero({
       if (isReturningRef.current) return
 
       const scrollY = window.scrollY
-      if (scrollY > 20) {
+      if (scrollY > 20 && !hasFinishedTypingRef.current) {
+        hasFinishedTypingRef.current = true
         setTypedCount(TOTAL_CHARS)
         setIsTypingFinished(true)
       }
 
       const { dockThreshold } = metricsRef.current
       const target = Math.min(1, Math.max(0, scrollY / (dockThreshold || 500)))
-      animRef.current.targetProgress = target
+      const anim = animRef.current
 
-      if (!animRef.current.rafId) {
-        animRef.current.rafId = requestAnimationFrame(runAnimLoopRef.current)
+      if (
+        target === anim.targetProgress &&
+        Math.abs(target - anim.currentProgress) <= 0.0005
+      ) {
+        return
+      }
+
+      anim.targetProgress = target
+
+      if (!anim.rafId) {
+        anim.rafId = requestAnimationFrame(runAnimLoopRef.current)
       }
     }
 
@@ -254,6 +271,7 @@ function Hero({
 
       setTypedCount(0)
       setIsTypingFinished(false)
+      hasFinishedTypingRef.current = false
 
       animRef.current.targetProgress = 0
       animRef.current.currentProgress = 0
@@ -273,6 +291,7 @@ function Hero({
         if (current >= TOTAL_CHARS) {
           window.clearInterval(intervalId)
           finishTimer = window.setTimeout(() => {
+            hasFinishedTypingRef.current = true
             setIsTypingFinished(true)
             onTypingCompleteRef.current?.()
           }, 280)

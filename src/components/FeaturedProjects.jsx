@@ -21,6 +21,11 @@ function FeaturedProjects({ onNavigateToProjects, onOpenProject }) {
   const touchStartX = useRef(null)
   const isDragging = useRef(false)
   const mouseStartX = useRef(null)
+  const activeIndexRef = useRef(activeIndex)
+
+  useEffect(() => {
+    activeIndexRef.current = activeIndex
+  }, [activeIndex])
 
   useEffect(() => {
     const currentSection = sectionRef.current
@@ -30,20 +35,17 @@ function FeaturedProjects({ onNavigateToProjects, onOpenProject }) {
     if (rect.bottom < 0) {
       setIsVisible(true)
       setHasEntered(true)
+      return
     }
 
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
           setIsVisible(true)
-        } else if (entry.boundingClientRect.top > 0) {
-          setIsVisible(false)
-          setHasEntered(false)
-          setActiveIndex(1)
-          setOpenNoteProjectId(null)
+          observer.disconnect()
         }
       },
-      { threshold: 0.15 }
+      { threshold: 0.12 }
     )
 
     observer.observe(currentSection)
@@ -65,10 +67,13 @@ function FeaturedProjects({ onNavigateToProjects, onOpenProject }) {
     setOpenNoteProjectId(null)
   }
 
-  // Touchpad two-finger horizontal scroll listener
+  // Touchpad two-finger horizontal scroll listener (desktop/fine-pointer only so touch scrolling stays 100% passive)
   useEffect(() => {
     const container = sliderRef.current
     if (!container) return
+    if (window.matchMedia && !window.matchMedia('(pointer: fine)').matches) {
+      return
+    }
 
     const handleWheel = (e) => {
       const delta =
@@ -82,7 +87,7 @@ function FeaturedProjects({ onNavigateToProjects, onOpenProject }) {
         const now = Date.now()
         if (now - lastWheelTime.current > 380) {
           if (delta > 15) {
-            if (activeIndex === MAX_CENTER_INDEX) {
+            if (activeIndexRef.current === MAX_CENTER_INDEX) {
               onNavigateToProjects()
               lastWheelTime.current = now
               return
@@ -105,7 +110,7 @@ function FeaturedProjects({ onNavigateToProjects, onOpenProject }) {
 
     container.addEventListener('wheel', handleWheel, { passive: false })
     return () => container.removeEventListener('wheel', handleWheel)
-  }, [activeIndex, onNavigateToProjects])
+  }, [onNavigateToProjects])
 
   const handleTouchStart = (e) => {
     touchStartX.current = e.touches[0].clientX

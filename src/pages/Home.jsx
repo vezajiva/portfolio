@@ -24,16 +24,29 @@ function Home({
   const [isReturningToTop, setIsReturningToTop] = useState(false)
   const waitingForTopRef = useRef(false)
 
+  const isDockedRef = useRef(isDocked)
+  const hasScrolledRef = useRef(hasScrolled)
+
   useEffect(() => {
-    const handleScroll = () => {
+    let vh = window.innerHeight || 800
+    let rafId = null
+
+    const updateFromScroll = () => {
+      rafId = null
       const currentScrollY = window.scrollY
-      const vh = window.innerHeight || 800
       const dockThreshold = vh * 0.65
       const shouldDock = currentScrollY >= dockThreshold * 0.95
       const scrolled = currentScrollY > 15
 
-      setIsDocked((prev) => (prev !== shouldDock ? shouldDock : prev))
-      setHasScrolled((prev) => (prev !== scrolled ? scrolled : prev))
+      if (isDockedRef.current !== shouldDock) {
+        isDockedRef.current = shouldDock
+        setIsDocked(shouldDock)
+      }
+
+      if (hasScrolledRef.current !== scrolled) {
+        hasScrolledRef.current = scrolled
+        setHasScrolled(scrolled)
+      }
 
       // When returning to top after clicking "V.", trigger typewriter once at the top
       if (waitingForTopRef.current && currentScrollY <= 8) {
@@ -43,10 +56,26 @@ function Home({
       }
     }
 
-    window.addEventListener('scroll', handleScroll, { passive: true })
-    handleScroll()
+    const handleScroll = () => {
+      if (rafId === null) {
+        rafId = requestAnimationFrame(updateFromScroll)
+      }
+    }
 
-    return () => window.removeEventListener('scroll', handleScroll)
+    const handleResize = () => {
+      vh = window.innerHeight || 800
+      handleScroll()
+    }
+
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    window.addEventListener('resize', handleResize, { passive: true })
+    updateFromScroll()
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll)
+      window.removeEventListener('resize', handleResize)
+      if (rafId !== null) cancelAnimationFrame(rafId)
+    }
   }, [])
 
   const handleBrandClick = useCallback(() => {

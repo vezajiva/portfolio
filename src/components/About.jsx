@@ -30,6 +30,7 @@ function About({ isPeeking = false }) {
       ([entry]) => {
         if (entry.isIntersecting) {
           setIsVisible(true)
+          observer.disconnect()
         }
       },
       { threshold: 0.15 }
@@ -139,19 +140,21 @@ function About({ isPeeking = false }) {
                 <div className="about-photo-inner">
                   <div className="about-photo-face about-photo-front">
                     <img
-                      src="/about_pict.svg"
+                      src="/about_pict.webp"
                       alt="Vezajiva"
                       className="about-photo"
-                      loading="lazy"
+                      loading="eager"
+                      decoding="async"
                     />
                   </div>
 
                   <div className="about-photo-face about-photo-back">
                     <img
-                      src="/about_pict_flip.svg"
+                      src="/about_pict_flip.webp"
                       alt="Vezajiva candid expression"
                       className="about-photo"
                       loading="lazy"
+                      decoding="async"
                     />
                   </div>
                 </div>

@@ -26,21 +26,17 @@ function Experience({ onNavigateToExperiences }) {
     if (rect.bottom < 0) {
       setIsVisible(true)
       setHasEntered(true)
-      setIsDetailOpen(true)
+      return
     }
 
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
           setIsVisible(true)
-        } else if (entry.boundingClientRect.top > 0) {
-          setIsVisible(false)
-          setHasEntered(false)
-          setIsDetailOpen(false)
-          setActiveItemIndex(0)
+          observer.disconnect()
         }
       },
-      { threshold: 0.15 }
+      { threshold: 0.12 }
     )
 
     observer.observe(currentSection)

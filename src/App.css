@@ -261,10 +261,8 @@
   transition:
     opacity 0.35s var(--ease-editorial),
     visibility 0.35s var(--ease-editorial),
-    background-color 0.4s var(--ease-editorial),
-    backdrop-filter 0.4s var(--ease-editorial),
-    -webkit-backdrop-filter 0.4s var(--ease-editorial),
-    border-color 0.4s var(--ease-editorial);
+    background-color 0.35s var(--ease-editorial),
+    border-color 0.35s var(--ease-editorial);
 }
 
 .navbar-wrapper.is-hidden {
@@ -280,9 +278,9 @@
 }
 
 .navbar-wrapper.is-scrolled {
-  background-color: rgba(255, 254, 252, 0.88);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  background-color: rgba(255, 254, 252, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(32, 48, 79, 0.09);
   box-shadow: 0 8px 28px rgba(32, 48, 79, 0.045);
 }
@@ -3614,11 +3612,11 @@
 @media (max-width: 960px) {
   .about-layout {
     grid-template-columns: 1fr;
-    gap: 44px;
+    gap: 32px;
   }
 
   .about-collage-stage {
-    max-width: 292px;
+    max-width: 220px;
   }
 
   .work-header-right {
@@ -3670,8 +3668,65 @@
 }
 
 @media (max-width: 640px) {
+  .navbar-wrapper.is-scrolled {
+    background-color: rgba(255, 254, 252, 0.97);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+  }
+
   .about-section {
     --peek-offset: calc(96px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .about-layout {
+    gap: 28px;
+  }
+
+  .about-headline {
+    margin-bottom: 16px;
+  }
+
+  .about-collage-stage {
+    max-width: 196px;
+    margin-bottom: 10px;
+  }
+
+  .about-photo-offset {
+    top: 10px;
+    left: 10px;
+    border-radius: 14px;
+  }
+
+  .about-photo-inner,
+  .about-photo-face {
+    border-radius: 14px;
+  }
+
+  .about-rotating-seal {
+    width: 62px;
+    height: 62px;
+    top: -16px;
+    right: -16px;
+  }
+
+  .seal-svg {
+    width: 56px;
+    height: 56px;
+  }
+
+  .seal-center-star {
+    font-size: 11px;
+  }
+
+  .about-floating-stamp {
+    bottom: -10px;
+    left: -8px;
+    padding: 6px 12px;
+    border-radius: 8px;
+  }
+
+  .stamp-main {
+    font-size: 11px;
   }
 
   .exploring-grid {
@@ -3803,16 +3858,20 @@
     padding: 5px 10px;
   }
 
+  .about-collage-stage {
+    max-width: 184px;
+  }
+
   .about-rotating-seal {
-    width: 76px;
-    height: 76px;
-    top: -18px;
+    width: 58px;
+    height: 58px;
+    top: -14px;
     right: -14px;
   }
 
   .seal-svg {
-    width: 70px;
-    height: 70px;
+    width: 52px;
+    height: 52px;
   }
 
   .peek-tab-whisper {
