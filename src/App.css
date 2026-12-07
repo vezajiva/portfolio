@@ -3610,6 +3610,16 @@
 }
 
 @media (max-width: 960px) {
+  .about-section .section-container {
+    transition: opacity 0.3s var(--ease-editorial);
+  }
+
+  .about-section.is-peeking .section-container {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+  }
+
   .about-layout {
     grid-template-columns: 1fr;
     gap: 32px;
